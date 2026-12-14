@@ -1,0 +1,59 @@
+{
+  "dna_schema_version": "1.0.0",
+  "generated_at": "2026-12-14T13:58:02Z",
+  "identity": {
+    "repo": "code-graph",
+    "organization": "WORLD-OF-METARANG",
+    "visibility": "public",
+    "license": "AGPL-3.0",
+    "layer": "edge",
+    "architecture_group": "Edge Nervous System",
+    "science_branch": "ai-codebase-intelligence",
+    "criticality_tier": "tier-1-core-runtime",
+    "owning_teams": [
+      "ai-codebase-intelligence"
+    ],
+    "has_agents_md": true
+  },
+  "hyperscale_profile": {
+    "target_user_scale": "100M+_concurrent_ecosystem",
+    "deployment_plane": "cloudflare-edge-worker",
+    "stateless_execution": true,
+    "sla_p99_target_ms": 50,
+    "edge_caching_required": true
+  },
+  "contracts": {
+    "exposed_counts": {},
+    "exposed_proto_services": [],
+    "consumed_domains": [],
+    "consumed_abis": [],
+    "web3_client_stack": []
+  },
+  "pre_merge_refactor_guards": {
+    "atomic_lock_peers": [
+      "ai-mcp-server",
+      "task-hub",
+      "repo-topology",
+      "ci-actions"
+    ],
+    "breaking_change_globs": [
+      "**/*.proto",
+      "**/*openapi*.*",
+      "**/*.abi.json",
+      "**/migrations/*.sql",
+      "wrangler.toml"
+    ],
+    "mandatory_verification_commands": [
+      "cd indexer && go test ./...",
+      "cd gateway && npm ci && npm test"
+    ],
+    "require_code_graph_blast_radius": true,
+    "require_task_hub_linked_issue": true
+  },
+  "self_evolution_governance": {
+    "task_hub_tracked": true,
+    "ci_caller_workflow": ".github/workflows/metarang-core.yml",
+    "dao_public_decision_scope": "architectural-or-tokenomic-breaking-change",
+    "mcp_exposure": "/mcp/dev"
+  }
+}

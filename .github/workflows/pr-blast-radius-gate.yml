@@ -1,0 +1,52 @@
+name: Code-Graph CI & Ephemeral PR Blast-Radius Gate
+
+on:
+  pull_request:
+    branches: [main, staging]
+
+# Zero D1 or Cloudflare write credentials exposed on Pull Requests
+permissions:
+  contents: read
+
+jobs:
+  indexer-and-pr-overlay:
+    name: Go AST Indexer Tests & In-Memory PR Diff-Overlay
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: indexer/go.mod
+
+      - name: Go Vet, Race Tests & Build Indexer
+        working-directory: indexer
+        run: |
+          go vet ./...
+          go test -race -v ./...
+          go build -o ../codegraph-indexer ./cmd/codegraph-indexer
+
+      - name: Compute In-Memory PR Blast Radius (Zero D1 Writes)
+        run: |
+          CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD | paste -sd "," -)
+          ./codegraph-indexer --mode=pr-overlay --repo=code-graph --root=. --dna=metarang.dna.json --changed-files="$CHANGED" --out=pr-impact-report.json
+          ./codegraph-indexer --mode=export --out=architecture-graph.v2.preview.json
+
+  gateway-worker-ci:
+    name: Cloudflare D1 FTS5 CodeGraphRPC Worker Verification
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gateway
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: gateway/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test

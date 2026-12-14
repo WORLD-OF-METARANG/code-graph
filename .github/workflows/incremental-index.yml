@@ -1,0 +1,58 @@
+name: Incremental Code-Graph Indexer
+
+on:
+  repository_dispatch:
+    types: [code-graph-push]
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: "Target public repo slug (e.g. core-microservices)"
+        required: true
+        type: string
+
+# Prevent D1 SQLite write contention when multiple repos push simultaneously
+concurrency:
+  group: code-graph-d1-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  incremental-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code-graph
+        uses: actions/checkout@v4
+
+      - name: Mint short-lived GitHub App token (App ID 6097802)
+        id: app-token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.GOVERNANCE_APP_ID || '6097802' }}
+          private-key: ${{ secrets.GOVERNANCE_APP_PRIVATE_KEY }}
+          owner: WORLD-OF-METARANG
+
+      - name: Double-Gate Public Repository Safety Check
+        env:
+          TARGET_REPO: ${{ github.event.client_payload.repo || inputs.repo }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          IS_PRIVATE=$(gh api "repos/WORLD-OF-METARANG/${TARGET_REPO}" --jq '.private')
+          if [ "$IS_PRIVATE" != "false" ]; then
+            echo "::error::Refusing to index non-public repository: ${TARGET_REPO}"
+            exit 1
+          fi
+          echo "Verified public repository: ${TARGET_REPO}"
+
+      - name: Setup Go 1.23
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+          cache-dependency-path: indexer/go.sum
+
+      - name: Run Go Incremental Indexer
+        working-directory: indexer
+        run: |
+          go test ./...
+          go run ./cmd/codegraph-indexer --mode=incremental
