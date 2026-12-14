@@ -1,0 +1,27 @@
+name: Nightly Self-Healing Graph Sync
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: code-graph-d1-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  self-heal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.23'
+      - name: Export & Verify architecture-graph.json (v2.0.0)
+        working-directory: indexer
+        run: |
+          go run ./cmd/codegraph-indexer --mode=export --out=../architecture-graph.json
+          cat ../architecture-graph.json
