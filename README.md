@@ -4,7 +4,7 @@
 [![Stack](https://img.shields.io/badge/Stack-Go%20Indexer%20%2B%20TS%20Cloudflare%20Worker-00ADD8.svg)](#architecture)
 [![Storage](https://img.shields.io/badge/Storage-Cloudflare%20D1%20%2B%20FTS5%20(Free%20Tier)-F38020.svg)](#cloudflare-free-tier-design)
 
-Official **Zero-Server / Serverless Codebase Knowledge Graph & MCP Service** for the **WORLD-OF-METARANG** open-source organization (35 public repositories).
+Official **Zero-Server / Serverless Codebase Knowledge Graph & MCP Service** for the **WORLD-OF-METARANG** open-source organization (39 active public repositories).
 
 ---
 

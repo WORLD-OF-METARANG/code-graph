@@ -168,6 +168,52 @@ export async function searchSymbolsFTS5(
   return { query, results: (result.results ?? []).map(sliceSymbolRow) };
 }
 
+export async function getRepoTopologyImpact(
+  db: D1Database,
+  repo: string,
+  requestedHops?: number
+): Promise<{
+  seed_repo: string;
+  hops: number;
+  impacted_repos: Array<{ repo: string; min_depth: number; relation_type: string; cycle: string }>;
+}> {
+  const { hops, maxNodes } = enforceContextLimits(requestedHops, 2, 4, 39);
+
+  const sql = `
+    WITH RECURSIVE impact(repo_id, depth, relation_type, cycle) AS (
+      SELECT source_repo, 1, relation_type, cycle
+      FROM repo_topology_edges
+      WHERE target_repo = ?1 AND source_repo != ?1
+      UNION ALL
+      SELECT e.source_repo, i.depth + 1, e.relation_type, e.cycle
+      FROM repo_topology_edges e
+      JOIN impact i ON e.target_repo = i.repo_id
+      WHERE i.depth < ?2 AND e.source_repo != ?1
+    )
+    SELECT repo_id, MIN(depth) AS min_depth, relation_type, cycle
+    FROM impact
+    GROUP BY repo_id
+    ORDER BY min_depth ASC, repo_id ASC
+    LIMIT ?3
+  `;
+
+  const res = await db
+    .prepare(sql)
+    .bind(repo, hops, maxNodes)
+    .all<Record<string, unknown>>();
+
+  return {
+    seed_repo: repo,
+    hops,
+    impacted_repos: (res.results ?? []).map((r) => ({
+      repo: String(r.repo_id),
+      min_depth: Number(r.min_depth ?? 1),
+      relation_type: String(r.relation_type ?? "depends_on"),
+      cycle: String(r.cycle ?? "runtime"),
+    })),
+  };
+}
+
 export async function exportArchitectureGraph(
   db: D1Database
 ): Promise<ArchitectureGraphV2> {
@@ -177,10 +223,17 @@ export async function exportArchitectureGraph(
 
   const edgesRes = await db
     .prepare(`
-      SELECT DISTINCT source_repo AS from_id, target_repo AS to_id, cycle, protocol
-      FROM edges
-      WHERE cross_repo = 1 AND source_repo != target_repo
-      ORDER BY source_repo, target_repo
+      SELECT DISTINCT from_id, to_id, cycle, protocol
+      FROM (
+        SELECT source_repo AS from_id, target_repo AS to_id, cycle, protocol
+        FROM edges
+        WHERE cross_repo = 1 AND source_repo != target_repo
+        UNION
+        SELECT source_repo AS from_id, target_repo AS to_id, cycle, protocol
+        FROM repo_topology_edges
+        WHERE source_repo != target_repo
+      )
+      ORDER BY from_id, to_id
     `)
     .all<Record<string, unknown>>();
 

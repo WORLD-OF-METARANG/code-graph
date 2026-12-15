@@ -4,6 +4,7 @@ import {
   exportArchitectureGraph,
   findSymbolReferences,
   getBlastRadius,
+  getRepoTopologyImpact,
   searchSymbolsFTS5,
   traceCallChain,
 } from "./graph/d1Queries.js";
@@ -66,6 +67,17 @@ export class CodeGraphRPC extends WorkerEntrypoint<Env> {
     const rl = await checkRateLimit(this.env, caller.subject, caller.tier);
     if (!rl.allowed) return { ok: false, error: "RATE_LIMIT_EXCEEDED", limit: rl.limit };
     const data = await searchSymbolsFTS5(this.env.CODE_GRAPH_DB, query, repo);
+    return { ok: true, data };
+  }
+
+  async getRepoTopologyImpact(
+    repo: string,
+    maxHops?: number,
+    caller: { subject: string; tier: CallerTier } = { subject: "internal", tier: "internal" }
+  ) {
+    const rl = await checkRateLimit(this.env, caller.subject, caller.tier);
+    if (!rl.allowed) return { ok: false, error: "RATE_LIMIT_EXCEEDED", limit: rl.limit };
+    const data = await getRepoTopologyImpact(this.env.CODE_GRAPH_DB, repo, maxHops);
     return { ok: true, data };
   }
 

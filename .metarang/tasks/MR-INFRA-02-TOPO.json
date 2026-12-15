@@ -1,0 +1,14 @@
+{
+  "task_uid": "MR-INFRA-02-TOPO",
+  "epic_uid": "EP-INFRA-00",
+  "parent_hub_issue": 18,
+  "repo_issue": 2,
+  "target_repo": "code-graph",
+  "shared_repos": [
+    "repo-topology"
+  ],
+  "fanout_mode": "SPLIT_PER_REPO",
+  "tier": "L3-advanced",
+  "status": "in_review",
+  "updated_at": "2026-12-15T06:40:10Z"
+}
