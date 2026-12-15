@@ -20,30 +20,49 @@ type dnaGuardDoc struct {
 	} `json:"pre_merge_refactor_guards"`
 }
 
+func defaultSeedGraph() ([]model.RepoNode, []model.RepoEdge) {
+	nodes := []model.RepoNode{
+		{ID: "core-microservices", Label: "Core Microservices", Layer: "repos", Group: "Backend & GIS", Role: "Go + gRPC core backend services"},
+		{ID: "shared-contracts", Label: "Shared Contracts", Layer: "core", Group: "Core Cortex", Role: "Unified Protobuf, OpenAPI 3.1 & Arbitrum ABIs"},
+		{ID: "shared-sdk", Label: "Shared SDK", Layer: "core", Group: "Core Cortex", Role: "Typed Web3 (viem + wagmi v2) & Time-Tunnel OAuth 2.1 SDK"},
+		{ID: "app-reactjs", Label: "App ReactJS", Layer: "repos", Group: "Frontend", Role: "TypeScript frontend consuming shared-sdk"},
+		{ID: "code-graph", Label: "Code Graph", Layer: "edge", Group: "AI & MCP", Role: "Serverless AST knowledge graph & D1 FTS5 CodeGraphRPC"},
+		{ID: "ai-mcp-server", Label: "AI MCP Server", Layer: "edge", Group: "AI & MCP", Role: "Dual-endpoint (/mcp & /mcp/dev) Cloudflare Edge Gateway"},
+	}
+	edges := []model.RepoEdge{
+		{From: "core-microservices", To: "shared-contracts", Cycle: "runtime", Protocol: "gRPC/Protobuf"},
+		{From: "shared-sdk", To: "shared-contracts", Cycle: "runtime", Protocol: "Typed ABI & Auth Bridge"},
+		{From: "app-reactjs", To: "shared-sdk", Cycle: "runtime", Protocol: "viem + wagmi v2"},
+		{From: "ai-mcp-server", To: "code-graph", Cycle: "ai-qa", Protocol: "CodeGraphRPC"},
+	}
+	return nodes, edges
+}
+
 func main() {
 	mode := flag.String("mode", "export", "Execution mode: incremental | full | pr-overlay | export")
 	repo := flag.String("repo", "code-graph", "Target repository slug")
 	root := flag.String("root", ".", "Repository filesystem root to scan")
 	changed := flag.String("changed-files", "", "Comma-separated changed file paths for pr-overlay mode")
 	dnaPath := flag.String("dna", "metarang.dna.json", "Optional path to metarang.dna.json for atomic peer locks")
+	topologyDir := flag.String("topology-dir", "", "Optional path to repo-topology/topology directory for 39-repo graph export")
 	out := flag.String("out", "architecture-graph.json", "Output file path")
 	flag.Parse()
 
 	switch *mode {
 	case "export":
-		nodes := []model.RepoNode{
-			{ID: "core-microservices", Label: "Core Microservices", Layer: "repos", Group: "Backend & GIS", Role: "Go + gRPC core backend services"},
-			{ID: "shared-contracts", Label: "Shared Contracts", Layer: "core", Group: "Core Cortex", Role: "Unified Protobuf, OpenAPI 3.1 & Arbitrum ABIs"},
-			{ID: "shared-sdk", Label: "Shared SDK", Layer: "core", Group: "Core Cortex", Role: "Typed Web3 (viem + wagmi v2) & Time-Tunnel OAuth 2.1 SDK"},
-			{ID: "app-reactjs", Label: "App ReactJS", Layer: "repos", Group: "Frontend", Role: "TypeScript frontend consuming shared-sdk"},
-			{ID: "code-graph", Label: "Code Graph", Layer: "edge", Group: "AI & MCP", Role: "Serverless AST knowledge graph & D1 FTS5 CodeGraphRPC"},
-			{ID: "ai-mcp-server", Label: "AI MCP Server", Layer: "edge", Group: "AI & MCP", Role: "Dual-endpoint (/mcp & /mcp/dev) Cloudflare Edge Gateway"},
-		}
-		edges := []model.RepoEdge{
-			{From: "core-microservices", To: "shared-contracts", Cycle: "runtime", Protocol: "gRPC/Protobuf"},
-			{From: "shared-sdk", To: "shared-contracts", Cycle: "runtime", Protocol: "Typed ABI & Auth Bridge"},
-			{From: "app-reactjs", To: "shared-sdk", Cycle: "runtime", Protocol: "viem + wagmi v2"},
-			{From: "ai-mcp-server", To: "code-graph", Cycle: "ai-qa", Protocol: "CodeGraphRPC"},
+		var (
+			nodes []model.RepoNode
+			edges []model.RepoEdge
+			err   error
+		)
+		if strings.TrimSpace(*topologyDir) != "" {
+			nodes, edges, err = exporter.BuildGraphFromTopologyDir(*topologyDir)
+			if err != nil {
+				fmt.Fprintf(os.Stderr, "topology load failed: %v\n", err)
+				os.Exit(1)
+			}
+		} else {
+			nodes, edges = defaultSeedGraph()
 		}
 		if err := exporter.WriteArchitectureGraphV2(*out, nodes, edges); err != nil {
 			fmt.Fprintf(os.Stderr, "export failed: %v\n", err)
