@@ -88,6 +88,10 @@ export class CodeGraphRPC extends WorkerEntrypoint<Env> {
     const data = await exportArchitectureGraph(this.env.CODE_GRAPH_DB);
     return { ok: true, data };
   }
+  async exportTaskHubArchitectureGraph() {
+    return this.exportArchitectureGraph("json");
+  }
+
 
   async invalidateRepoCache(repoName: string) {
     const list = await this.env.CODE_GRAPH_KV.list({ prefix: `cg:blast:${repoName}:` });
