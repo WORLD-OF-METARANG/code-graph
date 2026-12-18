@@ -107,7 +107,7 @@ func extractFileSymbols(repoID, fullPath, relPath string) []model.Symbol {
 	if ext == ".go" {
 		return parseGoAST(repoID, fullPath, relPath)
 	}
-	raw, err := os.ReadFile(fullPath)
+	raw, err := os.ReadFile(fullPath) // #nosec G304 -- trusted local repository path within CLI indexer root
 	if err != nil || len(raw) > 2*1024*1024 {
 		return nil
 	}
