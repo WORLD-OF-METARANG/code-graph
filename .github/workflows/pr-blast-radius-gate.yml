@@ -8,6 +8,13 @@ on:
 permissions:
   contents: read
 
+env:
+  GH_BASE_REF: ${{ github.base_ref }}
+  GH_HEAD_REF: ${{ github.head_ref }}
+  GH_PR_NUMBER: ${{ github.event.pull_request.number }}
+  GH_REPO_FULL: ${{ github.repository }}
+  GH_COMMIT_SHA: ${{ github.sha }}
+
 jobs:
   indexer-and-pr-overlay:
     name: Go AST Indexer Tests & In-Memory PR Diff-Overlay
@@ -30,7 +37,7 @@ jobs:
 
       - name: Compute In-Memory PR Blast Radius (Zero D1 Writes)
         run: |
-          CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD | paste -sd "," -)
+          CHANGED=$(git diff --name-only origin/$GH_BASE_REF...HEAD | paste -sd "," -)
           ./codegraph-indexer --mode=pr-overlay --repo=code-graph --root=. --dna=metarang.dna.json --changed-files="$CHANGED" --out=pr-impact-report.json
           ./codegraph-indexer --mode=export --out=architecture-graph.v2.preview.json
 

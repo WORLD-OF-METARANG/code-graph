@@ -1,7 +1,7 @@
 package scanner
 
 import (
-	"crypto/sha1"
+	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
 	"go/ast"
@@ -26,7 +26,7 @@ var (
 )
 
 func makeSymbolID(repo, relPath, kind, name string, line int) string {
-	h := sha1.Sum([]byte(fmt.Sprintf("%s:%s:%s:%s:%d", repo, relPath, kind, name, line)))
+	h := sha256.Sum256([]byte(fmt.Sprintf("%s:%s:%s:%s:%d", repo, relPath, kind, name, line)))
 	return "sym_" + hex.EncodeToString(h[:8])
 }
 
