@@ -1,7 +1,7 @@
 package scanner
 
 import (
-	"crypto/sha1"
+	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
 	"go/ast"
@@ -26,7 +26,7 @@ var (
 )
 
 func makeSymbolID(repo, relPath, kind, name string, line int) string {
-	h := sha1.Sum([]byte(fmt.Sprintf("%s:%s:%s:%s:%d", repo, relPath, kind, name, line)))
+	h := sha256.Sum256([]byte(fmt.Sprintf("%s:%s:%s:%s:%d", repo, relPath, kind, name, line)))
 	return "sym_" + hex.EncodeToString(h[:8])
 }
 
@@ -107,7 +107,7 @@ func extractFileSymbols(repoID, fullPath, relPath string) []model.Symbol {
 	if ext == ".go" {
 		return parseGoAST(repoID, fullPath, relPath)
 	}
-	raw, err := os.ReadFile(fullPath)
+	raw, err := os.ReadFile(fullPath) // #nosec G304 -- trusted local repository path within CLI indexer root
 	if err != nil || len(raw) > 2*1024*1024 {
 		return nil
 	}

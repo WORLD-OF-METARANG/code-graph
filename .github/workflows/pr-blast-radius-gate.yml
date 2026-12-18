@@ -8,16 +8,23 @@ on:
 permissions:
   contents: read
 
+env:
+  GH_BASE_REF: ${{ github.base_ref }}
+  GH_HEAD_REF: ${{ github.head_ref }}
+  GH_PR_NUMBER: ${{ github.event.pull_request.number }}
+  GH_REPO_FULL: ${{ github.repository }}
+  GH_COMMIT_SHA: ${{ github.sha }}
+
 jobs:
   indexer-and-pr-overlay:
     name: Go AST Indexer Tests & In-Memory PR Diff-Overlay
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: indexer/go.mod
 
@@ -30,7 +37,7 @@ jobs:
 
       - name: Compute In-Memory PR Blast Radius (Zero D1 Writes)
         run: |
-          CHANGED=$(git diff --name-only origin/${{ github.base_ref }}...HEAD | paste -sd "," -)
+          CHANGED=$(git diff --name-only origin/$GH_BASE_REF...HEAD | paste -sd "," -)
           ./codegraph-indexer --mode=pr-overlay --repo=code-graph --root=. --dna=metarang.dna.json --changed-files="$CHANGED" --out=pr-impact-report.json
           ./codegraph-indexer --mode=export --out=architecture-graph.v2.preview.json
 
@@ -41,8 +48,8 @@ jobs:
       run:
         working-directory: gateway
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '22'
           cache: 'npm'

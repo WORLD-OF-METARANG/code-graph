@@ -11,10 +11,10 @@ func TestScanRepositoryConcurrentExtractsGoAndProto(t *testing.T) {
 	goSrc := "package demo\n// VerifyToken validates citizen JWT\nfunc VerifyToken() {}\ntype Session struct{}\n"
 	protoSrc := "syntax = \"proto3\";\nservice DemoService {\n  rpc Ping(Req) returns (Res);\n}\n"
 
-	if err := os.WriteFile(filepath.Join(tmp, "demo.go"), []byte(goSrc), 0600); err != nil {
+	if err := os.WriteFile(filepath.Join(tmp, "demo.go"), []byte(goSrc), 0600); err != nil { // #nosec G304 -- trusted local repository path within CLI indexer root
 		t.Fatal(err)
 	}
-	if err := os.WriteFile(filepath.Join(tmp, "demo.proto"), []byte(protoSrc), 0600); err != nil {
+	if err := os.WriteFile(filepath.Join(tmp, "demo.proto"), []byte(protoSrc), 0600); err != nil { // #nosec G304 -- trusted local repository path within CLI indexer root
 		t.Fatal(err)
 	}
 
