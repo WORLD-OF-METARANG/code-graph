@@ -1,0 +1,175 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:15:00Z",
+  "repo_id": "REPO-002",
+  "operational_alias_id": "REPO-037",
+  "repo_slug": ".github",
+  "full_name": "WORLD-OF-METARANG/.github",
+  "baseline_commit_sha": "e39489b1d27219dcc76edb7fe9e910e31d2a0701",
+  "taxonomy": {
+    "science_branch": "devops-cybersecurity",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 85
+  },
+  "metrics": {
+    "total_repository_files": 16,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 350,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 350,
+    "total_exported_symbols": 16
+  },
+  "entrypoints": [
+    "scripts/bootstrap_org_teams.py",
+    "scripts/configure_repo_standards.py",
+    "scripts/verify_releases_after_transfer.py",
+    "templates/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "python": "3.12+ (`requests` library — unpinned, missing requirements.txt)"
+    },
+    "dev": {
+      "tests": "None on origin/main (finding SEC-GH-02)"
+    }
+  },
+  "symbols": [
+    {
+      "name": "ORG",
+      "kind": "const",
+      "file": "scripts/bootstrap_org_teams.py",
+      "line": 15
+    },
+    {
+      "name": "TOKEN",
+      "kind": "const",
+      "file": "scripts/bootstrap_org_teams.py",
+      "line": 16
+    },
+    {
+      "name": "HEADERS",
+      "kind": "const",
+      "file": "scripts/bootstrap_org_teams.py",
+      "line": 21
+    },
+    {
+      "name": "ensure_team",
+      "kind": "function",
+      "file": "scripts/bootstrap_org_teams.py",
+      "line": 28,
+      "signature": "(name, description, privacy, parent_team_id)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/bootstrap_org_teams.py",
+      "line": 61,
+      "signature": "()"
+    },
+    {
+      "name": "TOKEN",
+      "kind": "const",
+      "file": "scripts/configure_repo_standards.py",
+      "line": 21
+    },
+    {
+      "name": "HEADERS",
+      "kind": "const",
+      "file": "scripts/configure_repo_standards.py",
+      "line": 26
+    },
+    {
+      "name": "REQUIRED_CHECKS",
+      "kind": "const",
+      "file": "scripts/configure_repo_standards.py",
+      "line": 32
+    },
+    {
+      "name": "configure_one",
+      "kind": "function",
+      "file": "scripts/configure_repo_standards.py",
+      "line": 39,
+      "signature": "(repo_cfg, apply)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/configure_repo_standards.py",
+      "line": 130,
+      "signature": "()"
+    },
+    {
+      "name": "TOKEN",
+      "kind": "const",
+      "file": "scripts/verify_releases_after_transfer.py",
+      "line": 15
+    },
+    {
+      "name": "HEADERS",
+      "kind": "const",
+      "file": "scripts/verify_releases_after_transfer.py",
+      "line": 16
+    },
+    {
+      "name": "SNAP_FILE",
+      "kind": "const",
+      "file": "scripts/verify_releases_after_transfer.py",
+      "line": 20
+    },
+    {
+      "name": "fetch_releases",
+      "kind": "function",
+      "file": "scripts/verify_releases_after_transfer.py",
+      "line": 23,
+      "signature": "(org, repo)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/verify_releases_after_transfer.py",
+      "line": 44,
+      "signature": "()"
+    },
+    {
+      "name": "templates/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": "templates/metarang-core.yml",
+      "line": 1
+    }
+  ],
+  "contract_verification": {
+    "org_teams_parent_divisions": 6,
+    "migration_map_repositories": 29,
+    "active_org_repositories": 40,
+    "profile_readme_path": "profile/README.md",
+    "self_ci_workflow_present": false,
+    "template_drift": "templates/metarang-core.yml references 4 deprecated @main workflows under WORLD-OF-METARANG/.github instead of ci-actions@v2 and has broken `${ secrets.GEMINI_API_KEY }` on line 45"
+  },
+  "blast_radius_edges": [
+    {
+      "source": ".github",
+      "target": "task-hub",
+      "relation": "redirects_all_feature_and_task_intake"
+    },
+    {
+      "source": ".github",
+      "target": "ci-actions",
+      "relation": "provisions_branch_protection_required_checks"
+    },
+    {
+      "source": ".github",
+      "target": "repo-topology",
+      "relation": "mirrors_org_team_and_repo_governance_metadata"
+    },
+    {
+      "source": "audit-engine",
+      "target": ".github",
+      "relation": "audits_org_profile_and_community_health_files"
+    }
+  ]
+}

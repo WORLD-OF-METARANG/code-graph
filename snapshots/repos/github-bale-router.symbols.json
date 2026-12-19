@@ -1,0 +1,361 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:15:00Z",
+  "repo_id": "REPO-010",
+  "operational_alias_id": "REPO-039",
+  "repo_slug": "github-bale-router",
+  "full_name": "WORLD-OF-METARANG/github-bale-router",
+  "baseline_commit_sha": "2cd784babb29c0be93b1f4ed50aaa70128201673",
+  "taxonomy": {
+    "science_branch": "devops-cybersecurity",
+    "execution_plane": "Edge-Worker",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 90
+  },
+  "metrics": {
+    "total_repository_files": 21,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 1827,
+    "test_files": 2,
+    "test_cases": 8,
+    "test_loc": 391,
+    "total_code_loc": 2218,
+    "total_exported_symbols": 35
+  },
+  "entrypoints": [
+    "worker.js",
+    "wrangler.toml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "cloudflare-workers": "compatibility_date=2026-12-01",
+      "kv_binding": "REPO_REGISTRY_KV (id: 70b0f6ddd3694c09995fbe0a9b5aec7b)",
+      "ai_binding": "AI (@cf/meta/m2m100-1.2b)"
+    },
+    "dev": {
+      "node:test": "Node.js 22 built-in test runner via tests/cf-loader.mjs"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "PROD_ISOLATE_SEMANTIC_LOCKS",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 2
+    },
+    {
+      "name": "ENV_KV_SEMANTIC_LOCKS",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 3
+    },
+    {
+      "name": "SEMANTIC_DEDUP_WINDOW_MS",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 4
+    },
+    {
+      "name": "computeSemanticBaleHash",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 6,
+      "signature": "(chatId, rawMsg)"
+    },
+    {
+      "name": "getSynchronousLockMap",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 24,
+      "signature": "(envObj)"
+    },
+    {
+      "name": "shouldSuppressDuplicateBaleMessage",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 41,
+      "signature": "(chatIdArg, msgArg, envArg)"
+    },
+    {
+      "name": "INFRA_AUDIT_GROUP_ID",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 64
+    },
+    {
+      "name": "recordVerifiedBaleReceipt",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 66,
+      "signature": "(env, receipt)"
+    },
+    {
+      "name": "isAuthorizedAuditRequest",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 82,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "ALLOWED_ORG",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 110
+    },
+    {
+      "name": "BALE_API_BASE",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 111
+    },
+    {
+      "name": "MAX_BALE_LEN",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 112
+    },
+    {
+      "name": "SAFE_TRUNCATE_LEN",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 113
+    },
+    {
+      "name": "BURST_WINDOW_MS",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 114
+    },
+    {
+      "name": "MENTION_GIT_MANAGER",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 120
+    },
+    {
+      "name": "MENTION_RELEASE_MANAGER",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 121
+    },
+    {
+      "name": "CENTRAL_CHANNELS",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 123
+    },
+    {
+      "name": "DEFAULT_GLOSSARY",
+      "kind": "const",
+      "exported": false,
+      "file": "worker.js",
+      "line": 131
+    },
+    {
+      "name": "processGitHubEvent",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 259,
+      "signature": "(eventType, deliveryId, payload, env)"
+    },
+    {
+      "name": "sendWithThreeBotPool",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1074,
+      "signature": "(chatId, rawText, env, meta = {}, forcedBotIndex = null)"
+    },
+    {
+      "name": "getGlossary",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1224,
+      "signature": "(env)"
+    },
+    {
+      "name": "translateTitle",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1249,
+      "signature": "(title, env)"
+    },
+    {
+      "name": "handleKillSwitchBanner",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1341,
+      "signature": "(env, timeFa, pusherName, compareUrl, queueMessage)"
+    },
+    {
+      "name": "detectAffectedModules",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1378,
+      "signature": "(commits)"
+    },
+    {
+      "name": "resolveRepoConfig",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1400,
+      "signature": "(repoName, env)"
+    },
+    {
+      "name": "handleAdminSync",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1432,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "handleTestRequest",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1472,
+      "signature": "(url, env)"
+    },
+    {
+      "name": "verifyGitHubSignature",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1527,
+      "signature": "(payload, signatureHeader, secret)"
+    },
+    {
+      "name": "formatJalaliDateTime",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1551,
+      "signature": "(date)"
+    },
+    {
+      "name": "cleanSnippet",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1568,
+      "signature": "(str, maxLen = 500)"
+    },
+    {
+      "name": "firstLine",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1582,
+      "signature": "(str)"
+    },
+    {
+      "name": "sleep",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1586,
+      "signature": "(ms)"
+    },
+    {
+      "name": "jsonResponse",
+      "kind": "function",
+      "exported": false,
+      "file": "worker.js",
+      "line": 1590,
+      "signature": "(obj, status = 200)"
+    },
+    {
+      "name": "BaleRouterRPC",
+      "kind": "class",
+      "exported": true,
+      "file": "worker.js",
+      "line": 1601
+    }
+  ],
+  "contract_verification": {
+    "kv_seed_total_entries": 41,
+    "kv_seed_repo_keys": 40,
+    "kv_seed_has_audit_engine": false,
+    "kv_seed_has_legacy_security_gate": true,
+    "rpc_methods_exported": [
+      "notifyInfraAudit",
+      "getAuditReceipts",
+      "notifyRepo",
+      "notifySubIssueFanout"
+    ],
+    "named_exports": [
+      "BaleRouterRPC",
+      "resolveRepoConfig",
+      "translateTitle",
+      "cleanSnippet",
+      "verifyGitHubSignature",
+      "CENTRAL_CHANNELS"
+    ],
+    "http_endpoints": [
+      "GET /audit/bale-receipts",
+      "GET /?test=1",
+      "POST /admin/sync-repos",
+      "POST /"
+    ],
+    "registry_drift": "kv-seed.json omits repo:audit-engine (relying on hardcoded fallback in worker.js:1402) and retains legacy repo:security-gate"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "task-hub",
+      "target": "github-bale-router",
+      "relation": "invokes_BaleRouterRPC_service_binding"
+    },
+    {
+      "source": "ci-actions",
+      "target": "github-bale-router",
+      "relation": "triggers_killswitch_and_ci_alerts"
+    },
+    {
+      "source": "audit-engine",
+      "target": "github-bale-router",
+      "relation": "probes_bale_receipts_and_receives_audit_alerts"
+    },
+    {
+      "source": "metarang-media",
+      "target": "github-bale-router",
+      "relation": "dispatches_22col_media_briefs"
+    },
+    {
+      "source": "github-bale-router",
+      "target": "repo-topology",
+      "relation": "must_mirror_40_active_repos_in_kv_seed"
+    }
+  ]
+}

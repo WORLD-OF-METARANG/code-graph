@@ -1,0 +1,390 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:15:00Z",
+  "repo_id": "REPO-003",
+  "operational_alias_id": "REPO-038",
+  "repo_slug": "ci-actions",
+  "full_name": "WORLD-OF-METARANG/ci-actions",
+  "baseline_commit_sha": "fab0cb9a3b7ce9c0eab16b868247a1d2af7e8708",
+  "taxonomy": {
+    "science_branch": "devops-cybersecurity",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 81
+  },
+  "metrics": {
+    "total_repository_files": 56,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 3009,
+    "test_files": 2,
+    "test_cases": 5,
+    "test_loc": 201,
+    "total_code_loc": 3210,
+    "total_exported_symbols": 44
+  },
+  "entrypoints": [
+    ".github/workflows/ci-and-floating-tag.yml",
+    ".github/workflows/daily-matrix-audit.yml",
+    ".github/workflows/metarang-core.yml",
+    ".github/workflows/reusable-ai-spec-gate.yml",
+    ".github/workflows/reusable-auto-ci.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "python": "3.12+ (stdlib for redteam/context_collector; PyYAML for CI tests)",
+      "scanners": "Gitleaks 8.21.2, Semgrep, Trivy, Nuclei, govulncheck/gosec, npm/composer/pip audit, Foundry/Slither"
+    },
+    "dev": {
+      "pytest": "CI-for-CI runner",
+      "pyyaml": "YAML schema & SHA-pin validation"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/ci-and-floating-tag.yml",
+      "kind": "workflow",
+      "display_name": "CI-for-CI Tests & Floating Major Tag (@v2)",
+      "file": ".github/workflows/ci-and-floating-tag.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/daily-matrix-audit.yml",
+      "kind": "workflow",
+      "display_name": "Daily Org CI Matrix Audit, Retry & Auto-Issue",
+      "file": ".github/workflows/daily-matrix-audit.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-ai-spec-gate.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Core: Gemini AI Spec Hard Gate & KPI Evaluator",
+      "file": ".github/workflows/reusable-ai-spec-gate.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-auto-ci.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Core: Zero-Touch Auto-Detect Stack CI",
+      "file": ".github/workflows/reusable-auto-ci.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-domain-pr-gates.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Core: Domain-Specific PR Gates (3D V5.0 & UI/UX Guard)",
+      "file": ".github/workflows/reusable-domain-pr-gates.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-issue-guard.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Bug-Only Issue Guard",
+      "file": ".github/workflows/reusable-issue-guard.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-nextjs-code-quality.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Reusable: Next.js Code Quality (ESLint, Knip, jscpd & Mocked Build)",
+      "file": ".github/workflows/reusable-nextjs-code-quality.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-nextjs-google-rich-results.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Reusable: Google Search Console Rich Results Inspection",
+      "file": ".github/workflows/reusable-nextjs-google-rich-results.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-nextjs-isolated-tests.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Reusable: Next.js Isolated Test Suite",
+      "file": ".github/workflows/reusable-nextjs-isolated-tests.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-nextjs-lighthouse.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Reusable: Next.js Lighthouse Performance Tests",
+      "file": ".github/workflows/reusable-nextjs-lighthouse.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-pr-governance.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Core: PR Governance & Mandatory Policy Gate",
+      "file": ".github/workflows/reusable-pr-governance.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-security-gate.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Reusable Security Gate",
+      "file": ".github/workflows/reusable-security-gate.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/reusable-semantic-release.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Core: Automated Semantic Release",
+      "file": ".github/workflows/reusable-semantic-release.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/agent-redteam/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Context-Aware AI Red Team Agent",
+      "file": "actions/agent-redteam/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/dast-nuclei/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang DAST Scanner (Nuclei on Staging)",
+      "file": "actions/dast-nuclei/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/detect-stack/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Detect Project Stack",
+      "file": "actions/detect-stack/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/governance/pr-policy-check/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang PR Governance Policy Check",
+      "file": "actions/governance/pr-policy-check/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/scan-deps/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Dependency & Misconfig Scanner (Trivy)",
+      "file": "actions/scan-deps/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/scan-sast/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang SAST Scanner (Semgrep + SARIF)",
+      "file": "actions/scan-sast/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/scan-secrets/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Secret Scanner (Gitleaks CLI)",
+      "file": "actions/scan-secrets/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/stack-go/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Go Security Stack (govulncheck + gosec)",
+      "file": "actions/stack-go/action.yml",
+      "line": 1
+    },
+    {
+      "name": "workspace_members",
+      "kind": "function",
+      "file": "actions/stack-go/scan-modules.py",
+      "line": 7,
+      "signature": "()"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "actions/stack-go/scan-modules.py",
+      "line": 21,
+      "signature": "()"
+    },
+    {
+      "name": "actions/stack-laravel/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang PHP / Laravel Security Stack",
+      "file": "actions/stack-laravel/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/stack-node/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Node / Next.js Security Stack",
+      "file": "actions/stack-node/action.yml",
+      "line": 1
+    },
+    {
+      "name": "actions/stack-solidity/action.yml",
+      "kind": "composite_action",
+      "display_name": "MetaRang Solidity Security Stack (Slither + Foundry Fuzzing)",
+      "file": "actions/stack-solidity/action.yml",
+      "line": 1
+    },
+    {
+      "name": "SENSITIVE_KEYWORDS",
+      "kind": "const",
+      "file": "agents/context_collector.py",
+      "line": 13
+    },
+    {
+      "name": "ALLOWED_EXTS",
+      "kind": "const",
+      "file": "agents/context_collector.py",
+      "line": 18
+    },
+    {
+      "name": "MAX_DIFF_CHARS",
+      "kind": "const",
+      "file": "agents/context_collector.py",
+      "line": 19
+    },
+    {
+      "name": "MAX_CONTEXT_FILES",
+      "kind": "const",
+      "file": "agents/context_collector.py",
+      "line": 20
+    },
+    {
+      "name": "MAX_FILE_CHARS",
+      "kind": "const",
+      "file": "agents/context_collector.py",
+      "line": 21
+    },
+    {
+      "name": "get_pr_diff",
+      "kind": "function",
+      "file": "agents/context_collector.py",
+      "line": 24,
+      "signature": "(repo_path, base_ref)"
+    },
+    {
+      "name": "collect_sensitive_context",
+      "kind": "function",
+      "file": "agents/context_collector.py",
+      "line": 44,
+      "signature": "(repo_path, changed_files)"
+    },
+    {
+      "name": "BLOCKING_SEVERITIES",
+      "kind": "const",
+      "file": "agents/redteam_agent.py",
+      "line": 20
+    },
+    {
+      "name": "QuotaExhaustedError",
+      "kind": "class",
+      "file": "agents/redteam_agent.py",
+      "line": 23,
+      "methods": []
+    },
+    {
+      "name": "load_prompts",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 27,
+      "signature": "(engine_path, primary_stack)"
+    },
+    {
+      "name": "call_gemini",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 44,
+      "signature": "(api_key, model, system_prompt, user_payload)"
+    },
+    {
+      "name": "gh_api",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 76,
+      "signature": "(method, path, token, payload)"
+    },
+    {
+      "name": "find_existing_pr_issue",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 95,
+      "signature": "(repo, pr_number, token)"
+    },
+    {
+      "name": "upsert_security_issue",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 104,
+      "signature": "(repo, pr_number, title, body, labels, token)"
+    },
+    {
+      "name": "close_pr_issue_if_open",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 123,
+      "signature": "(repo, pr_number, token, model_used)"
+    },
+    {
+      "name": "format_bilingual_report",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 138,
+      "signature": "(pr_number, pr_title, model_used, result, blocking)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "agents/redteam_agent.py",
+      "line": 178,
+      "signature": "()"
+    }
+  ],
+  "contract_verification": {
+    "reusable_workflows_count": 11,
+    "total_workflows_count": 14,
+    "composite_actions_count": 12,
+    "third_party_sha40_pinning_pct": 100.0,
+    "lf_line_endings_enforced": true,
+    "secrets_inherit_occurrences": 0,
+    "gate_status_repo_count": 39,
+    "actual_org_repo_count": 40,
+    "policy_drift": "configs/gate-status.json still declares total_enforced_repositories=39 (missing audit-engine REPO-040); semgrep-custom-rules.yml marks unpinned external actions as WARNING instead of ERROR"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "ci-actions",
+      "target": "task-hub",
+      "relation": "validates_hub_issues_and_xp_metadata"
+    },
+    {
+      "source": "ci-actions",
+      "target": "audit-engine",
+      "relation": "enforces_4_gates_and_audited_by_plane_a"
+    },
+    {
+      "source": "ci-actions",
+      "target": "github-bale-router",
+      "relation": "triggers_killswitch_watcher_on_gate_status"
+    },
+    {
+      "source": "ci-actions",
+      "target": "security-http3-api",
+      "relation": "runs_http3_policy_validation_on_prs"
+    },
+    {
+      "source": "ci-actions",
+      "target": ".github",
+      "relation": "replaces_legacy_org_workflow_templates"
+    },
+    {
+      "source": "ci-actions",
+      "target": "code-graph",
+      "relation": "integrates_pr_blast_radius_checks"
+    }
+  ]
+}
