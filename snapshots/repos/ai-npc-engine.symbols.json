@@ -1,0 +1,1315 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T20:30:00Z",
+  "repo_id": "REPO-039",
+  "operational_alias_id": "REPO-039",
+  "repo_slug": "ai-npc-engine",
+  "full_name": "WORLD-OF-METARANG/ai-npc-engine",
+  "baseline_commit_sha": "d65cf3925e49a8708623a0b87eb704a528ff9e1d",
+  "taxonomy": {
+    "science_branch": "ai-mcp-graph",
+    "execution_plane": "Backend-Go-Laravel",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 77
+  },
+  "metrics": {
+    "total_repository_files": 298,
+    "committed_pyc_binaries": 16,
+    "source_and_workflow_loc": 10777,
+    "test_files": 13,
+    "test_cases": 18,
+    "test_loc": 625,
+    "total_code_loc": 11402,
+    "total_exported_symbols": 163
+  },
+  "entrypoints": [
+    "Dockerfile",
+    "docker-compose.yml",
+    "MetaRangNPC/asgi.py",
+    "AgentAPI/views.py",
+    "realtime_agent/worker.py",
+    "services/stt_server.py",
+    "services/llm_server.py",
+    "TTS/tts_server.py",
+    "VC/vc_server.py",
+    "UnityWebSocketClient.cs"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "django": "5.2.15 + channels 4.0.0 + djangorestframework + drf-spectacular + celery 5.3.4",
+      "realtime-pipeline": "livekit-agents + httpx + fastapi + uvicorn + prometheus-client + opentelemetry",
+      "ai-ml-stack": "openai-whisper + langchain + faiss + ollama (dorna2) + Coqui TTS + FreeVC/WavLM (torch 2.4.0/2.6.0/1.13.1)"
+    },
+    "dev": {
+      "unittest/pytest": "Django TestCase + FastAPI TestClient (18 active tests across 5 files)"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "AgentSessionAdmin",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/admin.py",
+      "line": 7
+    },
+    {
+      "name": "AgentApiConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/apps.py",
+      "line": 4
+    },
+    {
+      "name": "create_participant_token",
+      "kind": "function",
+      "exported": true,
+      "file": "AgentAPI/livekit.py",
+      "line": 11,
+      "signature": "()"
+    },
+    {
+      "name": "provision_room_and_agent",
+      "kind": "async_function",
+      "exported": true,
+      "file": "AgentAPI/livekit.py",
+      "line": 33,
+      "signature": "()"
+    },
+    {
+      "name": "delete_room",
+      "kind": "async_function",
+      "exported": true,
+      "file": "AgentAPI/livekit.py",
+      "line": 70,
+      "signature": "(room_name)"
+    },
+    {
+      "name": "AgentSession",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/models.py",
+      "line": 8
+    },
+    {
+      "name": "AgentSessionCreateSerializer",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/serializers.py",
+      "line": 6
+    },
+    {
+      "name": "AgentSessionResponseSerializer",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/serializers.py",
+      "line": 32
+    },
+    {
+      "name": "ErrorSerializer",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/serializers.py",
+      "line": 40
+    },
+    {
+      "name": "HealthSerializer",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/serializers.py",
+      "line": 45
+    },
+    {
+      "name": "AgentSessionCreateView",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/views.py",
+      "line": 39
+    },
+    {
+      "name": "AgentSessionDeleteView",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/views.py",
+      "line": 149
+    },
+    {
+      "name": "LiveHealthView",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/views.py",
+      "line": 187
+    },
+    {
+      "name": "ReadyHealthView",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/views.py",
+      "line": 196
+    },
+    {
+      "name": "MetricsView",
+      "kind": "class",
+      "exported": true,
+      "file": "AgentAPI/views.py",
+      "line": 227
+    },
+    {
+      "name": "RAGChatConsumer",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/consumers.py",
+      "line": 4
+    },
+    {
+      "name": "Command",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/management/commands/rebuild_vectorstore.py",
+      "line": 6
+    },
+    {
+      "name": "voice_sample_path",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/models.py",
+      "line": 7,
+      "signature": "(instance, filename)"
+    },
+    {
+      "name": "VoiceSample",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/models.py",
+      "line": 17
+    },
+    {
+      "name": "RAGService",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rag_service.py",
+      "line": 16
+    },
+    {
+      "name": "VectorStoreManager",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rag_system.py",
+      "line": 27
+    },
+    {
+      "name": "MemoryManager",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rag_system.py",
+      "line": 105
+    },
+    {
+      "name": "RSSUpdater",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rag_system.py",
+      "line": 164
+    },
+    {
+      "name": "RAGSession",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rag_system.py",
+      "line": 299
+    },
+    {
+      "name": "RSSIngestResult",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rss_ingestor.py",
+      "line": 33
+    },
+    {
+      "name": "RSSIngestor",
+      "kind": "class",
+      "exported": true,
+      "file": "LLM/rss_ingestor.py",
+      "line": 40
+    },
+    {
+      "name": "extract_text_from_file",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/utils.py",
+      "line": 5,
+      "signature": "(file_path)"
+    },
+    {
+      "name": "get_user_id",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 31,
+      "signature": "(request)"
+    },
+    {
+      "name": "get_user_memory_path",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 52,
+      "signature": "(user_id)"
+    },
+    {
+      "name": "get_user_vector_store_path",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 61,
+      "signature": "(user_id)"
+    },
+    {
+      "name": "resolve_vector_store_path",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 67,
+      "signature": "(user_id)"
+    },
+    {
+      "name": "list_available_vector_stores",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 75,
+      "signature": "()"
+    },
+    {
+      "name": "chat_page",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 123,
+      "signature": "(request)"
+    },
+    {
+      "name": "rag_chat_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 135,
+      "signature": "(request)"
+    },
+    {
+      "name": "tts_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 253,
+      "signature": "(request)"
+    },
+    {
+      "name": "upload_rss_feed",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 295,
+      "signature": "(request)"
+    },
+    {
+      "name": "upload_single_url",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 368,
+      "signature": "(request)"
+    },
+    {
+      "name": "upload_files",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 429,
+      "signature": "(request)"
+    },
+    {
+      "name": "vector_store_rebuild_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 489,
+      "signature": "(request)"
+    },
+    {
+      "name": "list_vector_stores_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 542,
+      "signature": "(request)"
+    },
+    {
+      "name": "_voice_sample_dict",
+      "kind": "function",
+      "exported": false,
+      "file": "LLM/views.py",
+      "line": 569,
+      "signature": "(sample)"
+    },
+    {
+      "name": "voice_samples_page",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 579,
+      "signature": "(request)"
+    },
+    {
+      "name": "voice_samples_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 585,
+      "signature": "(request)"
+    },
+    {
+      "name": "voice_sample_delete_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 608,
+      "signature": "(request, sample_id)"
+    },
+    {
+      "name": "vc_convert_api",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/views.py",
+      "line": 625,
+      "signature": "(request)"
+    },
+    {
+      "name": "_default_vector_store_path",
+      "kind": "function",
+      "exported": false,
+      "file": "LLM/warmup.py",
+      "line": 11,
+      "signature": "()"
+    },
+    {
+      "name": "_warmup",
+      "kind": "function",
+      "exported": false,
+      "file": "LLM/warmup.py",
+      "line": 17,
+      "signature": "()"
+    },
+    {
+      "name": "_keepalive_loop",
+      "kind": "function",
+      "exported": false,
+      "file": "LLM/warmup.py",
+      "line": 55,
+      "signature": "(interval)"
+    },
+    {
+      "name": "_start_keepalive_thread",
+      "kind": "function",
+      "exported": false,
+      "file": "LLM/warmup.py",
+      "line": 71,
+      "signature": "()"
+    },
+    {
+      "name": "schedule_rag_warmup",
+      "kind": "function",
+      "exported": true,
+      "file": "LLM/warmup.py",
+      "line": 87,
+      "signature": "()"
+    },
+    {
+      "name": "debug_task",
+      "kind": "function",
+      "exported": true,
+      "file": "MetaRangNPC/celery.py",
+      "line": 13,
+      "signature": "(self)"
+    },
+    {
+      "name": "env_bool",
+      "kind": "function",
+      "exported": true,
+      "file": "MetaRangNPC/settings.py",
+      "line": 12,
+      "signature": "(name, default)"
+    },
+    {
+      "name": "env_list",
+      "kind": "function",
+      "exported": true,
+      "file": "MetaRangNPC/settings.py",
+      "line": 19,
+      "signature": "(name, default)"
+    },
+    {
+      "name": "Admin",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/admin.py",
+      "line": 6
+    },
+    {
+      "name": "SttConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/apps.py",
+      "line": 4
+    },
+    {
+      "name": "AudioTranscriptionConsumer",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/consumers.py",
+      "line": 15
+    },
+    {
+      "name": "WhisperTrainingForm",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/forms.py",
+      "line": 5
+    },
+    {
+      "name": "random_name",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/models.py",
+      "line": 4,
+      "signature": "()"
+    },
+    {
+      "name": "AudioRecording",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/models.py",
+      "line": 7
+    },
+    {
+      "name": "FineTuningJob",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/models.py",
+      "line": 16
+    },
+    {
+      "name": "run_training_sequence",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/tasks.py",
+      "line": 10,
+      "signature": "(self)"
+    },
+    {
+      "name": "training_sequence",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/utils.py",
+      "line": 32,
+      "signature": "(dataset_dir, output_dir, language, WHISPER_MODEL_CHOICE, fp16, save_steps, eval_steps, load_best_model_at_end, task_id)"
+    },
+    {
+      "name": "home",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 32,
+      "signature": "(request)"
+    },
+    {
+      "name": "_resolve_model_key",
+      "kind": "function",
+      "exported": false,
+      "file": "STT/views.py",
+      "line": 82,
+      "signature": "(model_choice)"
+    },
+    {
+      "name": "get_whisper_model",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 112,
+      "signature": "(model_choice)"
+    },
+    {
+      "name": "get_user_id_for_llm",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 122,
+      "signature": "(request)"
+    },
+    {
+      "name": "get_user_memory_path_for_llm",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 142,
+      "signature": "(user_id)"
+    },
+    {
+      "name": "record_audio",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 153,
+      "signature": "(request)"
+    },
+    {
+      "name": "delete_recording",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 312,
+      "signature": "(request, recording_id)"
+    },
+    {
+      "name": "WhisperTrainingView",
+      "kind": "class",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 349
+    },
+    {
+      "name": "training_status",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 404,
+      "signature": "(request)"
+    },
+    {
+      "name": "create_sample_dataset",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 424,
+      "signature": "(request)"
+    },
+    {
+      "name": "websocket_test",
+      "kind": "function",
+      "exported": true,
+      "file": "STT/views.py",
+      "line": 537,
+      "signature": "(request)"
+    },
+    {
+      "name": "clean_text",
+      "kind": "function",
+      "exported": true,
+      "file": "TTS/tts_server.py",
+      "line": 66,
+      "signature": "(text)"
+    },
+    {
+      "name": "synthesize_wav_bytes",
+      "kind": "function",
+      "exported": true,
+      "file": "TTS/tts_server.py",
+      "line": 75,
+      "signature": "(text)"
+    },
+    {
+      "name": "Handler",
+      "kind": "class",
+      "exported": true,
+      "file": "TTS/tts_server.py",
+      "line": 97
+    },
+    {
+      "name": "UnityWebSocketClient",
+      "kind": "class",
+      "exported": true,
+      "file": "UnityWebSocketClient.cs",
+      "line": 10
+    },
+    {
+      "name": "ResidualCouplingBlock",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 15
+    },
+    {
+      "name": "Encoder",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 48
+    },
+    {
+      "name": "Generator",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 80
+    },
+    {
+      "name": "DiscriminatorP",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 135
+    },
+    {
+      "name": "DiscriminatorS",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 172
+    },
+    {
+      "name": "MultiPeriodDiscriminator",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 200
+    },
+    {
+      "name": "SpeakerEncoder",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 225
+    },
+    {
+      "name": "SynthesizerTrn",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/models.py",
+      "line": 267
+    },
+    {
+      "name": "get_cmodel",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 22,
+      "signature": "(rank)"
+    },
+    {
+      "name": "get_content",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 31,
+      "signature": "(cmodel, y)"
+    },
+    {
+      "name": "transform",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 38,
+      "signature": "(mel, height)"
+    },
+    {
+      "name": "stretch",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 51,
+      "signature": "(mel, width)"
+    },
+    {
+      "name": "load_checkpoint",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 55,
+      "signature": "(checkpoint_path, model, optimizer, strict)"
+    },
+    {
+      "name": "save_checkpoint",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 85,
+      "signature": "(model, optimizer, learning_rate, iteration, checkpoint_path)"
+    },
+    {
+      "name": "summarize",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 98,
+      "signature": "(writer, global_step, scalars, histograms, images, audios, audio_sampling_rate)"
+    },
+    {
+      "name": "latest_checkpoint_path",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 109,
+      "signature": "(dir_path, regex)"
+    },
+    {
+      "name": "plot_spectrogram_to_numpy",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 117,
+      "signature": "(spectrogram)"
+    },
+    {
+      "name": "plot_alignment_to_numpy",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 143,
+      "signature": "(alignment, info)"
+    },
+    {
+      "name": "load_wav_to_torch",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 172,
+      "signature": "(full_path)"
+    },
+    {
+      "name": "load_filepaths_and_text",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 177,
+      "signature": "(filename, split)"
+    },
+    {
+      "name": "get_hparams",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 183,
+      "signature": "(init)"
+    },
+    {
+      "name": "get_hparams_from_dir",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 213,
+      "signature": "(model_dir)"
+    },
+    {
+      "name": "get_hparams_from_file",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 224,
+      "signature": "(config_path)"
+    },
+    {
+      "name": "check_git_hash",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 233,
+      "signature": "(model_dir)"
+    },
+    {
+      "name": "get_logger",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 253,
+      "signature": "(model_dir, filename)"
+    },
+    {
+      "name": "HParams",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/utils.py",
+      "line": 268
+    },
+    {
+      "name": "_resolve_sample",
+      "kind": "function",
+      "exported": false,
+      "file": "VC/vc_server.py",
+      "line": 110,
+      "signature": "(filename)"
+    },
+    {
+      "name": "_target_repr",
+      "kind": "function",
+      "exported": false,
+      "file": "VC/vc_server.py",
+      "line": 121,
+      "signature": "(filename)"
+    },
+    {
+      "name": "convert",
+      "kind": "function",
+      "exported": true,
+      "file": "VC/vc_server.py",
+      "line": 158,
+      "signature": "(source_wav_bytes, target_filename)"
+    },
+    {
+      "name": "Handler",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/vc_server.py",
+      "line": 181
+    },
+    {
+      "name": "WavLMConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/wavlm/WavLM.py",
+      "line": 162
+    },
+    {
+      "name": "WavLM",
+      "kind": "class",
+      "exported": true,
+      "file": "VC/wavlm/WavLM.py",
+      "line": 220
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "manage.py",
+      "line": 7,
+      "signature": "()"
+    },
+    {
+      "name": "ConfigurationError",
+      "kind": "class",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 9
+    },
+    {
+      "name": "env_bool",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 13,
+      "signature": "(name, default)"
+    },
+    {
+      "name": "env_int",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 25,
+      "signature": "(name, default)"
+    },
+    {
+      "name": "env_float",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 35,
+      "signature": "(name, default)"
+    },
+    {
+      "name": "require_env",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 45,
+      "signature": "(name)"
+    },
+    {
+      "name": "validate_url",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 52,
+      "signature": "(name, value, schemes)"
+    },
+    {
+      "name": "safe_identifier",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 60,
+      "signature": "(value)"
+    },
+    {
+      "name": "AgentSettings",
+      "kind": "class",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 67
+    },
+    {
+      "name": "data_root",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/config.py",
+      "line": 141,
+      "signature": "()"
+    },
+    {
+      "name": "TranscriptionEvent",
+      "kind": "class",
+      "exported": true,
+      "file": "pipeline_core/contracts.py",
+      "line": 14
+    },
+    {
+      "name": "PipelineStateEvent",
+      "kind": "class",
+      "exported": true,
+      "file": "pipeline_core/contracts.py",
+      "line": 48
+    },
+    {
+      "name": "PipelineErrorEvent",
+      "kind": "class",
+      "exported": true,
+      "file": "pipeline_core/contracts.py",
+      "line": 72
+    },
+    {
+      "name": "JsonFormatter",
+      "kind": "class",
+      "exported": true,
+      "file": "pipeline_core/observability.py",
+      "line": 14
+    },
+    {
+      "name": "configure_observability",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/observability.py",
+      "line": 46,
+      "signature": "(service)"
+    },
+    {
+      "name": "get_tracer",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/observability.py",
+      "line": 93,
+      "signature": "(name)"
+    },
+    {
+      "name": "inject_trace_headers",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/observability.py",
+      "line": 102,
+      "signature": "(headers)"
+    },
+    {
+      "name": "extract_trace_context",
+      "kind": "function",
+      "exported": true,
+      "file": "pipeline_core/observability.py",
+      "line": 112,
+      "signature": "(headers)"
+    },
+    {
+      "name": "_NoopSpan",
+      "kind": "class",
+      "exported": false,
+      "file": "pipeline_core/observability.py",
+      "line": 121
+    },
+    {
+      "name": "_NoopTracer",
+      "kind": "class",
+      "exported": false,
+      "file": "pipeline_core/observability.py",
+      "line": 138
+    },
+    {
+      "name": "EndpointConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "realtime_agent/audio.py",
+      "line": 15
+    },
+    {
+      "name": "EnergyEndpointDetector",
+      "kind": "class",
+      "exported": true,
+      "file": "realtime_agent/audio.py",
+      "line": 26
+    },
+    {
+      "name": "wav_to_pcm16_mono",
+      "kind": "function",
+      "exported": true,
+      "file": "realtime_agent/audio.py",
+      "line": 95,
+      "signature": "(wav_bytes, output_rate)"
+    },
+    {
+      "name": "pcm_frames",
+      "kind": "function",
+      "exported": true,
+      "file": "realtime_agent/audio.py",
+      "line": 117,
+      "signature": "(pcm)"
+    },
+    {
+      "name": "PipelineServiceError",
+      "kind": "class",
+      "exported": true,
+      "file": "realtime_agent/client.py",
+      "line": 14
+    },
+    {
+      "name": "PipelineClient",
+      "kind": "class",
+      "exported": true,
+      "file": "realtime_agent/client.py",
+      "line": 20
+    },
+    {
+      "name": "SentenceBuffer",
+      "kind": "class",
+      "exported": true,
+      "file": "realtime_agent/worker.py",
+      "line": 48
+    },
+    {
+      "name": "accept_request",
+      "kind": "async_function",
+      "exported": true,
+      "file": "realtime_agent/worker.py",
+      "line": 77,
+      "signature": "(request)"
+    },
+    {
+      "name": "send_event",
+      "kind": "async_function",
+      "exported": true,
+      "file": "realtime_agent/worker.py",
+      "line": 91,
+      "signature": "(ctx, destination, event)"
+    },
+    {
+      "name": "play_wav",
+      "kind": "async_function",
+      "exported": true,
+      "file": "realtime_agent/worker.py",
+      "line": 100,
+      "signature": "(source, wav_bytes, on_first_frame)"
+    },
+    {
+      "name": "handle_turn",
+      "kind": "async_function",
+      "exported": true,
+      "file": "realtime_agent/worker.py",
+      "line": 116,
+      "signature": "()"
+    },
+    {
+      "name": "realtime_session",
+      "kind": "async_function",
+      "exported": true,
+      "file": "realtime_agent/worker.py",
+      "line": 339,
+      "signature": "(ctx)"
+    },
+    {
+      "name": "http_check",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/healthcheck.py",
+      "line": 11,
+      "signature": "(name, url)"
+    },
+    {
+      "name": "tcp_check",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/healthcheck.py",
+      "line": 22,
+      "signature": "(name, host, port)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/healthcheck.py",
+      "line": 33,
+      "signature": "()"
+    },
+    {
+      "name": "run",
+      "kind": "async_function",
+      "exported": true,
+      "file": "scripts/livekit_smoke.py",
+      "line": 21,
+      "signature": "(api_url, wav_file, timeout, livekit_url_override, voice_sample_id)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/livekit_smoke.py",
+      "line": 148,
+      "signature": "()"
+    },
+    {
+      "name": "ChatRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 41
+    },
+    {
+      "name": "Runtime",
+      "kind": "class",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 48
+    },
+    {
+      "name": "lifespan",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 58,
+      "signature": "(_app)"
+    },
+    {
+      "name": "live",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 74,
+      "signature": "()"
+    },
+    {
+      "name": "ready",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 79,
+      "signature": "()"
+    },
+    {
+      "name": "metrics",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 92,
+      "signature": "()"
+    },
+    {
+      "name": "_resolve_store",
+      "kind": "function",
+      "exported": false,
+      "file": "services/llm_server.py",
+      "line": 96,
+      "signature": "(name)"
+    },
+    {
+      "name": "_user_memory_path",
+      "kind": "function",
+      "exported": false,
+      "file": "services/llm_server.py",
+      "line": 118,
+      "signature": "(user_id)"
+    },
+    {
+      "name": "chat_stream",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/llm_server.py",
+      "line": 126,
+      "signature": "(payload, request, x_session_id, x_turn_id)"
+    },
+    {
+      "name": "TranscriptionJob",
+      "kind": "class",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 30
+    },
+    {
+      "name": "WhisperRuntime",
+      "kind": "class",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 37
+    },
+    {
+      "name": "lifespan",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 102,
+      "signature": "(_app)"
+    },
+    {
+      "name": "live",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 112,
+      "signature": "()"
+    },
+    {
+      "name": "ready",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 117,
+      "signature": "()"
+    },
+    {
+      "name": "metrics",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 124,
+      "signature": "()"
+    },
+    {
+      "name": "transcribe",
+      "kind": "async_function",
+      "exported": true,
+      "file": "services/stt_server.py",
+      "line": 129,
+      "signature": "(request, x_session_id, x_turn_id, x_sample_rate, x_channels)"
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "target_repo": "world-3d-client",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "world-3d-server",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "sso-core",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "shared-contracts",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "ai-mcp-server",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

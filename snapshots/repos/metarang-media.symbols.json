@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T20:30:00Z",
+  "repo_id": "REPO-011",
+  "operational_alias_id": "REPO-035",
+  "repo_slug": "metarang-media",
+  "full_name": "WORLD-OF-METARANG/metarang-media",
+  "baseline_commit_sha": "5e358511c219b2df9dbf875371a435de7d4ebe87",
+  "taxonomy": {
+    "science_branch": "ai-mcp-graph",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 86
+  },
+  "metrics": {
+    "total_repository_files": 42,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 220,
+    "test_files": 1,
+    "test_cases": 1,
+    "test_loc": 43,
+    "total_code_loc": 263,
+    "total_exported_symbols": 6
+  },
+  "entrypoints": [
+    "package.json",
+    "scripts/build-seo-geo-index.mjs",
+    "llms.txt",
+    "llms-full.txt",
+    "sitemap-discussions.xml",
+    "config/discussion-categories.json",
+    "config/media-channels.json",
+    "config/scoring-weights.json"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "node": ">=22.0.0 (zero external npm dependencies)"
+    },
+    "dev": {
+      "node:test": "Node.js 22 built-in test runner"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "MIN_PROSE_WORDS_PER_LANG",
+      "kind": "const",
+      "exported": true,
+      "file": "scripts/build-seo-geo-index.mjs",
+      "line": 6
+    },
+    {
+      "name": "countPureProseWords",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/build-seo-geo-index.mjs",
+      "line": 8,
+      "signature": "(markdownText)"
+    },
+    {
+      "name": "validateLongFormDepth",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/build-seo-geo-index.mjs",
+      "line": 18,
+      "signature": "(proseEn, proseFa, minWords = MIN_PROSE_WORDS_PER_LANG)"
+    },
+    {
+      "name": "buildBilingualSeoGeoRecord",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/build-seo-geo-index.mjs",
+      "line": 36,
+      "signature": "(item)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": false,
+      "file": "scripts/build-seo-geo-index.mjs",
+      "line": 100,
+      "signature": "()"
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "target_repo": "task-hub",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "github-bale-router",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "audit-engine",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "repo-topology",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "i18n-engine",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

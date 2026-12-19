@@ -1,0 +1,459 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T20:30:00Z",
+  "repo_id": "REPO-009",
+  "operational_alias_id": "REPO-009",
+  "repo_slug": "code-graph",
+  "full_name": "WORLD-OF-METARANG/code-graph",
+  "baseline_commit_sha": "819c3c1ae5a56a0af420f0f1dc61c61dd6a4d7c5",
+  "taxonomy": {
+    "science_branch": "ai-mcp-graph",
+    "execution_plane": "Edge-Worker",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 81
+  },
+  "metrics": {
+    "total_repository_files": 45,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 1702,
+    "test_files": 6,
+    "test_cases": 7,
+    "test_loc": 245,
+    "total_code_loc": 1947,
+    "total_exported_symbols": 51
+  },
+  "entrypoints": [
+    "indexer/cmd/codegraph-indexer/main.go",
+    "gateway/wrangler.toml",
+    "gateway/src/index.ts",
+    "gateway/migrations/0001_initial_graph.sql",
+    "gateway/migrations/0002_repo_topology_federation.sql"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "go-indexer": "Go 1.23 stdlib only (0 external Go dependencies)",
+      "gateway-deps": "@modelcontextprotocol/sdk@^1.12.0 (unused), zod@^3.24.2 (unused)",
+      "cloudflare-bindings": "CODE_GRAPH_DB (D1), CODE_GRAPH_KV (KV), AI, BALE_ROUTER (BaleRouterRPC)"
+    },
+    "dev": {
+      "@cloudflare/workers-types": "^4.20250401.0",
+      "typescript": "^5.8.2",
+      "vitest": "^3.1.1",
+      "wrangler": "^4.10.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/deploy-worker.yml",
+      "kind": "workflow",
+      "display_name": "Deploy Cloudflare Worker & D1 Migrations",
+      "file": ".github/workflows/deploy-worker.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/incremental-index.yml",
+      "kind": "workflow",
+      "display_name": "Incremental Code-Graph Indexer",
+      "file": ".github/workflows/incremental-index.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/nightly-self-heal.yml",
+      "kind": "workflow",
+      "display_name": "Nightly Self-Healing Graph Sync",
+      "file": ".github/workflows/nightly-self-heal.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/pr-blast-radius-gate.yml",
+      "kind": "workflow",
+      "display_name": "Code-Graph CI & Ephemeral PR Blast-Radius Gate",
+      "file": ".github/workflows/pr-blast-radius-gate.yml",
+      "line": 1
+    },
+    {
+      "name": "ContextLimits",
+      "kind": "interface",
+      "exported": true,
+      "file": "gateway/src/graph/contextGovernor.ts",
+      "line": 1
+    },
+    {
+      "name": "enforceContextLimits",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/contextGovernor.ts",
+      "line": 6,
+      "signature": "()"
+    },
+    {
+      "name": "SlicedSymbol",
+      "kind": "interface",
+      "exported": true,
+      "file": "gateway/src/graph/contextGovernor.ts",
+      "line": 20
+    },
+    {
+      "name": "sliceSymbolRow",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/contextGovernor.ts",
+      "line": 30,
+      "signature": "(row: Record<string, unknown>)"
+    },
+    {
+      "name": "getBlastRadius",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/d1Queries.ts",
+      "line": 4,
+      "signature": "()"
+    },
+    {
+      "name": "traceCallChain",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/d1Queries.ts",
+      "line": 64,
+      "signature": "()"
+    },
+    {
+      "name": "findSymbolReferences",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/d1Queries.ts",
+      "line": 116,
+      "signature": "()"
+    },
+    {
+      "name": "searchSymbolsFTS5",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/d1Queries.ts",
+      "line": 136,
+      "signature": "()"
+    },
+    {
+      "name": "getRepoTopologyImpact",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/d1Queries.ts",
+      "line": 171,
+      "signature": "()"
+    },
+    {
+      "name": "exportArchitectureGraph",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/graph/d1Queries.ts",
+      "line": 217,
+      "signature": "()"
+    },
+    {
+      "name": "CodeGraphRPC",
+      "kind": "class",
+      "exported": true,
+      "file": "gateway/src/index.ts",
+      "line": 18
+    },
+    {
+      "name": "CodeGraphRPC.exportArchitectureGraph",
+      "kind": "rpc_method",
+      "exported": true,
+      "file": "gateway/src/index.ts",
+      "line": 84,
+      "signature": "(format: \"json\" = \"json\")"
+    },
+    {
+      "name": "CodeGraphRPC.exportTaskHubArchitectureGraph",
+      "kind": "rpc_method",
+      "exported": true,
+      "file": "gateway/src/index.ts",
+      "line": 91,
+      "signature": "()"
+    },
+    {
+      "name": "CodeGraphRPC.invalidateRepoCache",
+      "kind": "rpc_method",
+      "exported": true,
+      "file": "gateway/src/index.ts",
+      "line": 96,
+      "signature": "(repoName: string)"
+    },
+    {
+      "name": "CodeGraphRPC.fetch",
+      "kind": "rpc_method",
+      "exported": true,
+      "file": "gateway/src/index.ts",
+      "line": 105,
+      "signature": "(request: Request, env: Env)"
+    },
+    {
+      "name": "checkRateLimit",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/middleware/rateLimiter.ts",
+      "line": 3,
+      "signature": "()"
+    },
+    {
+      "name": "logStructured",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/middleware/telemetry.ts",
+      "line": 3,
+      "signature": "()"
+    },
+    {
+      "name": "notifyBaleCritical",
+      "kind": "function",
+      "exported": true,
+      "file": "gateway/src/middleware/telemetry.ts",
+      "line": 19,
+      "signature": "()"
+    },
+    {
+      "name": "BaleRouterRPC",
+      "kind": "interface",
+      "exported": true,
+      "file": "gateway/src/types/env.ts",
+      "line": 1
+    },
+    {
+      "name": "Env",
+      "kind": "interface",
+      "exported": true,
+      "file": "gateway/src/types/env.ts",
+      "line": 9
+    },
+    {
+      "name": "CallerTier",
+      "kind": "type",
+      "exported": true,
+      "file": "gateway/src/types/env.ts",
+      "line": 24
+    },
+    {
+      "name": "ArchitectureGraphV2",
+      "kind": "interface",
+      "exported": true,
+      "file": "gateway/src/types/env.ts",
+      "line": 26
+    },
+    {
+      "name": "dnaGuardDoc",
+      "kind": "struct",
+      "exported": false,
+      "file": "indexer/cmd/codegraph-indexer/main.go",
+      "line": 17
+    },
+    {
+      "name": "defaultSeedGraph",
+      "kind": "function",
+      "exported": false,
+      "file": "indexer/cmd/codegraph-indexer/main.go",
+      "line": 23,
+      "signature": "()"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": false,
+      "file": "indexer/cmd/codegraph-indexer/main.go",
+      "line": 41,
+      "signature": "()"
+    },
+    {
+      "name": "topologyRepoEntry",
+      "kind": "struct",
+      "exported": false,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 14
+    },
+    {
+      "name": "topologyReposWrapper",
+      "kind": "struct",
+      "exported": false,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 22
+    },
+    {
+      "name": "topologyEdgeEntry",
+      "kind": "struct",
+      "exported": false,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 26
+    },
+    {
+      "name": "topologyEdgesDoc",
+      "kind": "struct",
+      "exported": false,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 33
+    },
+    {
+      "name": "MapDomainLayerToGraphLayer",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 38,
+      "signature": "(repoName, domainLayer string)"
+    },
+    {
+      "name": "MapRelationToCycle",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 59,
+      "signature": "(source, target, relationType string)"
+    },
+    {
+      "name": "formatLabel",
+      "kind": "function",
+      "exported": false,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 75,
+      "signature": "(slug string)"
+    },
+    {
+      "name": "BuildGraphFromTopologyDir",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 89,
+      "signature": "(topologyDir string)"
+    },
+    {
+      "name": "WriteArchitectureGraphV2",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/exporter/taskhub_graph.go",
+      "line": 172,
+      "signature": "(outPath string, nodes []model.RepoNode, edges []model.RepoEdge)"
+    },
+    {
+      "name": "RunCrossRepoPipeline",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/linker/pipeline.go",
+      "line": 14,
+      "signature": "(symbols []model.Symbol)"
+    },
+    {
+      "name": "RepoNode",
+      "kind": "struct",
+      "exported": true,
+      "file": "indexer/internal/model/graph.go",
+      "line": 4
+    },
+    {
+      "name": "RepoEdge",
+      "kind": "struct",
+      "exported": true,
+      "file": "indexer/internal/model/graph.go",
+      "line": 13
+    },
+    {
+      "name": "ArchitectureGraphV2",
+      "kind": "struct",
+      "exported": true,
+      "file": "indexer/internal/model/graph.go",
+      "line": 20
+    },
+    {
+      "name": "Symbol",
+      "kind": "struct",
+      "exported": true,
+      "file": "indexer/internal/model/graph.go",
+      "line": 27
+    },
+    {
+      "name": "Edge",
+      "kind": "struct",
+      "exported": true,
+      "file": "indexer/internal/model/graph.go",
+      "line": 41
+    },
+    {
+      "name": "PRImpactReport",
+      "kind": "struct",
+      "exported": true,
+      "file": "indexer/internal/overlay/pr_blast_radius.go",
+      "line": 11
+    },
+    {
+      "name": "ComputeEphemeralOverlay",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/overlay/pr_blast_radius.go",
+      "line": 24,
+      "signature": "(repo string, changedFiles []string, baseEdges []model.Edge)"
+    },
+    {
+      "name": "makeSymbolID",
+      "kind": "function",
+      "exported": false,
+      "file": "indexer/internal/scanner/scanner.go",
+      "line": 28,
+      "signature": "(repo, relPath, kind, name string, line int)"
+    },
+    {
+      "name": "ScanRepositoryConcurrent",
+      "kind": "function",
+      "exported": true,
+      "file": "indexer/internal/scanner/scanner.go",
+      "line": 34,
+      "signature": "(repoID, rootDir string, workers int)"
+    },
+    {
+      "name": "extractFileSymbols",
+      "kind": "function",
+      "exported": false,
+      "file": "indexer/internal/scanner/scanner.go",
+      "line": 105,
+      "signature": "(repoID, fullPath, relPath string)"
+    },
+    {
+      "name": "parseGoAST",
+      "kind": "function",
+      "exported": false,
+      "file": "indexer/internal/scanner/scanner.go",
+      "line": 189,
+      "signature": "(repoID, fullPath, relPath string)"
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "target_repo": "ai-mcp-server",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "task-hub",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "repo-topology",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "ci-actions",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "github-bale-router",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "audit-engine",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

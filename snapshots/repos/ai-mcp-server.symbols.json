@@ -1,0 +1,309 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T20:30:00Z",
+  "repo_id": "REPO-038",
+  "operational_alias_id": "REPO-038",
+  "repo_slug": "ai-mcp-server",
+  "full_name": "WORLD-OF-METARANG/ai-mcp-server",
+  "baseline_commit_sha": "bf4e5852bec5d7e04da860f152ba90aa9a71b286",
+  "taxonomy": {
+    "science_branch": "ai-mcp-graph",
+    "execution_plane": "Edge-Worker",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 93
+  },
+  "metrics": {
+    "total_repository_files": 31,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 1338,
+    "test_files": 1,
+    "test_cases": 4,
+    "test_loc": 243,
+    "total_code_loc": 1581,
+    "total_exported_symbols": 31
+  },
+  "entrypoints": [
+    "wrangler.toml",
+    "src/index.ts",
+    "src/core/server.ts",
+    "src/tools/index.ts",
+    "src/resources/index.ts",
+    "src/prompts/index.ts"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "cloudflare-workers": "compatibility_date=2026-12-01 (zero npm runtime deps)",
+      "service_bindings": "CODE_GRAPH (CodeGraphRPC), BALE_ROUTER (BaleRouterRPC)",
+      "kv_binding": "MCP_EDGE_CACHE (declared in Env, missing from wrangler.toml)"
+    },
+    "dev": {
+      "@cloudflare/workers-types": "^4.20250214.0",
+      "typescript": "^5.8.2",
+      "node:test": "Node.js 22 built-in test runner"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/deploy-edge-worker.yml",
+      "kind": "workflow",
+      "display_name": "Deploy Cloudflare Edge Dual-MCP Gateway",
+      "file": ".github/workflows/deploy-edge-worker.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "ResolvedGatewayConfig",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/core/config.ts",
+      "line": 3
+    },
+    {
+      "name": "resolveConfig",
+      "kind": "function",
+      "exported": true,
+      "file": "src/core/config.ts",
+      "line": 17,
+      "signature": "(env: Env = {})"
+    },
+    {
+      "name": "jsonResponse",
+      "kind": "function",
+      "exported": false,
+      "file": "src/core/server.ts",
+      "line": 20,
+      "signature": "(body: unknown, status = 200, extraHeaders: Record<string, string> = {})"
+    },
+    {
+      "name": "dispatchJsonRpc",
+      "kind": "function",
+      "exported": false,
+      "file": "src/core/server.ts",
+      "line": 31,
+      "signature": "()"
+    },
+    {
+      "name": "handleEdgeRequest",
+      "kind": "function",
+      "exported": true,
+      "file": "src/core/server.ts",
+      "line": 132,
+      "signature": "(request: Request, env: Env = {})"
+    },
+    {
+      "name": "sha256Hex",
+      "kind": "function",
+      "exported": false,
+      "file": "src/edge/cache.ts",
+      "line": 5,
+      "signature": "(input: string)"
+    },
+    {
+      "name": "withEdgeCache",
+      "kind": "function",
+      "exported": true,
+      "file": "src/edge/cache.ts",
+      "line": 16,
+      "signature": "()"
+    },
+    {
+      "name": "CallerContext",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/middleware/auth.ts",
+      "line": 3
+    },
+    {
+      "name": "verifyEdgeCaller",
+      "kind": "function",
+      "exported": true,
+      "file": "src/middleware/auth.ts",
+      "line": 10,
+      "signature": "()"
+    },
+    {
+      "name": "RateLimitVerdict",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/middleware/rateLimit.ts",
+      "line": 3
+    },
+    {
+      "name": "evaluateEdgeRateLimit",
+      "kind": "function",
+      "exported": true,
+      "file": "src/middleware/rateLimit.ts",
+      "line": 9,
+      "signature": "()"
+    },
+    {
+      "name": "McpPromptDescriptor",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/prompts/index.ts",
+      "line": 1
+    },
+    {
+      "name": "PUBLIC_PROMPTS",
+      "kind": "const",
+      "exported": true,
+      "file": "src/prompts/index.ts",
+      "line": 6
+    },
+    {
+      "name": "getMcpPrompt",
+      "kind": "function",
+      "exported": true,
+      "file": "src/prompts/index.ts",
+      "line": 17,
+      "signature": "(name: string)"
+    },
+    {
+      "name": "McpResourceDescriptor",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/resources/index.ts",
+      "line": 1
+    },
+    {
+      "name": "PUBLIC_RESOURCES",
+      "kind": "const",
+      "exported": true,
+      "file": "src/resources/index.ts",
+      "line": 8
+    },
+    {
+      "name": "readMcpResource",
+      "kind": "function",
+      "exported": true,
+      "file": "src/resources/index.ts",
+      "line": 29,
+      "signature": "(uri: string)"
+    },
+    {
+      "name": "McpToolDescriptor",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/tools/index.ts",
+      "line": 7
+    },
+    {
+      "name": "PUBLIC_MCP_TOOLS",
+      "kind": "const",
+      "exported": true,
+      "file": "src/tools/index.ts",
+      "line": 13
+    },
+    {
+      "name": "DEV_MCP_TOOLS",
+      "kind": "const",
+      "exported": true,
+      "file": "src/tools/index.ts",
+      "line": 85
+    },
+    {
+      "name": "wrapTextResult",
+      "kind": "function",
+      "exported": false,
+      "file": "src/tools/index.ts",
+      "line": 209,
+      "signature": "(payload: unknown, meta?: Record<string, unknown>)"
+    },
+    {
+      "name": "fetchGitHubJson",
+      "kind": "function",
+      "exported": false,
+      "file": "src/tools/index.ts",
+      "line": 221,
+      "signature": "(url: string, env: Env)"
+    },
+    {
+      "name": "executePublicTool",
+      "kind": "function",
+      "exported": true,
+      "file": "src/tools/index.ts",
+      "line": 236,
+      "signature": "()"
+    },
+    {
+      "name": "executeDevTool",
+      "kind": "function",
+      "exported": true,
+      "file": "src/tools/index.ts",
+      "line": 329,
+      "signature": "()"
+    },
+    {
+      "name": "CodeGraphRPC",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/types/env.ts",
+      "line": 1
+    },
+    {
+      "name": "BaleRouterRPC",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/types/env.ts",
+      "line": 35
+    },
+    {
+      "name": "Env",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/types/env.ts",
+      "line": 43
+    },
+    {
+      "name": "JsonRpcRequest",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/types/env.ts",
+      "line": 62
+    },
+    {
+      "name": "JsonRpcResponse",
+      "kind": "interface",
+      "exported": true,
+      "file": "src/types/env.ts",
+      "line": 69
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "target_repo": "code-graph",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "shared-contracts",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "task-hub",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "repo-topology",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "github-bale-router",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "core-microservices",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "sso-core",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}
