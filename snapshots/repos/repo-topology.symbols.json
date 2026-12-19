@@ -1,0 +1,157 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:55:00Z",
+  "repo_id": "REPO-004",
+  "operational_alias_id": "REPO-004",
+  "repo_slug": "repo-topology",
+  "full_name": "WORLD-OF-METARANG/repo-topology",
+  "baseline_commit_sha": "c0d510d55e0f1adcbfae1fe094567ced57c843f5",
+  "taxonomy": {
+    "science_branch": "architecture-topology",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 97
+  },
+  "metrics": {
+    "total_repository_files": 135,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 490,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 490,
+    "total_exported_symbols": 11
+  },
+  "entrypoints": [
+    ".github/workflows/metarang-core.yml",
+    "schemas/edges.schema.json",
+    "scripts/analyze_snapshots.py",
+    "scripts/distribute_dna_wave.py",
+    "scripts/init_repo_list.py",
+    "scripts/scan_repo_batch.py"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "python": "Python 3.12 (stdlib + gh CLI subprocesses)"
+    },
+    "dev": {}
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "Repository Topology Edges",
+      "kind": "json_schema",
+      "file": "schemas/edges.schema.json",
+      "line": 1
+    },
+    {
+      "name": "detect_stack_and_role",
+      "kind": "function",
+      "file": "scripts/analyze_snapshots.py",
+      "line": 18,
+      "signature": "(snap)"
+    },
+    {
+      "name": "extract_edges",
+      "kind": "function",
+      "file": "scripts/analyze_snapshots.py",
+      "line": 85,
+      "signature": "(snap, now)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/analyze_snapshots.py",
+      "line": 133,
+      "signature": "()"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/distribute_dna_wave.py",
+      "line": 5,
+      "signature": "()"
+    },
+    {
+      "name": "gh_json",
+      "kind": "function",
+      "file": "scripts/scan_repo_batch.py",
+      "line": 25,
+      "signature": "(endpoint)"
+    },
+    {
+      "name": "get_file_text",
+      "kind": "function",
+      "file": "scripts/scan_repo_batch.py",
+      "line": 31,
+      "signature": "(repo, path)"
+    },
+    {
+      "name": "list_tree",
+      "kind": "function",
+      "file": "scripts/scan_repo_batch.py",
+      "line": 41,
+      "signature": "(repo, branch)"
+    },
+    {
+      "name": "scan_one",
+      "kind": "function",
+      "file": "scripts/scan_repo_batch.py",
+      "line": 48,
+      "signature": "(repo_meta)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/scan_repo_batch.py",
+      "line": 78,
+      "signature": "()"
+    }
+  ],
+  "contract_verification": {
+    "topology_spec_version": "2.2.0",
+    "repos_json_count": 39,
+    "org_actual_active_repos": 40,
+    "missing_repo_in_topology": "audit-engine (REPO-040)",
+    "dna_profiles_count": 39,
+    "snapshots_count": 39,
+    "edges_count": 104,
+    "analyze_snapshots_org_repos_set_size": 35,
+    "schema_key_mismatch": "topology/repos.json uses 'repositories', whereas init_repo_list.py, scan_repo_batch.py, and analyze_snapshots.py read/write 'repos'",
+    "hash_algorithm_defect": "scripts/analyze_snapshots.py:93,117 uses hashlib.sha1 instead of hashlib.sha256"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "repo-topology",
+      "target": "code-graph",
+      "relation": "supplies_macro_edges_and_40_repo_dna_inventory"
+    },
+    {
+      "source": "repo-topology",
+      "target": "ai-mcp-server",
+      "relation": "feeds_topology_impact_and_agent_guides"
+    },
+    {
+      "source": "repo-topology",
+      "target": "task-hub",
+      "relation": "defines_repo_ownership_layers_and_atomic_peers"
+    },
+    {
+      "source": "repo-topology",
+      "target": "ci-actions",
+      "relation": "enforces_ci_profile_and_governance_metadata"
+    },
+    {
+      "source": "audit-engine",
+      "target": "repo-topology",
+      "relation": "audits_39_to_40_sync_and_archives_gemini_guides"
+    }
+  ]
+}

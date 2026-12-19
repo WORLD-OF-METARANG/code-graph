@@ -1,0 +1,1006 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:55:00Z",
+  "repo_id": "REPO-001",
+  "operational_alias_id": "REPO-001",
+  "repo_slug": "task-hub",
+  "full_name": "WORLD-OF-METARANG/task-hub",
+  "baseline_commit_sha": "e2819ebdf3709605298d7ec0b67afea93d348135",
+  "taxonomy": {
+    "science_branch": "architecture-topology",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 95
+  },
+  "metrics": {
+    "total_repository_files": 210,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 6621,
+    "test_files": 5,
+    "test_cases": 13,
+    "test_loc": 321,
+    "total_code_loc": 6942,
+    "total_exported_symbols": 129
+  },
+  "entrypoints": [
+    ".github/workflows/build-science-resume.yml",
+    ".github/workflows/capture-3d-preview.yml",
+    ".github/workflows/metarang-core.yml",
+    ".github/workflows/sla-watchdog.yml",
+    ".github/workflows/validate-task-schema.yml",
+    "apps-script/Code.gs",
+    "scripts/clean_slate_transfer_prep.py",
+    "scripts/compile_historical_events_up_to_date.py",
+    "scripts/generalize_approved_templates.py",
+    "scripts/generate_org_gemini_context.py",
+    "scripts/google-sheets-oneway-discussions-sync.gs",
+    "scripts/org_repo_manager.py",
+    "scripts/rebuild_ledgers.py",
+    "scripts/setup_labels.sh",
+    "scripts/setup_projects_v2.py",
+    "scripts/sync_templates_from_schema.py",
+    "scripts/synthesize_deep_engineering_discussions.py",
+    "scripts/task_lifecycle_orchestrator.py",
+    "worker/src/fanout-utils.js",
+    "worker/src/index.js",
+    "worker/src/media-discussions.js",
+    "worker/src/projects-sync.js",
+    "worker/src/staged-publication-queue.js"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "node": "Node.js 22 (ESM Worker + node:test)",
+      "python": "Python 3.12 (stdlib ledger & orchestrator scripts)",
+      "cloudflare_service_binding": "BALE_ROUTER -> metarang-github-bale-router (BaleRouterRPC)"
+    },
+    "dev": {
+      "wrangler": "^3.109.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/build-science-resume.yml",
+      "kind": "workflow",
+      "display_name": "Rebuild Templates, Science Pages & Contributor Resumes",
+      "file": ".github/workflows/build-science-resume.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/capture-3d-preview.yml",
+      "kind": "workflow",
+      "display_name": "Capture 3D Architecture Preview",
+      "file": ".github/workflows/capture-3d-preview.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/sla-watchdog.yml",
+      "kind": "workflow",
+      "display_name": "Automated SLA Deadline Warning & Stalled Task Unassign Watchdog",
+      "file": ".github/workflows/sla-watchdog.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/validate-task-schema.yml",
+      "kind": "workflow",
+      "display_name": "Task Schema Audit & Autonomous Lifecycle Orchestrator (v2.2.0)",
+      "file": ".github/workflows/validate-task-schema.yml",
+      "line": 1
+    },
+    {
+      "name": "onOpen",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 9,
+      "signature": "()"
+    },
+    {
+      "name": "getConfig_",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 18,
+      "signature": "()"
+    },
+    {
+      "name": "optCol_",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 28,
+      "signature": "(row, headers, name, fallbackValue)"
+    },
+    {
+      "name": "setCellIfCol_",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 33,
+      "signature": "(sheet, rowIdx1, headers, colName, val)"
+    },
+    {
+      "name": "publishReadyTasks",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 40,
+      "signature": "()"
+    },
+    {
+      "name": "syncTemplateSchema",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 122,
+      "signature": "()"
+    },
+    {
+      "name": "dispatchDueTasks",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 186,
+      "signature": "()"
+    },
+    {
+      "name": "doPost",
+      "kind": "function",
+      "file": "apps-script/Code.gs",
+      "line": 247,
+      "signature": "(e)"
+    },
+    {
+      "name": "process_repo",
+      "kind": "function",
+      "file": "scripts/clean_slate_transfer_prep.py",
+      "line": 97,
+      "signature": "(repo_cfg, labels_cfg, apply)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/clean_slate_transfer_prep.py",
+      "line": 257,
+      "signature": "()"
+    },
+    {
+      "name": "build_queue",
+      "kind": "function",
+      "file": "scripts/compile_historical_events_up_to_date.py",
+      "line": 13,
+      "signature": "()"
+    },
+    {
+      "name": "validate_yaml_document",
+      "kind": "function",
+      "file": "scripts/generalize_approved_templates.py",
+      "line": 24,
+      "signature": "(yaml_text, file_label)"
+    },
+    {
+      "name": "verify_child_bug_only_template",
+      "kind": "function",
+      "file": "scripts/generalize_approved_templates.py",
+      "line": 45,
+      "signature": "(org_github_dir)"
+    },
+    {
+      "name": "generalize_from_records",
+      "kind": "function",
+      "file": "scripts/generalize_approved_templates.py",
+      "line": 69,
+      "signature": "(records, schema)"
+    },
+    {
+      "name": "run_pipeline",
+      "kind": "function",
+      "file": "scripts/generalize_approved_templates.py",
+      "line": 110,
+      "signature": "(records, org_github_dir)"
+    },
+    {
+      "name": "load_repos",
+      "kind": "function",
+      "file": "scripts/generate_org_gemini_context.py",
+      "line": 17,
+      "signature": "()"
+    },
+    {
+      "name": "render_gemini_md",
+      "kind": "function",
+      "file": "scripts/generate_org_gemini_context.py",
+      "line": 47,
+      "signature": "(repo)"
+    },
+    {
+      "name": "generate_all",
+      "kind": "function",
+      "file": "scripts/generate_org_gemini_context.py",
+      "line": 76,
+      "signature": "(write_local_siblings)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/generate_org_gemini_context.py",
+      "line": 131,
+      "signature": "()"
+    },
+    {
+      "name": "syncDiscussionsFromGitHubOneWay",
+      "kind": "function",
+      "file": "scripts/google-sheets-oneway-discussions-sync.gs",
+      "line": 7,
+      "signature": "()"
+    },
+    {
+      "name": "syncRepoReadmesMasterFromAudit",
+      "kind": "function",
+      "file": "scripts/google-sheets-oneway-discussions-sync.gs",
+      "line": 81,
+      "signature": "()"
+    },
+    {
+      "name": "clean_desc",
+      "kind": "function",
+      "file": "scripts/org_repo_manager.py",
+      "line": 80,
+      "signature": "(text, max_len)"
+    },
+    {
+      "name": "apply_metadata",
+      "kind": "function",
+      "file": "scripts/org_repo_manager.py",
+      "line": 87,
+      "signature": "(repo_name, description, homepage, topics, owning_teams, apply)"
+    },
+    {
+      "name": "create_task_hub",
+      "kind": "function",
+      "file": "scripts/org_repo_manager.py",
+      "line": 131,
+      "signature": "()"
+    },
+    {
+      "name": "wait_for_repo",
+      "kind": "function",
+      "file": "scripts/org_repo_manager.py",
+      "line": 167,
+      "signature": "(repo_name, timeout_s)"
+    },
+    {
+      "name": "transfer_and_configure",
+      "kind": "function",
+      "file": "scripts/org_repo_manager.py",
+      "line": 178,
+      "signature": "(targets, do_transfer, apply)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/org_repo_manager.py",
+      "line": 230,
+      "signature": "()"
+    },
+    {
+      "name": "load_json",
+      "kind": "function",
+      "file": "scripts/rebuild_ledgers.py",
+      "line": 17,
+      "signature": "(path)"
+    },
+    {
+      "name": "write_md",
+      "kind": "function",
+      "file": "scripts/rebuild_ledgers.py",
+      "line": 22,
+      "signature": "(path, text)"
+    },
+    {
+      "name": "resolve_tier_badge",
+      "kind": "function",
+      "file": "scripts/rebuild_ledgers.py",
+      "line": 30,
+      "signature": "(total_xp)"
+    },
+    {
+      "name": "rank_medal",
+      "kind": "function",
+      "file": "scripts/rebuild_ledgers.py",
+      "line": 40,
+      "signature": "(rank)"
+    },
+    {
+      "name": "build_readme_developer_component",
+      "kind": "function",
+      "file": "scripts/rebuild_ledgers.py",
+      "line": 50,
+      "signature": "(ranked, branch_titles)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/rebuild_ledgers.py",
+      "line": 131,
+      "signature": "()"
+    },
+    {
+      "name": "setup_labels.sh",
+      "kind": "script",
+      "file": "scripts/setup_labels.sh",
+      "line": 1
+    },
+    {
+      "name": "gql",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 18,
+      "signature": "(query, variables)"
+    },
+    {
+      "name": "get_org_and_projects",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 225,
+      "signature": "()"
+    },
+    {
+      "name": "get_project_fields",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 239,
+      "signature": "(project_id)"
+    },
+    {
+      "name": "ensure_project",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 271,
+      "signature": "(owner_id, existing, spec)"
+    },
+    {
+      "name": "ensure_fields",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 296,
+      "signature": "(project_id)"
+    },
+    {
+      "name": "set_field",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 339,
+      "signature": "(project_id, item_id, field_id, value_dict)"
+    },
+    {
+      "name": "add_epic",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 349,
+      "signature": "(project_id, fields, existing_titles, epic)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/setup_projects_v2.py",
+      "line": 388,
+      "signature": "()"
+    },
+    {
+      "name": "yq",
+      "kind": "function",
+      "file": "scripts/sync_templates_from_schema.py",
+      "line": 14,
+      "signature": "(val)"
+    },
+    {
+      "name": "dump_yaml",
+      "kind": "function",
+      "file": "scripts/sync_templates_from_schema.py",
+      "line": 19,
+      "signature": "(obj, indent)"
+    },
+    {
+      "name": "validate_schema",
+      "kind": "function",
+      "file": "scripts/sync_templates_from_schema.py",
+      "line": 64,
+      "signature": "(schema)"
+    },
+    {
+      "name": "build_yaml_dict",
+      "kind": "function",
+      "file": "scripts/sync_templates_from_schema.py",
+      "line": 71,
+      "signature": "(tpl, schema_ver)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/sync_templates_from_schema.py",
+      "line": 101,
+      "signature": "()"
+    },
+    {
+      "name": "count_pure_prose_words",
+      "kind": "function",
+      "file": "scripts/synthesize_deep_engineering_discussions.py",
+      "line": 20,
+      "signature": "(md)"
+    },
+    {
+      "name": "inspect_local_repo_evidence",
+      "kind": "function",
+      "file": "scripts/synthesize_deep_engineering_discussions.py",
+      "line": 29,
+      "signature": "(repo_slug, uid)"
+    },
+    {
+      "name": "synthesize_item_longform",
+      "kind": "function",
+      "file": "scripts/synthesize_deep_engineering_discussions.py",
+      "line": 103,
+      "signature": "(item, tasks_by_uid, completions_by_uid, repos_by_slug, dna_edges)"
+    },
+    {
+      "name": "rebuild_all_queue_items",
+      "kind": "function",
+      "file": "scripts/synthesize_deep_engineering_discussions.py",
+      "line": 285,
+      "signature": "()"
+    },
+    {
+      "name": "gh_api",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 34,
+      "signature": "(method, path, payload)"
+    },
+    {
+      "name": "gh_graphql",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 54,
+      "signature": "(query, variables)"
+    },
+    {
+      "name": "get_repo_file",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 61,
+      "signature": "(repo, path, ref)"
+    },
+    {
+      "name": "put_repo_file",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 68,
+      "signature": "(repo, path, text, message, branch, sha)"
+    },
+    {
+      "name": "delete_repo_file",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 80,
+      "signature": "(repo, path, message, branch, sha)"
+    },
+    {
+      "name": "parse_sections",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 85,
+      "signature": "(body)"
+    },
+    {
+      "name": "find_field",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 107,
+      "signature": "(sections, pattern)"
+    },
+    {
+      "name": "default_directory_for_layer",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 115,
+      "signature": "(layer, stack_list, task_uid)"
+    },
+    {
+      "name": "extract_task_context",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 149,
+      "signature": "(issue)"
+    },
+    {
+      "name": "load_repo_profile_and_dna",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 220,
+      "signature": "(repo_name)"
+    },
+    {
+      "name": "upsert_comment",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 232,
+      "signature": "(repo, issue_number, marker, body_md)"
+    },
+    {
+      "name": "attach_dual_milestone_and_labels",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 242,
+      "signature": "(ctx)"
+    },
+    {
+      "name": "run_pre_flight_audit",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 270,
+      "signature": "(issue)"
+    },
+    {
+      "name": "build_module_readme",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 330,
+      "signature": "(ctx, repo_name, target_dir, rationale, all_repos, existing_readme)"
+    },
+    {
+      "name": "build_dependency_matrix_md",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 365,
+      "signature": "(ctx, mirrored_map)"
+    },
+    {
+      "name": "publish_to_metarang_media",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 401,
+      "signature": "(ctx, all_repos, resolved_dir)"
+    },
+    {
+      "name": "provision_approved_task",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 437,
+      "signature": "(issue)"
+    },
+    {
+      "name": "reprovision_or_abort_task",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 610,
+      "signature": "(issue, mode)"
+    },
+    {
+      "name": "run_sla_watchdog",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 700,
+      "signature": "()"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/task_lifecycle_orchestrator.py",
+      "line": 768,
+      "signature": "()"
+    },
+    {
+      "name": "normalizeRepoSlug",
+      "kind": "function",
+      "file": "worker/src/fanout-utils.js",
+      "line": 6,
+      "signature": "(rawSlug, orgName = \"WORLD-OF-METARANG\")"
+    },
+    {
+      "name": "resolveFanoutTargets",
+      "kind": "function",
+      "file": "worker/src/fanout-utils.js",
+      "line": 23,
+      "signature": "({\n  targetRepo = \"\",\n  sharedRepos = \"\",\n  fanoutMode = \"SINGLE_REPO\",\n  hubRepo = \"task-hub\",\n  orgName = \"WORLD-OF-METARANG\",\n  repoRegistry = null,\n})"
+    },
+    {
+      "name": "computeSubIssueScore",
+      "kind": "function",
+      "file": "worker/src/fanout-utils.js",
+      "line": 68,
+      "signature": "(baseScore, totalRepoUnits)"
+    },
+    {
+      "name": "computeProgressRatio",
+      "kind": "function",
+      "file": "worker/src/fanout-utils.js",
+      "line": 74,
+      "signature": "(completedCount, totalCount)"
+    },
+    {
+      "name": "buildMirroredSubIssueBody",
+      "kind": "function",
+      "file": "worker/src/fanout-utils.js",
+      "line": 80,
+      "signature": "({\n  hubRepo = \"task-hub\",\n  orgName = \"WORLD-OF-METARANG\",\n  hubIssue,\n  parentMeta = {},\n  repoSlug,\n  peerList = [],\n  fanoutMode = \"SPLIT_PER_REPO\",\n  targetDirectory = \"\",\n})"
+    },
+    {
+      "name": "toBase64Url",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 93,
+      "signature": "(bytes)"
+    },
+    {
+      "name": "pemToArrayBuffer",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 99,
+      "signature": "(pem)"
+    },
+    {
+      "name": "createAppJwt",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 110,
+      "signature": "(env)"
+    },
+    {
+      "name": "getInstallationToken",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 130,
+      "signature": "(env)"
+    },
+    {
+      "name": "jsonResp",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 152,
+      "signature": "(data, status = 200)"
+    },
+    {
+      "name": "ghFetch",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 159,
+      "signature": "(env, path, options = {})"
+    },
+    {
+      "name": "ghGraphQL",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 184,
+      "signature": "(env, query, variables = {})"
+    },
+    {
+      "name": "verifyApiKey",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 200,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "verifyGithubSignature",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 205,
+      "signature": "(request, env, rawBody)"
+    },
+    {
+      "name": "utf8ToBase64",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 221,
+      "signature": "(text)"
+    },
+    {
+      "name": "decodeBase64Utf8",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 231,
+      "signature": "(b64String)"
+    },
+    {
+      "name": "getRepoFile",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 241,
+      "signature": "(env, repo, path, branch = \"main\")"
+    },
+    {
+      "name": "putRepoFile",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 252,
+      "signature": "(env, repo, path, textContent, message, branch = \"main\", sha = undefined)"
+    },
+    {
+      "name": "notifyBale",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 265,
+      "signature": "(env, text, repoName = \"task-hub\", meta = {})"
+    },
+    {
+      "name": "syncPrTemplatesFromCiActions",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 283,
+      "signature": "(env)"
+    },
+    {
+      "name": "syncCoreCallerAcrossOrg",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 327,
+      "signature": "(env)"
+    },
+    {
+      "name": "parseIssueFormFields",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 384,
+      "signature": "(body)"
+    },
+    {
+      "name": "findFormField",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 409,
+      "signature": "(sections, pattern)"
+    },
+    {
+      "name": "resolveScienceAndPlatform",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 416,
+      "signature": "(targetRepo, labels, repoRegistry)"
+    },
+    {
+      "name": "handleHubIssueSync",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 442,
+      "signature": "(env, issue, action, sender)"
+    },
+    {
+      "name": "handlePublishHubIssue",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 681,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "handleSyncTemplates",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 746,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "handleDispatchTask",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 860,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "provisionNewOrTransferredRepo",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 1026,
+      "signature": "(env, repoObj)"
+    },
+    {
+      "name": "handleGithubWebhook",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 1090,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "handleAutoApproveGreenPr",
+      "kind": "function",
+      "file": "worker/src/index.js",
+      "line": 1520,
+      "signature": "(request, env)"
+    },
+    {
+      "name": "getIsoWeek",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 5,
+      "signature": "(date)"
+    },
+    {
+      "name": "loadMediaConfig",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 14,
+      "signature": "(env, helpers)"
+    },
+    {
+      "name": "createDiscussion",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 30,
+      "signature": "(env, helpers, repositoryId, categoryId, title, body)"
+    },
+    {
+      "name": "updateDiscussion",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 47,
+      "signature": "(env, helpers, discussionId, title, body)"
+    },
+    {
+      "name": "handleExternalMediaPublish",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 59,
+      "signature": "(request, env, helpers)"
+    },
+    {
+      "name": "handleMediaWebhookEvent",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 101,
+      "signature": "(event, payload, env, helpers)"
+    },
+    {
+      "name": "runMediaCronTick",
+      "kind": "function",
+      "file": "worker/src/media-discussions.js",
+      "line": 195,
+      "signature": "(env, helpers)"
+    },
+    {
+      "name": "classifyRepo",
+      "kind": "function",
+      "file": "worker/src/projects-sync.js",
+      "line": 3,
+      "signature": "(repoName)"
+    },
+    {
+      "name": "inferStatus",
+      "kind": "function",
+      "file": "worker/src/projects-sync.js",
+      "line": 26,
+      "signature": "(event, payload)"
+    },
+    {
+      "name": "inferPriorityAndType",
+      "kind": "function",
+      "file": "worker/src/projects-sync.js",
+      "line": 41,
+      "signature": "(labels)"
+    },
+    {
+      "name": "addItemAndSetFields",
+      "kind": "function",
+      "file": "worker/src/projects-sync.js",
+      "line": 58,
+      "signature": "(env, helpers, projCfg, contentNodeId, fieldValues)"
+    },
+    {
+      "name": "handleProjectWebhookEvent",
+      "kind": "function",
+      "file": "worker/src/projects-sync.js",
+      "line": 101,
+      "signature": "(event, payload, env, helpers)"
+    },
+    {
+      "name": "countPureProseWords",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 19,
+      "signature": "(markdownText)"
+    },
+    {
+      "name": "computeSlaDeliveryBadge",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 29,
+      "signature": "(createdAtIso, mergedAtIso, slaDueIso, estimatedDays = 3)"
+    },
+    {
+      "name": "enrichWithGeminiEvidenceEngine",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 46,
+      "signature": "(item, env, helpers)"
+    },
+    {
+      "name": "renderBilingualDiscussionPayload",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 118,
+      "signature": "(item)"
+    },
+    {
+      "name": "renderBacklinkMarkdownCard",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 215,
+      "signature": "(discussionUrl, discussionNumber, uid, targetRepo)"
+    },
+    {
+      "name": "processNextQueuedDiscussionTick",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 224,
+      "signature": "(env, helpers)"
+    },
+    {
+      "name": "buildAutoLongformBilingualProse",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 299,
+      "signature": "(seed)"
+    },
+    {
+      "name": "enqueueStagedMediaDiscussionItem",
+      "kind": "function",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 340,
+      "signature": "(env, helpers, itemSeed)"
+    },
+    {
+      "name": "MIN_PROSE_WORDS_PER_LANG",
+      "kind": "const",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 3
+    },
+    {
+      "name": "METARANG_LOCKED_GLOSSARY",
+      "kind": "const",
+      "file": "worker/src/staged-publication-queue.js",
+      "line": 5
+    }
+  ],
+  "contract_verification": {
+    "system_version": "2.1.0",
+    "worker_version": "2.4.0",
+    "scoring_matrix_schema": "2.2.0",
+    "xp_base_formula": "S_task = B_level * (1 + W_tech + W_platform + W_cross)",
+    "xp_multi_repo_gamma": "gamma = min(2.0, 1.0 + 0.25 * (N - 1)); baseScore = round(((S_task * gamma) / N) * 10) / 10",
+    "xp_final_formula": "S_final = round(baseScore * Q_exec * 10) / 10 where Q_exec = round((0.70 + (weighted100/100)*0.55)*100)/100 in [0.70, 1.25]",
+    "kpi_weights_sum": "0.25 + 0.25 + 0.20 + 0.15 + 0.15 = 1.00",
+    "registry_total_repositories": 40,
+    "registry_defect": "schema/repo-registry.json audit-engine (REPO-040) entry has url='https://github.com/WORLD-OF-METARANG/ci-actions' and ci_profile='github-actions'",
+    "dynamic_readme_markers": [
+      "<!-- METARANG-DEVELOPER-RANKING:START -->",
+      "<!-- METARANG-DEVELOPER-RANKING:END -->"
+    ],
+    "bale_rpc_binding": "BALE_ROUTER -> metarang-github-bale-router (BaleRouterRPC)"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "task-hub",
+      "target": "repo-topology",
+      "relation": "consumes_40_repo_dna_and_dependency_topology"
+    },
+    {
+      "source": "task-hub",
+      "target": "github-bale-router",
+      "relation": "invokes_bale_router_rpc_for_team_and_infra_alerts"
+    },
+    {
+      "source": "task-hub",
+      "target": "metarang-media",
+      "relation": "enqueues_and_publishes_staged_bilingual_discussions"
+    },
+    {
+      "source": "task-hub",
+      "target": "ci-actions",
+      "relation": "governs_pr_task_uid_and_citizen_id_verification"
+    },
+    {
+      "source": "audit-engine",
+      "target": "task-hub",
+      "relation": "ingests_signed_audit_summaries_via_api_audit_ingest"
+    }
+  ]
+}
