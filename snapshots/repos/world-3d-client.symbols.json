@@ -1,0 +1,2964 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T11:05:00Z",
+  "repo_id": "REPO-028",
+  "operational_alias_id": "REPO-028",
+  "repo_slug": "world-3d-client",
+  "full_name": "WORLD-OF-METARANG/world-3d-client",
+  "baseline_commit_sha": "0880bc19065ebca306704de673cd259ff618f58e",
+  "taxonomy": {
+    "science_branch": "3d-spatial-unity",
+    "execution_plane": "Spatial-Unity-GIS",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 5881,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 254,
+    "source_and_workflow_loc": 50709,
+    "test_files": 35,
+    "test_cases": 0,
+    "test_loc": 22243,
+    "total_code_loc": 72952,
+    "total_exported_symbols": 414
+  },
+  "entrypoints": [
+    "ProjectSettings/ProjectVersion.txt",
+    "Packages/manifest.json",
+    "Assets/Script/Addressable/Meta_NetworkBootManager.cs",
+    "Assets/Script/Addressable/Meta_SceneFlowManager.cs",
+    "Assets/Script/Login/Runtime/Meta_LoginManager.cs",
+    "Assets/Scripts/Network_A/Auth/AuthManager.cs",
+    "Assets/Scripts/Network_A/Core/GrpcNativeUnaryClient.cs",
+    "Assets/Scripts/Network_A/Realtime/Transport/GrpcStreaming/GrpcStreamingRealtimeTransport.cs",
+    "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+    "Assets/Plugins/WebGL/RealtimeWebGLWebSocket.jslib",
+    "Assets/Plugins/WebGL/WebSocketWebGL.jslib",
+    "Assets/Scenes/Grpc/DedicatedGameServerScene.unity",
+    "Assets/Scenes/Grpc/Grpc_Webgl.unity"
+  ],
+  "external_dependencies": {
+    "unity_packages": {
+      "com.unity.render-pipelines.universal": "17.2.0",
+      "com.unity.addressables": "2.7.6",
+      "com.unity.xr.openxr": "1.15.1",
+      "com.unity.xr.androidxr-openxr": "1.0.1",
+      "com.unity.xr.arfoundation": "6.2.0",
+      "com.unity.xr.interaction.toolkit": "3.2.1",
+      "com.unity.xr.hands": "1.6.1",
+      "com.unity.xr.management": "4.5.1",
+      "com.unity.cinemachine": "3.1.4",
+      "com.unity.inputsystem": "1.14.2",
+      "com.unity.nuget.newtonsoft-json": "3.2.1",
+      "com.nosuchstudio.rtltmpro": "3.4.5",
+      "org.khronos.unitygltf": "file:E:/Meta RGB/Packages/UnityGLTF-release-2.15.0/UnityGLTF-release-2.15.0 (BROKEN_LOCAL_PATH)"
+    },
+    "native_plugins": {
+      "Grpc.Core": "Assets/Plugins/GrpcNative/Managed/Grpc.Core.dll",
+      "grpc_csharp_ext": "Assets/Plugins/GrpcNative/Windows/x86_64/grpc_csharp_ext.dll",
+      "Mirror": "Assets/Mirror/Core/NetworkManager.cs"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "Meta_LoadScene",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Addressable/Meta_LoadScene.cs",
+      "line": 7
+    },
+    {
+      "name": "Meta_NetworkBootManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Addressable/Meta_NetworkBootManager.cs",
+      "line": 15
+    },
+    {
+      "name": "Meta_SceneFlowManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Addressable/Meta_SceneFlowManager.cs",
+      "line": 14
+    },
+    {
+      "name": "Meta_Authenticator",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Authentication/Meta_Authenticator.cs",
+      "line": 11
+    },
+    {
+      "name": "AuthRequestMessage",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Authentication/Meta_Authenticator.cs",
+      "line": 15
+    },
+    {
+      "name": "AuthResponseMessage",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Authentication/Meta_Authenticator.cs",
+      "line": 17
+    },
+    {
+      "name": "Meta_CinemachineInput",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Cinemachine/Meta_CinemachineInput.cs",
+      "line": 17
+    },
+    {
+      "name": "Meta_CursorAction",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Core/Runtime/Meta_CursorAction.cs",
+      "line": 13
+    },
+    {
+      "name": "Meta_OnPlatformEnable",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Core/Runtime/Meta_OnPlatformEnable.cs",
+      "line": 7
+    },
+    {
+      "name": "Meta_SceneManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Core/Runtime/Meta_SceneManager.cs",
+      "line": 9
+    },
+    {
+      "name": "AutoSceneChange",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Core/Runtime/Meta_SceneManager.cs",
+      "line": 38
+    },
+    {
+      "name": "Meta_SpawnManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Avatar Spawn/Meta_SpawnManager.cs",
+      "line": 5
+    },
+    {
+      "name": "CommandResultType",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/CommandContext.cs",
+      "line": 3
+    },
+    {
+      "name": "CommandContext",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/CommandContext.cs",
+      "line": 10
+    },
+    {
+      "name": "CommandProcessor",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/CommandProcessor.cs",
+      "line": 3
+    },
+    {
+      "name": "DestroyCommand",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/Commands/DestroyCommand.cs",
+      "line": 6
+    },
+    {
+      "name": "FPSCommand",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/Commands/FPSCommand.cs",
+      "line": 4
+    },
+    {
+      "name": "MuteCommand",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/Commands/MuteCommand.cs",
+      "line": 5
+    },
+    {
+      "name": "TeleportCommand",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/Commands/TeleportCommand.cs",
+      "line": 5
+    },
+    {
+      "name": "UnstuckCommand",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/Commands/UnstuckCommand.cs",
+      "line": 6
+    },
+    {
+      "name": "ConsoleCommandSO",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/ConsoleCommandSO.cs",
+      "line": 2
+    },
+    {
+      "name": "ConsoleDatabase",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/ConsoleDatabase.cs",
+      "line": 3
+    },
+    {
+      "name": "ConsoleManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/ConsoleManager.cs",
+      "line": 8
+    },
+    {
+      "name": "NetworkCommandExecutor",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Command/NetworkCommandExecutor.cs",
+      "line": 5
+    },
+    {
+      "name": "Meta_DayNightCycle",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Day Night Cycle/Meta_DayNightCycle.cs",
+      "line": 8
+    },
+    {
+      "name": "CameraForceRenderByIndex",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Mini Map/CameraForceRenderByIndex.cs",
+      "line": 10
+    },
+    {
+      "name": "Meta_MiniMap",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Mini Map/Meta_MiniMap.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_VehicleButtonData",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Object Spawn/Meta_VehicleButtonData.cs",
+      "line": 5
+    },
+    {
+      "name": "SpawnKeys",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs",
+      "line": 275
+    },
+    {
+      "name": "Meta_VehicleSpawnController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Object Spawn/Meta_VehicleSpawnController.cs",
+      "line": 286
+    },
+    {
+      "name": "VehicleSpawnData",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Object Spawn/VehicleSpawnData.cs",
+      "line": 8
+    },
+    {
+      "name": "VehicleSpawnEvents",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Object Spawn/VehicleSpawnEvents.cs",
+      "line": 6
+    },
+    {
+      "name": "Meta_PhotoCamera",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Picture Camera/Meta_PhotoCamera.cs",
+      "line": 16
+    },
+    {
+      "name": "PhotoEffectType",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Picture Camera/Meta_PhotoCamera.cs",
+      "line": 53
+    },
+    {
+      "name": "Meta_PlayerAudioCollision",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Player Audio/Meta_PlayerAudioCollision.cs",
+      "line": 8
+    },
+    {
+      "name": "MovementSound",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs",
+      "line": 9
+    },
+    {
+      "name": "Meta_PlayerAudioController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Player Audio/Meta_PlayerAudioController.cs",
+      "line": 14
+    },
+    {
+      "name": "Meta_VehicleConfigBase",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Base/Meta_VehicleConfigBase.cs",
+      "line": 8
+    },
+    {
+      "name": "BoatRuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_BoatSystem.cs",
+      "line": 12
+    },
+    {
+      "name": "BoatKeys",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_BoatSystem.cs",
+      "line": 21
+    },
+    {
+      "name": "Meta_BoatSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_BoatSystem.cs",
+      "line": 31
+    },
+    {
+      "name": "BuoyancyPoint",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_BoatSystem.cs",
+      "line": 34
+    },
+    {
+      "name": "HelicopterRuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_HelicopterSystem.cs",
+      "line": 12
+    },
+    {
+      "name": "Meta_HelicopterSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_HelicopterSystem.cs",
+      "line": 26
+    },
+    {
+      "name": "FlightKeys",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_HelicopterSystem.cs",
+      "line": 30
+    },
+    {
+      "name": "JetpackRuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_JetpackSystem.cs",
+      "line": 13
+    },
+    {
+      "name": "JetpackKeys",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_JetpackSystem.cs",
+      "line": 23
+    },
+    {
+      "name": "Meta_JetpackSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Meta_JetpackSystem.cs",
+      "line": 35
+    },
+    {
+      "name": "Meta_CarSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Config/Meta_CarSystem.cs",
+      "line": 13
+    },
+    {
+      "name": "Meta_VehicleAuthority",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Config/Meta_VehicleAuthority.cs",
+      "line": 11
+    },
+    {
+      "name": "Meta_VehicleInteraction",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Config/Meta_VehicleInteraction.cs",
+      "line": 10
+    },
+    {
+      "name": "RuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Config/Meta_VehicleSystem.cs",
+      "line": 10
+    },
+    {
+      "name": "Meta_VehicleSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Config/Meta_VehicleSystem.cs",
+      "line": 60
+    },
+    {
+      "name": "MoveKeys",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Config/Meta_VehicleSystem.cs",
+      "line": 63
+    },
+    {
+      "name": "SeatState",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleBase.cs",
+      "line": 12
+    },
+    {
+      "name": "Meta_VehicleBase",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleBase.cs",
+      "line": 25
+    },
+    {
+      "name": "Meta_VehicleConfigurator",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleConfigurator.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_VehicleExhaust",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleExhaust.cs",
+      "line": 11
+    },
+    {
+      "name": "Meta_VehicleLight",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleLight.cs",
+      "line": 11
+    },
+    {
+      "name": "VehicleLight",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleLight.cs",
+      "line": 23
+    },
+    {
+      "name": "Meta_VehiclePart",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehiclePart.cs",
+      "line": 9
+    },
+    {
+      "name": "Meta_VehicleSeat",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleSeat.cs",
+      "line": 11
+    },
+    {
+      "name": "VehicleSeat",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleSeat.cs",
+      "line": 18
+    },
+    {
+      "name": "Meta_VehicleWheel",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Configurator/Vehicle Part/Meta_VehicleWheel.cs",
+      "line": 12
+    },
+    {
+      "name": "MotorcycleRuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Meta_MotorcycleSystem.cs",
+      "line": 12
+    },
+    {
+      "name": "MotorcycleKeys",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Meta_MotorcycleSystem.cs",
+      "line": 24
+    },
+    {
+      "name": "Meta_MotorcycleSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Meta_MotorcycleSystem.cs",
+      "line": 36
+    },
+    {
+      "name": "Meta_SimpleVehicleInteraction",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/Meta_SimpleVehicleInteraction.cs",
+      "line": 11
+    },
+    {
+      "name": "Air_Vehicle",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Air_Vehicle.cs",
+      "line": 4
+    },
+    {
+      "name": "Boat_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Boat/Boat_Controller.cs",
+      "line": 3
+    },
+    {
+      "name": "Buoyancy",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Boat/Buoyancy.cs",
+      "line": 3
+    },
+    {
+      "name": "Bus_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Bus/Bus_Controller.cs",
+      "line": 2
+    },
+    {
+      "name": "Car_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Car/Car_Controller.cs",
+      "line": 2
+    },
+    {
+      "name": "Ground_Vehicle",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Ground_Vehicle.cs",
+      "line": 3
+    },
+    {
+      "name": "Helicopter_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Helicopter/Helicopter_Controller.cs",
+      "line": 5
+    },
+    {
+      "name": "Axis",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Helicopter/Helicopter_Controller.cs",
+      "line": 219
+    },
+    {
+      "name": "Jetpack_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Jetpack/Jetpack_Controller.cs",
+      "line": 3
+    },
+    {
+      "name": "Motorcycle_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Motorcycle/Motorcycle_Controller.cs",
+      "line": 2
+    },
+    {
+      "name": "PlayerVehicleInteraction",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/PlayerVehicleInteraction.cs",
+      "line": 2
+    },
+    {
+      "name": "Player_Movement",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Player_Movement.cs",
+      "line": 4
+    },
+    {
+      "name": "Ship_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Ship/Ship_Controller.cs",
+      "line": 2
+    },
+    {
+      "name": "TransformExtensions",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Ship/TransformExtensions.cs",
+      "line": 2
+    },
+    {
+      "name": "ThirdPersonController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/ThirdPersonController.cs",
+      "line": 4
+    },
+    {
+      "name": "Vehicle_Type",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Core.cs",
+      "line": 2
+    },
+    {
+      "name": "Vehicle_Core",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Core.cs",
+      "line": 13
+    },
+    {
+      "name": "Vehicle_Engine",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Engine.cs",
+      "line": 2
+    },
+    {
+      "name": "Vehicle_Exhaust",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Exhaust.cs",
+      "line": 5
+    },
+    {
+      "name": "Vehicle_Exhaust_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Exhaust_Controller.cs",
+      "line": 4
+    },
+    {
+      "name": "Vehicle_Fuel",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Fuel.cs",
+      "line": 3
+    },
+    {
+      "name": "Vehicle_Light_Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Light_Controller.cs",
+      "line": 5
+    },
+    {
+      "name": "Vehicle_Lights",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Lights.cs",
+      "line": 6
+    },
+    {
+      "name": "Vehicle_Lock",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Lock.cs",
+      "line": 4
+    },
+    {
+      "name": "Vehicle_Seats",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Seats.cs",
+      "line": 5
+    },
+    {
+      "name": "Vehicle_Wheels",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Vehicle_Wheels.cs",
+      "line": 5
+    },
+    {
+      "name": "Water_Vehicle",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Extentions/Vehicle/UnOfficial/Scripts/Water_Vehicle.cs",
+      "line": 4
+    },
+    {
+      "name": "GlobalAlignmentController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/GlobalAlignmentController.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_LoadingManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Loading/Meta_LoadingManager.cs",
+      "line": 9
+    },
+    {
+      "name": "Meta_LoadingSpinner",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Loading/Meta_LoadingSpinner.cs",
+      "line": 7
+    },
+    {
+      "name": "Meta_LoginManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Login/Runtime/Meta_LoginManager.cs",
+      "line": 11
+    },
+    {
+      "name": "Meta_LocalCamera",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Meta_LocalCamera.cs",
+      "line": 3
+    },
+    {
+      "name": "Meta_Sample",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Meta_Sample.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_ConfigFile",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_ConfigFile.cs",
+      "line": 4
+    },
+    {
+      "name": "GeneralConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_ConfigFile.cs",
+      "line": 12
+    },
+    {
+      "name": "NetworkConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_ConfigFile.cs",
+      "line": 33
+    },
+    {
+      "name": "TelepathyConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_ConfigFile.cs",
+      "line": 40
+    },
+    {
+      "name": "SimpleWebConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_ConfigFile.cs",
+      "line": 60
+    },
+    {
+      "name": "DiscoveryConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_ConfigFile.cs",
+      "line": 83
+    },
+    {
+      "name": "Meta_NetworkConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Network Config/Runtime/Meta_NetworkConfig.cs",
+      "line": 10
+    },
+    {
+      "name": "Meta_AutoStart",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Networking/Runtime/Meta_AutoStart.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_InterestManagement",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Networking/Runtime/Meta_InterestManagement.cs",
+      "line": 7
+    },
+    {
+      "name": "Meta_NetworkManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Networking/Runtime/Meta_NetworkManager.cs",
+      "line": 12
+    },
+    {
+      "name": "Meta_ClientPing",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Ping/Meta_ClientPing.cs",
+      "line": 6
+    },
+    {
+      "name": "Meta_JoyStickActivator",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Platform/Meta_JoyStickActivator.cs",
+      "line": 8
+    },
+    {
+      "name": "PlatformType",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Platform/Meta_PlatformDetector.cs",
+      "line": 3
+    },
+    {
+      "name": "Meta_PlatformDetector",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Platform/Meta_PlatformDetector.cs",
+      "line": 19
+    },
+    {
+      "name": "Meta_PlatformIcon",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Platform/Meta_PlatformIcon.cs",
+      "line": 9
+    },
+    {
+      "name": "PlayerState",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Player/Brain/Meta_PlayerAction.cs",
+      "line": 14
+    },
+    {
+      "name": "PlayerAction",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Player/Brain/Meta_PlayerAction.cs",
+      "line": 16
+    },
+    {
+      "name": "RuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Player/Brain/Meta_PlayerAction.cs",
+      "line": 23
+    },
+    {
+      "name": "Meta_PlayerAction",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Brain/Meta_PlayerAction.cs",
+      "line": 113
+    },
+    {
+      "name": "Meta_PlayerBrain",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Brain/Meta_PlayerBrain.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_PlayerCore",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Core/Meta_PlayerCore.cs",
+      "line": 13
+    },
+    {
+      "name": "GroundState",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Player/Core/Meta_PlayerCore.cs",
+      "line": 15
+    },
+    {
+      "name": "PlayerAction",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Player/Core/Meta_PlayerCore.cs",
+      "line": 19
+    },
+    {
+      "name": "PlayerOption",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Player/Core/Meta_PlayerCore.cs",
+      "line": 27
+    },
+    {
+      "name": "RuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Player/Core/Meta_PlayerCore.cs",
+      "line": 36
+    },
+    {
+      "name": "Meta_GroundCheck",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Ground Check/Meta_GroundCheck.cs",
+      "line": 6
+    },
+    {
+      "name": "Meta_PlatformPlayer",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Meta_PlatformPlayer.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_PlayerSkinHide",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Meta_PlayerSkinHide.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_PlayerSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Meta_PlayerSystem.cs",
+      "line": 13
+    },
+    {
+      "name": "PlayerState",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Script/Player/Meta_PlayerSystem.cs",
+      "line": 26
+    },
+    {
+      "name": "RuntimeData",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Script/Player/Meta_PlayerSystem.cs",
+      "line": 36
+    },
+    {
+      "name": "Meta_PlayerAnimationSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Move/Meta_PlayerAnimationSystem.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_PlayerMovementSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Move/Other/Meta_PlayerMovementSystem.cs",
+      "line": 10
+    },
+    {
+      "name": "Meta_VRPlayerMovementSystem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Move/VR/Meta_VRPlayerMovementSystem.cs",
+      "line": 9
+    },
+    {
+      "name": "Meta_PlayerMovement",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Movement System/Meta_PlayerMovement.cs",
+      "line": 10
+    },
+    {
+      "name": "Meta_PlayerAnimation",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Player Animation/Meta_PlayerAnimation.cs",
+      "line": 8
+    },
+    {
+      "name": "Meta_PlayerConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Player/Player Config/Meta_PlayerConfig.cs",
+      "line": 7
+    },
+    {
+      "name": "Meta_PortalBase",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Portal/Base/Meta_PortalBase.cs",
+      "line": 11
+    },
+    {
+      "name": "Meta_PortalTeleport",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Portal/Base/Meta_PortalBase.cs",
+      "line": 28
+    },
+    {
+      "name": "Meta_PortalEffect",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Portal/Base/Meta_PortalBase.cs",
+      "line": 40
+    },
+    {
+      "name": "Meta_ServerPortal",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Portal/Meta_ServerPortal.cs",
+      "line": 10
+    },
+    {
+      "name": "Sample",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Sample.cs",
+      "line": 9
+    },
+    {
+      "name": "Meta_ObjectSpinner",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/Skin Selector/Meta_ObjectSpinner.cs",
+      "line": 7
+    },
+    {
+      "name": "Meta_LazyFollow",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/UI/Meta_LazyFollow.cs",
+      "line": 10
+    },
+    {
+      "name": "Meta_XRUI",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Script/UI/Meta_XRUI.cs",
+      "line": 3
+    },
+    {
+      "name": "CoroutineRunner",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Core/CoroutineRunner.cs",
+      "line": 3
+    },
+    {
+      "name": "ExitGameButton",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Core/ExitGameButton.cs",
+      "line": 4
+    },
+    {
+      "name": "AuthUserDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthDtos.cs",
+      "line": 6
+    },
+    {
+      "name": "AuthResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthDtos.cs",
+      "line": 14
+    },
+    {
+      "name": "GetUserDataResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthDtos.cs",
+      "line": 25
+    },
+    {
+      "name": "MicroserviceUserDataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthDtos.cs",
+      "line": 33
+    },
+    {
+      "name": "GetMicroserviceUserDataResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthDtos.cs",
+      "line": 44
+    },
+    {
+      "name": "AuthManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthManager.cs",
+      "line": 15
+    },
+    {
+      "name": "ServerType",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthManager.cs",
+      "line": 20
+    },
+    {
+      "name": "AuthProtoMapper",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthProtoMapper.cs",
+      "line": 8
+    },
+    {
+      "name": "AuthRefreshManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/AuthRefreshManager.cs",
+      "line": 8
+    },
+    {
+      "name": "SecureTokenStorage",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/SecureTokenStorage.cs",
+      "line": 8
+    },
+    {
+      "name": "ServerConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Auth/ServerConfig.cs",
+      "line": 5
+    },
+    {
+      "name": "ApiResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/ApiResult.cs",
+      "line": 6
+    },
+    {
+      "name": "AsyncRunner",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/AsyncRunner.cs",
+      "line": 7
+    },
+    {
+      "name": "CoroutineRunner_A",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/CoroutineRunner_A.cs",
+      "line": 6
+    },
+    {
+      "name": "Endpoint",
+      "kind": "struct",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/Endpoint.cs",
+      "line": 3
+    },
+    {
+      "name": "GrpcMetadataAdapter",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/GrpcMetadataAdapter.cs",
+      "line": 10
+    },
+    {
+      "name": "GrpcNativeUnaryClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/GrpcNativeUnaryClient.cs",
+      "line": 18
+    },
+    {
+      "name": "IRequestItem",
+      "kind": "interface",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/IRequestItem.cs",
+      "line": 6
+    },
+    {
+      "name": "RequestItem",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/IRequestItem.cs",
+      "line": 10
+    },
+    {
+      "name": "NetworkFileLogger",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/NetworkFileLogger.cs",
+      "line": 9
+    },
+    {
+      "name": "RequestManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/RequestManager.cs",
+      "line": 13
+    },
+    {
+      "name": "TransportKind",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/TransportKind.cs",
+      "line": 3
+    },
+    {
+      "name": "UnityWebRequestAsync",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Core/UnityWebRequestAsync.cs",
+      "line": 8
+    },
+    {
+      "name": "DedicatedRuntimeRole",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Bootstrap/DedicatedRuntimeRoleSwitcher.cs",
+      "line": 6
+    },
+    {
+      "name": "DedicatedRuntimeRoleSwitcher",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Bootstrap/DedicatedRuntimeRoleSwitcher.cs",
+      "line": 12
+    },
+    {
+      "name": "DedicatedClientTwoUserAutoFlowController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedClientTwoUserAutoFlowController.cs",
+      "line": 14
+    },
+    {
+      "name": "ClientLoginProfile",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedClientTwoUserAutoFlowController.cs",
+      "line": 17
+    },
+    {
+      "name": "AutoStartClient",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedClientTwoUserAutoFlowController.cs",
+      "line": 23
+    },
+    {
+      "name": "DedicatedConnectAfterAuthCurrentUserWrapper",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedConnectAfterAuthCurrentUserWrapper.cs",
+      "line": 12
+    },
+    {
+      "name": "DedicatedConnectAfterUsernameLoginWrapper",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedConnectAfterUsernameLoginWrapper.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedConnectGameServerAfterLatestLoginButton",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedConnectGameServerAfterLatestLoginButton.cs",
+      "line": 11
+    },
+    {
+      "name": "DedicatedConnectGameServerFromRealtimeRoomButton",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedConnectGameServerFromRealtimeRoomButton.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedGameServerAutoConnectController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameServerAutoConnectController.cs",
+      "line": 9
+    },
+    {
+      "name": "DedicatedGameServerManualTicketTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameServerManualTicketTestController.cs",
+      "line": 6
+    },
+    {
+      "name": "DedicatedGameServerRealtimeRoomBinder",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameServerRealtimeRoomBinder.cs",
+      "line": 11
+    },
+    {
+      "name": "DedicatedGameServerWsClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameServerWsClient.cs",
+      "line": 11
+    },
+    {
+      "name": "DedicatedGameTicketClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 11
+    },
+    {
+      "name": "DedicatedGameTicketRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 486
+    },
+    {
+      "name": "DedicatedGameTicketRequestMetadataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 499
+    },
+    {
+      "name": "DedicatedGameTicketResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 508
+    },
+    {
+      "name": "DedicatedGameTicketResponseDataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 518
+    },
+    {
+      "name": "DedicatedGameTicketDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 527
+    },
+    {
+      "name": "DedicatedGameTicketConnectionDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 538
+    },
+    {
+      "name": "DedicatedGameTicketSessionDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 555
+    },
+    {
+      "name": "DedicatedTicketHttpResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedGameTicketClient.cs",
+      "line": 566
+    },
+    {
+      "name": "DedicatedPlayerStateAutoSender",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedPlayerStateAutoSender.cs",
+      "line": 7
+    },
+    {
+      "name": "DedicatedRemotePlayerStateReceiver",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedRemotePlayerStateReceiver.cs",
+      "line": 8
+    },
+    {
+      "name": "DedicatedRemotePlayerState",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedRemotePlayerStateReceiver.cs",
+      "line": 474
+    },
+    {
+      "name": "DedicatedRemotePresenceEvent",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedRemotePlayerStateReceiver.cs",
+      "line": 529
+    },
+    {
+      "name": "DedicatedPlayerStateAcceptedEvent",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedRemotePlayerStateReceiver.cs",
+      "line": 553
+    },
+    {
+      "name": "DedicatedRemotePlayerViewController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/DedicatedGameServer/Client/DedicatedRemotePlayerViewController.cs",
+      "line": 11
+    },
+    {
+      "name": "RealtimeMovementPayloadJson",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Movement/RealtimeMovementPayloadJson.cs",
+      "line": 9
+    },
+    {
+      "name": "RealtimeMovementSnapshot",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Movement/RealtimeMovementSnapshot.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimePlayerMovementSender",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Movement/RealtimePlayerMovementSender.cs",
+      "line": 10
+    },
+    {
+      "name": "RealtimeRemotePlayerMovementReceiver",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Movement/RealtimeRemotePlayerMovementReceiver.cs",
+      "line": 9
+    },
+    {
+      "name": "RealtimeRemotePlayerMovementRegistry",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Movement/RealtimeRemotePlayerMovementRegistry.cs",
+      "line": 10
+    },
+    {
+      "name": "RealtimeRemotePlayerMovementView",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Movement/RealtimeRemotePlayerMovementView.cs",
+      "line": 6
+    },
+    {
+      "name": "RealtimeRemotePlayerPresenceReceiver",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Presence/RealtimeRemotePlayerPresenceReceiver.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeGameplayRoomManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Room/RealtimeGameplayRoomManager.cs",
+      "line": 14
+    },
+    {
+      "name": "RealtimeGameplayRoomState",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/Room/RealtimeGameplayRoomState.cs",
+      "line": 4
+    },
+    {
+      "name": "RealtimeWorldEventData",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/World/RealtimeWorldEventData.cs",
+      "line": 9
+    },
+    {
+      "name": "RealtimeWorldEventReceiver",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/World/RealtimeWorldEventReceiver.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeWorldEventRegistry",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/World/RealtimeWorldEventRegistry.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeWorldEventTarget",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameIntegration/World/RealtimeWorldEventTarget.cs",
+      "line": 7
+    },
+    {
+      "name": "DedicatedTicketHandshakeHandler",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Auth/DedicatedTicketHandshakeHandler.cs",
+      "line": 12
+    },
+    {
+      "name": "DedicatedTicketVerifier",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Auth/DedicatedTicketVerifier.cs",
+      "line": 11
+    },
+    {
+      "name": "DedicatedVerifyTicketResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Auth/DedicatedTicketVerifier.cs",
+      "line": 374
+    },
+    {
+      "name": "DedicatedVerifyHttpResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Auth/DedicatedTicketVerifier.cs",
+      "line": 423
+    },
+    {
+      "name": "DedicatedHeartbeatLoop",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/DedicatedHeartbeatLoop.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedServerRunMode",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/DedicatedServerConfig.cs",
+      "line": 7
+    },
+    {
+      "name": "DedicatedServerConfigData",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/DedicatedServerConfig.cs",
+      "line": 15
+    },
+    {
+      "name": "DedicatedServerConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/DedicatedServerConfig.cs",
+      "line": 36
+    },
+    {
+      "name": "DedicatedServerRuntime",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/DedicatedServerRuntime.cs",
+      "line": 6
+    },
+    {
+      "name": "GameServerClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerClient.cs",
+      "line": 13
+    },
+    {
+      "name": "GameServerClientEvents",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerClient.cs",
+      "line": 698
+    },
+    {
+      "name": "GameServerAckResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerClient.cs",
+      "line": 723
+    },
+    {
+      "name": "GameServerPresenceEvent",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerClient.cs",
+      "line": 810
+    },
+    {
+      "name": "GameServerControlDedicatedClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 11
+    },
+    {
+      "name": "DedicatedRegisterRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 888
+    },
+    {
+      "name": "DedicatedHeartbeatRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 906
+    },
+    {
+      "name": "DedicatedPlayerLeftRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 926
+    },
+    {
+      "name": "DedicatedServiceTokenRenewRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 940
+    },
+    {
+      "name": "DedicatedServiceTokenRenewResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 949
+    },
+    {
+      "name": "DedicatedServiceTokenRenewDataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 958
+    },
+    {
+      "name": "DedicatedBasicResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 970
+    },
+    {
+      "name": "DedicatedHttpResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/GameServerControlDedicatedClient.cs",
+      "line": 976
+    },
+    {
+      "name": "DedicatedGameMessageRouter",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedGameMessageRouter.cs",
+      "line": 13
+    },
+    {
+      "name": "DedicatedPlayerStateMessageDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedGameMessageRouter.cs",
+      "line": 1312
+    },
+    {
+      "name": "DedicatedPlayerStateBroadcastDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedGameMessageRouter.cs",
+      "line": 1338
+    },
+    {
+      "name": "DedicatedPlayerStateAcceptedDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedGameMessageRouter.cs",
+      "line": 1401
+    },
+    {
+      "name": "DedicatedPresenceEventDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedGameMessageRouter.cs",
+      "line": 1413
+    },
+    {
+      "name": "DedicatedGameErrorDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedGameMessageRouter.cs",
+      "line": 1428
+    },
+    {
+      "name": "DedicatedPlayerStateStore",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedPlayerStateStore.cs",
+      "line": 8
+    },
+    {
+      "name": "DedicatedPlayerStateRecord",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Gameplay/DedicatedPlayerStateStore.cs",
+      "line": 278
+    },
+    {
+      "name": "DedicatedPlayerRegistry",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Players/DedicatedPlayerRegistry.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedPlayerSession",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Players/DedicatedPlayerSession.cs",
+      "line": 6
+    },
+    {
+      "name": "DedicatedMessageTypeDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 6
+    },
+    {
+      "name": "DedicatedAuthTicketMessageDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 12
+    },
+    {
+      "name": "DedicatedVerifyTicketRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 26
+    },
+    {
+      "name": "DedicatedVerifyTicketMetadataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 42
+    },
+    {
+      "name": "DedicatedVerifyTicketResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 51
+    },
+    {
+      "name": "DedicatedVerifyTicketResponseDataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 61
+    },
+    {
+      "name": "DedicatedVerifiedTicketDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 69
+    },
+    {
+      "name": "DedicatedVerifiedSessionDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 80
+    },
+    {
+      "name": "DedicatedVerifiedPlayerDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 93
+    },
+    {
+      "name": "DedicatedAuthOkMessageDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 101
+    },
+    {
+      "name": "DedicatedAuthFailedMessageDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 115
+    },
+    {
+      "name": "DedicatedMirrorLikeRouteDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 126
+    },
+    {
+      "name": "DedicatedMirrorLikeAckDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedGameProtocolDtos.cs",
+      "line": 141
+    },
+    {
+      "name": "DedicatedRealtimeEnvelopeCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Protocol/DedicatedRealtimeEnvelopeCodec.cs",
+      "line": 7
+    },
+    {
+      "name": "DedicatedServerAuthPipelineAutoBinder",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Tools/DedicatedServerAuthPipelineAutoBinder.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedServerGameplayPipelineAutoBinder",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Tools/DedicatedServerGameplayPipelineAutoBinder.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedServerStartGateAndRoomBinder",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Tools/DedicatedServerStartGateAndRoomBinder.cs",
+      "line": 12
+    },
+    {
+      "name": "DedicatedStartGameServerButton",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/Tools/DedicatedStartGameServerButton.cs",
+      "line": 10
+    },
+    {
+      "name": "DedicatedWebSocketConnection",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/WebSocket/DedicatedWebSocketConnection.cs",
+      "line": 13
+    },
+    {
+      "name": "DedicatedWebSocketOpcode",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/WebSocket/DedicatedWebSocketFrameCodec.cs",
+      "line": 9
+    },
+    {
+      "name": "DedicatedWebSocketFrame",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/WebSocket/DedicatedWebSocketFrameCodec.cs",
+      "line": 18
+    },
+    {
+      "name": "DedicatedWebSocketFrameCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/WebSocket/DedicatedWebSocketFrameCodec.cs",
+      "line": 56
+    },
+    {
+      "name": "DedicatedWebSocketServer",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServer/WebSocket/DedicatedWebSocketServer.cs",
+      "line": 12
+    },
+    {
+      "name": "GameServerTicketClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 12
+    },
+    {
+      "name": "GameServerTicketRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 295
+    },
+    {
+      "name": "GameServerTicketMetadataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 304
+    },
+    {
+      "name": "GameServerTicketResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 313
+    },
+    {
+      "name": "GameServerTicketDataDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 323
+    },
+    {
+      "name": "GameServerTicketDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 331
+    },
+    {
+      "name": "GameServerTicketMetaDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 343
+    },
+    {
+      "name": "GameServerConnectionDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 349
+    },
+    {
+      "name": "GameServerTicketResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/GameServerControl/GameServerTicketClient.cs",
+      "line": 359
+    },
+    {
+      "name": "MetaverseDedicatedServerRuntimeConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Config/MetaverseDedicatedServerRuntimeConfig.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkIdentity",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Core/MetaverseNetworkIdentity.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseDedicatedServerSetupMenu",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Editor/MetaverseDedicatedServerSetupMenu.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseNetworkBehaviour",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/NetworkBehaviour/MetaverseNetworkBehaviour.cs",
+      "line": 3
+    },
+    {
+      "name": "MetaverseNetworkClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/NetworkBehaviour/MetaverseNetworkClient.cs",
+      "line": 6
+    },
+    {
+      "name": "MetaverseNetworkServer",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/NetworkBehaviour/MetaverseNetworkServer.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkOwnershipBridge",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Ownership/MetaverseNetworkOwnershipBridge.cs",
+      "line": 7
+    },
+    {
+      "name": "MetaverseNetworkPlayerMovementBridge",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/PlayerMovement/MetaverseNetworkPlayerMovementBridge.cs",
+      "line": 7
+    },
+    {
+      "name": "MetaverseNetworkPlayerObjectServer",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/PlayerObject/MetaverseNetworkPlayerObjectServer.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseDedicatedMessageTypes",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseDedicatedMessageTypes.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseDespawnPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseDespawnPayload.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkOwnershipMessageCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkOwnershipMessageCodec.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseNetworkOwnershipPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkOwnershipPayload.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkPlayerInputMessageCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkPlayerInputMessageCodec.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseNetworkPlayerInputPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkPlayerInputPayload.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkRpcMessageCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkRpcMessageCodec.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseNetworkRpcPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkRpcPayload.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkStateSyncMessageCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkStateSyncMessageCodec.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseNetworkSyncVarPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkSyncVarPayload.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkTransformPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseNetworkTransformPayload.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseSpawnEnvelope",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseSpawnEnvelope.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseSpawnMessageCodec",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseSpawnMessageCodec.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseSpawnPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseSpawnPayload.cs",
+      "line": 5
+    },
+    {
+      "name": "MetaverseSpawnSnapshotPayload",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Protocol/MetaverseSpawnSnapshotPayload.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkRpcBridge",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Rpc/MetaverseNetworkRpcBridge.cs",
+      "line": 7
+    },
+    {
+      "name": "MetaverseDedicatedServerBootstrap",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Server/MetaverseDedicatedServerBootstrap.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkPrefabRegistry",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Spawn/MetaverseNetworkPrefabRegistry.cs",
+      "line": 7
+    },
+    {
+      "name": "Entry",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Spawn/MetaverseNetworkPrefabRegistry.cs",
+      "line": 10
+    },
+    {
+      "name": "MetaverseSpawnManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Spawn/MetaverseSpawnManager.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseSpawnManagerSmokeTest",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Spawn/MetaverseSpawnManagerSmokeTest.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseSpawnNetworkBridge",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Spawn/MetaverseSpawnNetworkBridge.cs",
+      "line": 6
+    },
+    {
+      "name": "MetaverseSpawnSystemInstaller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Spawn/MetaverseSpawnSystemInstaller.cs",
+      "line": 3
+    },
+    {
+      "name": "MetaverseNetworkStateSyncBridge",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/StateSync/MetaverseNetworkStateSyncBridge.cs",
+      "line": 6
+    },
+    {
+      "name": "MetaverseClientSpawnRouteSmokeReporter",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseClientSpawnRouteSmokeReporter.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkBehaviourLifecycleProbe",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkBehaviourLifecycleProbe.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkBehaviourLifecycleSmokeController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkBehaviourLifecycleSmokeController.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkBehaviourSmokePrefabInstaller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkBehaviourSmokePrefabInstaller.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkPlayerMovementSmokeProbe",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkPlayerMovementSmokeProbe.cs",
+      "line": 3
+    },
+    {
+      "name": "MetaverseNetworkPlayerMovementSmokeRunner",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkPlayerMovementSmokeProbe.cs",
+      "line": 202
+    },
+    {
+      "name": "MetaverseNetworkPlayerObjectSmokePrefabInstaller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkPlayerObjectSmokePrefabInstaller.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkPlayerObjectSmokeProbe",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkPlayerObjectSmokeProbe.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkRpcSmokeController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkRpcSmokeController.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkRpcSmokePrefabInstaller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkRpcSmokePrefabInstaller.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkRpcSmokeProbe",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkRpcSmokeProbe.cs",
+      "line": 3
+    },
+    {
+      "name": "MetaverseNetworkStateSyncSmokeController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkStateSyncSmokeController.cs",
+      "line": 4
+    },
+    {
+      "name": "MetaverseNetworkStateSyncSmokePrefabInstaller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkStateSyncSmokePrefabInstaller.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseNetworkStateSyncSmokeProbe",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseNetworkStateSyncSmokeProbe.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseRuntimeSpawnTestPrefabInstaller",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseRuntimeSpawnTestPrefabInstaller.cs",
+      "line": 2
+    },
+    {
+      "name": "MetaverseServerSpawnRouteSmokeController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/MetaverseDedicatedServer/Testing/MetaverseServerSpawnRouteSmokeController.cs",
+      "line": 4
+    },
+    {
+      "name": "RealtimeAuthClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Auth/RealtimeAuthClient.cs",
+      "line": 12
+    },
+    {
+      "name": "RealtimeClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Core/RealtimeClient.cs",
+      "line": 14
+    },
+    {
+      "name": "RealtimeConfig",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Core/RealtimeConfig.cs",
+      "line": 7
+    },
+    {
+      "name": "RealtimeConnectionState",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Core/RealtimeConnectionState.cs",
+      "line": 4
+    },
+    {
+      "name": "RealtimeCreateRoomRequestDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeCreateRoomRequestDto.cs",
+      "line": 7
+    },
+    {
+      "name": "RealtimeCreateRoomResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeCreateRoomResponseDto.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeLobbyClient",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeLobbyClient.cs",
+      "line": 11
+    },
+    {
+      "name": "RealtimeLobbyCreateRoomResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeLobbyClient.cs",
+      "line": 181
+    },
+    {
+      "name": "RealtimeLobbyListRoomsResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeLobbyClient.cs",
+      "line": 210
+    },
+    {
+      "name": "RealtimeRoomDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeRoomDto.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeRoomListItemView",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeRoomListItemView.cs",
+      "line": 9
+    },
+    {
+      "name": "RealtimeRoomListResponseDto",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Lobby/RealtimeRoomListResponseDto.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeAck",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Protocol/RealtimeAck.cs",
+      "line": 6
+    },
+    {
+      "name": "RealtimeChannels",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Protocol/RealtimeChannels.cs",
+      "line": 3
+    },
+    {
+      "name": "RealtimeEnvelope",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Protocol/RealtimeEnvelope.cs",
+      "line": 9
+    },
+    {
+      "name": "RealtimeError",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Protocol/RealtimeError.cs",
+      "line": 6
+    },
+    {
+      "name": "RealtimeErrorCodes",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Protocol/RealtimeError.cs",
+      "line": 64
+    },
+    {
+      "name": "RealtimeMessageTypes",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Protocol/RealtimeMessageTypes.cs",
+      "line": 3
+    },
+    {
+      "name": "RealtimeMessageRouter",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Routing/RealtimeMessageRouter.cs",
+      "line": 9
+    },
+    {
+      "name": "RealtimeAckTracker",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeAckTracker.cs",
+      "line": 10
+    },
+    {
+      "name": "RealtimeAutoReconnectOrchestrator",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeAutoReconnectOrchestrator.cs",
+      "line": 11
+    },
+    {
+      "name": "RealtimeDeliveryPolicy",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeDeliveryPolicy.cs",
+      "line": 4
+    },
+    {
+      "name": "RealtimeHeartbeat",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeHeartbeat.cs",
+      "line": 11
+    },
+    {
+      "name": "RealtimeMessageQueue",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeMessageQueue.cs",
+      "line": 12
+    },
+    {
+      "name": "RealtimeReconnect",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeReconnect.cs",
+      "line": 11
+    },
+    {
+      "name": "RealtimeReliableSendOptions",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeReliableSendResult.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeReliableSendResult",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Stability/RealtimeReliableSendResult.cs",
+      "line": 33
+    },
+    {
+      "name": "GrpcStreamingRealtimeTransport",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/GrpcStreaming/GrpcStreamingRealtimeTransport.cs",
+      "line": 15
+    },
+    {
+      "name": "RealtimeRawJsonFrame",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/GrpcStreaming/RealtimeRawJsonFrame.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeTransportState",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/IRealtimeTransport.cs",
+      "line": 9
+    },
+    {
+      "name": "IRealtimeTransport",
+      "kind": "interface",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/IRealtimeTransport.cs",
+      "line": 19
+    },
+    {
+      "name": "RealtimeTransportFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/RealtimeTransportFactory.cs",
+      "line": 8
+    },
+    {
+      "name": "RealtimeTransportKind",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/RealtimeTransportKind.cs",
+      "line": 4
+    },
+    {
+      "name": "WebGLWebSocketBridge",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/WebGLWebSocketBridge.cs",
+      "line": 10
+    },
+    {
+      "name": "WebGLWebSocketRealtimeTransport",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/WebGLWebSocketRealtimeTransport.cs",
+      "line": 14
+    },
+    {
+      "name": "WebSocketRealtimeTransport",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Realtime/Transport/WebSocketRealtimeTransport.cs",
+      "line": 15
+    },
+    {
+      "name": "AuthInputLengthValidator",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Auth/AuthInputLengthValidator.cs",
+      "line": 4
+    },
+    {
+      "name": "AuthFlowSmoke_A",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/AuthFlowSmoke_A.cs",
+      "line": 7
+    },
+    {
+      "name": "GrpcAuthSmoke_A",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/GrpcAuthSmoke_A.cs",
+      "line": 11
+    },
+    {
+      "name": "PanelsController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/PanelsController.cs",
+      "line": 3
+    },
+    {
+      "name": "G7Realtime3DMultiplayerController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/3D/G7Realtime3DMultiplayerController.cs",
+      "line": 6
+    },
+    {
+      "name": "G7RemotePlayerView",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/3D/G7RemotePlayerView.cs",
+      "line": 2
+    },
+    {
+      "name": "G7GrpcStreamingRealtime3DMultiplayerController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/G7GrpcStreamingRealtime3DMultiplayerController.cs",
+      "line": 9
+    },
+    {
+      "name": "G7SimpleCylinderCharacterController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/G7SimpleCylinderCharacterController.cs",
+      "line": 5
+    },
+    {
+      "name": "G7ThreeDModeController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/G7ThreeDModeController.cs",
+      "line": 6
+    },
+    {
+      "name": "RealtimeGrpcStreamingG7RoomLobbyTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeGrpcStreamingG7RoomLobbyTestController.cs",
+      "line": 21
+    },
+    {
+      "name": "RealtimeGrpcStreamingU5NativeSmokeTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeGrpcStreamingU5NativeSmokeTestController.cs",
+      "line": 16
+    },
+    {
+      "name": "RealtimeRawWebSocketHoldUnityTest",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeLoginConnectHoldUnityTest.cs",
+      "line": 13
+    },
+    {
+      "name": "RealtimeWebSocketG1MovementIntegrationTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG1MovementIntegrationTestController.cs",
+      "line": 16
+    },
+    {
+      "name": "RealtimeWebSocketG2RemoteSpawnDespawnTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG2RemoteSpawnDespawnTestController.cs",
+      "line": 17
+    },
+    {
+      "name": "RealtimeWebSocketG3PresenceGameplayBindingTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG3PresenceGameplayBindingTestController.cs",
+      "line": 17
+    },
+    {
+      "name": "RealtimeWebSocketG4WorldEventIntegrationTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG4WorldEventIntegrationTestController.cs",
+      "line": 18
+    },
+    {
+      "name": "RealtimeWebSocketG510BrowserRole",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG510WebGLRepeatedRecoveryTestController.cs",
+      "line": 18
+    },
+    {
+      "name": "RealtimeWebSocketG510WebGLRepeatedRecoveryTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG510WebGLRepeatedRecoveryTestController.cs",
+      "line": 26
+    },
+    {
+      "name": "RealtimeWebSocketG57BrowserRole",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG57WebGLMultiUserGameplayTestController.cs",
+      "line": 16
+    },
+    {
+      "name": "RealtimeWebSocketG57WebGLMultiUserGameplayTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG57WebGLMultiUserGameplayTestController.cs",
+      "line": 24
+    },
+    {
+      "name": "RealtimeWebSocketG58BrowserRole",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG58WebGLMultiUserCleanupTestController.cs",
+      "line": 16
+    },
+    {
+      "name": "RealtimeWebSocketG58WebGLMultiUserCleanupTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG58WebGLMultiUserCleanupTestController.cs",
+      "line": 24
+    },
+    {
+      "name": "RealtimeWebSocketG59BrowserRole",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG59WebGLMultiUserRecoveryTestController.cs",
+      "line": 16
+    },
+    {
+      "name": "RealtimeWebSocketG59WebGLMultiUserRecoveryTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG59WebGLMultiUserRecoveryTestController.cs",
+      "line": 24
+    },
+    {
+      "name": "RealtimeWebSocketG5WebGLAdapterSmokeTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG5WebGLAdapterSmokeTestController.cs",
+      "line": 11
+    },
+    {
+      "name": "RealtimeWebSocketG6TeamRoomChatTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG6TeamRoomChatTestController.cs",
+      "line": 17
+    },
+    {
+      "name": "RealtimeWebSocketG7RoomLobbyTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketG7RoomLobbyTestController.cs",
+      "line": 21
+    },
+    {
+      "name": "RealtimeWebSocketT1TestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT1TestController.cs",
+      "line": 16
+    },
+    {
+      "name": "RealtimeWebSocketT25PresenceBroadcastTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT25PresenceBroadcastTestController.cs",
+      "line": 14
+    },
+    {
+      "name": "RealtimeWebSocketT2MultiClientTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT2MultiClientTestController.cs",
+      "line": 14
+    },
+    {
+      "name": "RealtimeWebSocketT3ReconnectTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT3ReconnectTestController.cs",
+      "line": 14
+    },
+    {
+      "name": "RealtimeWebSocketT4MessageQueueTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT4MessageQueueTestController.cs",
+      "line": 14
+    },
+    {
+      "name": "RealtimeWebSocketT5ReliablePolicyTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT5ReliablePolicyTestController.cs",
+      "line": 15
+    },
+    {
+      "name": "RealtimeWebSocketT6ReliableAckRetryTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT6ReliableAckRetryTestController.cs",
+      "line": 15
+    },
+    {
+      "name": "RealtimeWebSocketT7AutoReconnectTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT7AutoReconnectTestController.cs",
+      "line": 15
+    },
+    {
+      "name": "RealtimeWebSocketT8LongRunStressTestController",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Network_A/Tests/Realtime/RealtimeWebSocketT8LongRunStressTestController.cs",
+      "line": 16
+    },
+    {
+      "name": "MainMenuMessageManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Ui/MainMenu/MainMenuMessageManager.cs",
+      "line": 16
+    },
+    {
+      "name": "MessageType",
+      "kind": "enum",
+      "exported": true,
+      "file": "Assets/Scripts/Ui/MainMenu/MainMenuMessageManager.cs",
+      "line": 23
+    },
+    {
+      "name": "MenuStackManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Ui/MainMenu/MenuStackManager.cs",
+      "line": 7
+    },
+    {
+      "name": "MenuState",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/Scripts/Ui/MainMenu/MenuState.cs",
+      "line": 9
+    },
+    {
+      "name": "Meta_UIAudioManager",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/_Meta/UI/Script/Meta_UIAudioManager.cs",
+      "line": 7
+    },
+    {
+      "name": "Sample",
+      "kind": "class",
+      "exported": true,
+      "file": "Assets/_Meta/UI/Script/Sample.cs",
+      "line": 5
+    },
+    {
+      "name": "RealtimeWebGLWebSocketConnect",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/RealtimeWebGLWebSocket.jslib",
+      "line": 2
+    },
+    {
+      "name": "RealtimeWebGLWebSocketSend",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/RealtimeWebGLWebSocket.jslib",
+      "line": 48
+    },
+    {
+      "name": "RealtimeWebGLWebSocketClose",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/RealtimeWebGLWebSocket.jslib",
+      "line": 66
+    },
+    {
+      "name": "RealtimeWebGLWebSocketGetReadyState",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/RealtimeWebGLWebSocket.jslib",
+      "line": 75
+    },
+    {
+      "name": "RealtimeWebGLWebSocketDispose",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/RealtimeWebGLWebSocket.jslib",
+      "line": 80
+    },
+    {
+      "name": "WS_Create",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/WebSocketWebGL.jslib",
+      "line": 2
+    },
+    {
+      "name": "WS_Connect",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/WebSocketWebGL.jslib",
+      "line": 10
+    },
+    {
+      "name": "WS_Send",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/WebSocketWebGL.jslib",
+      "line": 49
+    },
+    {
+      "name": "WS_Close",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/WebSocketWebGL.jslib",
+      "line": 61
+    },
+    {
+      "name": "WS_Free",
+      "kind": "jslib_bridge",
+      "exported": true,
+      "file": "Assets/Plugins/WebGL/WebSocketWebGL.jslib",
+      "line": 71
+    }
+  ]
+}

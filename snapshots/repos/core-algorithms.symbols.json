@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:55:00Z",
+  "repo_id": "REPO-005",
+  "operational_alias_id": "REPO-015",
+  "repo_slug": "core-algorithms",
+  "full_name": "WORLD-OF-METARANG/core-algorithms",
+  "baseline_commit_sha": "126e54228b8edb656e26012802c41fe26980580c",
+  "taxonomy": {
+    "science_branch": "architecture-topology",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 88
+  },
+  "metrics": {
+    "total_repository_files": 15,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 58,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 58,
+    "total_exported_symbols": 1
+  },
+  "entrypoints": [
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "none": "Pure Markdown specification repository on origin/main (0 runtime binaries; PR #3 proposes TS implementations for ALG-02/04/05)"
+    },
+    "dev": {}
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    }
+  ],
+  "contract_verification": {
+    "algorithm_domains_defined": 8,
+    "domain_slugs": [
+      "01-tokenomics-economy",
+      "02-real-estate-vod",
+      "03-governance-had-e-tasar",
+      "04-citizen-levels-reputation",
+      "05-family-dynasty-minors",
+      "06-ai-npc-automation",
+      "07-security-compliance",
+      "08-spatial-3d-ecosystem"
+    ],
+    "executable_reference_implementations_on_main": 0,
+    "deterministic_property_tests_on_main": 0,
+    "had_e_tasar_formal_spec_present": false,
+    "fixed_point_or_bigint_spec_present": false,
+    "open_pr_in_flight": "PR #3 (12 files, +1982 LOC: TypeScript drafts for ALG-02, ALG-04, ALG-05)",
+    "missing_constitutional_files": [
+      "LICENSE",
+      "AGENTS.md",
+      "GEMINI.md",
+      "metarang.dna.json",
+      ".gitattributes"
+    ],
+    "workflow_trigger_defect": ".github/workflows/metarang-core.yml omits 'issues' trigger while defining issue-guard job"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "core-algorithms",
+      "target": "core-microservices",
+      "relation": "defines_vod_pricing_levels_and_dynasty_business_math"
+    },
+    {
+      "source": "core-algorithms",
+      "target": "dao-governance",
+      "relation": "defines_had_e_tasar_voting_and_anti_collusion_rules"
+    },
+    {
+      "source": "core-algorithms",
+      "target": "token-psc",
+      "relation": "defines_psc_tokenomics_and_anti_mev_invariants"
+    },
+    {
+      "source": "core-algorithms",
+      "target": "contracts-citizen-levels",
+      "relation": "defines_13_tier_citizen_scoring_thresholds"
+    },
+    {
+      "source": "core-algorithms",
+      "target": "world-3d-server",
+      "relation": "defines_spatial_vod_consumption_and_alliance_math"
+    }
+  ]
+}

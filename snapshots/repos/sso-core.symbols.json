@@ -1,0 +1,2233 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T10:18:00Z",
+  "repo_id": "REPO-020",
+  "operational_alias_id": "REPO-020",
+  "repo_slug": "sso-core",
+  "full_name": "WORLD-OF-METARANG/sso-core",
+  "baseline_commit_sha": "cf378af1fedb8160ec6d28642aad169631602e00",
+  "taxonomy": {
+    "science_branch": "backend-distributed",
+    "execution_plane": "Backend-Go-Laravel",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 218,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 125,
+    "source_and_workflow_loc": 21521,
+    "test_files": 51,
+    "test_cases": 126,
+    "test_loc": 5710,
+    "total_code_loc": 27231,
+    "total_exported_symbols": 311
+  },
+  "entrypoints": [
+    "cmd/api/main.go",
+    "cmd/worker/main.go",
+    "cmd/migrate/main.go",
+    "cmd/manage/main.go",
+    "cmd/import/main.go",
+    "cmd/seed-local/main.go",
+    "cmd/testdb/main.go",
+    "internal/transport/httpapi/server.go",
+    "internal/application/oauth.go",
+    "internal/infrastructure/security/jwt.go",
+    "Dockerfile",
+    "compose.yaml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "github.com/btcsuite/btcd/btcec/v2": "v2.5.1",
+      "github.com/go-sql-driver/mysql": "v1.10.1",
+      "github.com/joho/godotenv": "v1.5.1",
+      "github.com/redis/go-redis/v9": "v9.23.0",
+      "golang.org/x/crypto": "v0.59.0",
+      "modernc.org/sqlite": "v1.62.0"
+    },
+    "dev": {
+      "github.com/alicebob/miniredis/v2": "v2.40.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "Auth",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 17
+    },
+    {
+      "name": "Digest",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 37
+    },
+    {
+      "name": "Register",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 44
+    },
+    {
+      "name": "Login",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 105
+    },
+    {
+      "name": "LoginRemember",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 108
+    },
+    {
+      "name": "AuthenticatePassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 120
+    },
+    {
+      "name": "StartSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 146
+    },
+    {
+      "name": "StartSessionFor",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 149
+    },
+    {
+      "name": "Authenticate",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 159
+    },
+    {
+      "name": "Logout",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 168
+    },
+    {
+      "name": "SendVerification",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 170
+    },
+    {
+      "name": "ForgotPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 180
+    },
+    {
+      "name": "Verify",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 201
+    },
+    {
+      "name": "Reset",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 204
+    },
+    {
+      "name": "UpdateAccount",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 221
+    },
+    {
+      "name": "ChangePassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 231
+    },
+    {
+      "name": "VerificationRedirect",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 258
+    },
+    {
+      "name": "RememberSessionTTL",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/auth.go",
+      "line": 287
+    },
+    {
+      "name": "LegacyTokenCipher",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/legacy_oauth.go",
+      "line": 10
+    },
+    {
+      "name": "LegacyCodeBinder",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/legacy_oauth.go",
+      "line": 11
+    },
+    {
+      "name": "LegacyCookieDecoder",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/legacy_sessions.go",
+      "line": 13
+    },
+    {
+      "name": "LegacyRememberStore",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/legacy_sessions.go",
+      "line": 16
+    },
+    {
+      "name": "LegacySessionRestore",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/legacy_sessions.go",
+      "line": 19
+    },
+    {
+      "name": "LegacySessionRestorer",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/legacy_sessions.go",
+      "line": 25
+    },
+    {
+      "name": "RestoreLegacyCookie",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/legacy_sessions.go",
+      "line": 29
+    },
+    {
+      "name": "OAuthClient",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 19
+    },
+    {
+      "name": "SkipsAuthorization",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 29
+    },
+    {
+      "name": "SupportsGrant",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 33
+    },
+    {
+      "name": "Authorization",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 45
+    },
+    {
+      "name": "OAuthCode",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 56
+    },
+    {
+      "name": "OAuthTokens",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 63
+    },
+    {
+      "name": "TokenPair",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 70
+    },
+    {
+      "name": "GrantIdentity",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 74
+    },
+    {
+      "name": "AccessSigner",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 78
+    },
+    {
+      "name": "OAuthRepository",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 82
+    },
+    {
+      "name": "OAuth",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 93
+    },
+    {
+      "name": "OAuthError",
+      "kind": "type",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 101
+    },
+    {
+      "name": "Error",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 103
+    },
+    {
+      "name": "PersianMessage",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 105
+    },
+    {
+      "name": "PKCE",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 136
+    },
+    {
+      "name": "ValidateAuthorization",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 140
+    },
+    {
+      "name": "Authorize",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 181
+    },
+    {
+      "name": "AuthenticateClient",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 220
+    },
+    {
+      "name": "Token",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 236
+    },
+    {
+      "name": "EqualChallenge",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 322
+    },
+    {
+      "name": "AccessUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 324
+    },
+    {
+      "name": "PersonalAccess",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 335
+    },
+    {
+      "name": "Revoke",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/oauth.go",
+      "line": 359
+    },
+    {
+      "name": "Notification",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 8
+    },
+    {
+      "name": "NotificationMailer",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 12
+    },
+    {
+      "name": "MailMessage",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 15
+    },
+    {
+      "name": "MultipartMailer",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 20
+    },
+    {
+      "name": "MailQueue",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 23
+    },
+    {
+      "name": "RateDecision",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 28
+    },
+    {
+      "name": "RateLimiter",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 32
+    },
+    {
+      "name": "NamedRateLimiter",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 35
+    },
+    {
+      "name": "LoginAttemptOutcome",
+      "kind": "type",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 38
+    },
+    {
+      "name": "FinishLoginAttempt",
+      "kind": "type",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 47
+    },
+    {
+      "name": "LoginAttemptLimiter",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 49
+    },
+    {
+      "name": "LegacyPasswordResetActions",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/operations.go",
+      "line": 52
+    },
+    {
+      "name": "PasswordAccess",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/password_grant.go",
+      "line": 8
+    },
+    {
+      "name": "Accounts",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 10
+    },
+    {
+      "name": "Sessions",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 20
+    },
+    {
+      "name": "Actions",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 26
+    },
+    {
+      "name": "Passwords",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 32
+    },
+    {
+      "name": "Mailer",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 37
+    },
+    {
+      "name": "PasswordSafety",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 41
+    },
+    {
+      "name": "Wallets",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 48
+    },
+    {
+      "name": "Challenges",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 66
+    },
+    {
+      "name": "SessionAttributes",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 75
+    },
+    {
+      "name": "WalletRegistry",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 82
+    },
+    {
+      "name": "RegistrationCallbacks",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 86
+    },
+    {
+      "name": "Registration",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 90
+    },
+    {
+      "name": "SignedEmailActions",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 101
+    },
+    {
+      "name": "SessionAttributeConsumer",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/ports.go",
+      "line": 105
+    },
+    {
+      "name": "Profiles",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/profile.go",
+      "line": 8
+    },
+    {
+      "name": "Profile",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/profile.go",
+      "line": 16
+    },
+    {
+      "name": "Update",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/profile.go",
+      "line": 18
+    },
+    {
+      "name": "Get",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/profile.go",
+      "line": 68
+    },
+    {
+      "name": "UpdateAvatar",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/profile.go",
+      "line": 85
+    },
+    {
+      "name": "PublicUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/public_user.go",
+      "line": 8
+    },
+    {
+      "name": "SlidingSessions",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/sliding_sessions.go",
+      "line": 12
+    },
+    {
+      "name": "SessionDeadline",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/application/sliding_sessions.go",
+      "line": 17
+    },
+    {
+      "name": "Web3",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 31
+    },
+    {
+      "name": "VerifyOutcome",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 45
+    },
+    {
+      "name": "LoginNonce",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 132
+    },
+    {
+      "name": "LaravelLoginNonce",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 135
+    },
+    {
+      "name": "LinkNonce",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 160
+    },
+    {
+      "name": "LaravelLinkNonce",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 163
+    },
+    {
+      "name": "Link",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 201
+    },
+    {
+      "name": "Verify",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/application/web3.go",
+      "line": 237
+    },
+    {
+      "name": "Validation",
+      "kind": "type",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 20
+    },
+    {
+      "name": "Error",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 22
+    },
+    {
+      "name": "User",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 24
+    },
+    {
+      "name": "ValidateIdentity",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 41
+    },
+    {
+      "name": "ValidatePassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 53
+    },
+    {
+      "name": "ValidateResetPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 73
+    },
+    {
+      "name": "ValidateChangedPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/account.go",
+      "line": 83
+    },
+    {
+      "name": "ValidateImage",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/media.go",
+      "line": 38
+    },
+    {
+      "name": "ValidateDocument",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/media.go",
+      "line": 42
+    },
+    {
+      "name": "PersonalInfo",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/domain/profile.go",
+      "line": 9
+    },
+    {
+      "name": "ValidNationalCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/profile.go",
+      "line": 32
+    },
+    {
+      "name": "Validate",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/profile.go",
+      "line": 48
+    },
+    {
+      "name": "Media",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/domain/profile.go",
+      "line": 80
+    },
+    {
+      "name": "PublicProfile",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/domain/profile.go",
+      "line": 89
+    },
+    {
+      "name": "ValidWalletAddress",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/web3.go",
+      "line": 16
+    },
+    {
+      "name": "ValidWalletSignature",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/domain/web3.go",
+      "line": 19
+    },
+    {
+      "name": "Store",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/cache/cache.go",
+      "line": 70
+    },
+    {
+      "name": "Cleanup",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/cleanup.go",
+      "line": 9
+    },
+    {
+      "name": "LegacyRememberUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/legacy.go",
+      "line": 10
+    },
+    {
+      "name": "RestoreLegacySession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/legacy.go",
+      "line": 13
+    },
+    {
+      "name": "ReserveLoginAttempt",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/login_limits.go",
+      "line": 10
+    },
+    {
+      "name": "PersonalInfo",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/profiles.go",
+      "line": 11
+    },
+    {
+      "name": "SavePersonalInfo",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/profiles.go",
+      "line": 24
+    },
+    {
+      "name": "SaveAvatar",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/profiles.go",
+      "line": 34
+    },
+    {
+      "name": "Media",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/profiles.go",
+      "line": 42
+    },
+    {
+      "name": "PublicProfile",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/profiles.go",
+      "line": 48
+    },
+    {
+      "name": "CheckRate",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/rate.go",
+      "line": 9
+    },
+    {
+      "name": "CheckBudget",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/rate.go",
+      "line": 12
+    },
+    {
+      "name": "Ready",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/ready.go",
+      "line": 5
+    },
+    {
+      "name": "CreateSlidingSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/sliding_sessions.go",
+      "line": 10
+    },
+    {
+      "name": "SlidingSessionUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/sliding_sessions.go",
+      "line": 18
+    },
+    {
+      "name": "SessionLookup",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/sliding_sessions.go",
+      "line": 25
+    },
+    {
+      "name": "Create",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 14
+    },
+    {
+      "name": "ByID",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 23
+    },
+    {
+      "name": "ByEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 36
+    },
+    {
+      "name": "ByLogin",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 51
+    },
+    {
+      "name": "CodeExists",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 55
+    },
+    {
+      "name": "UpdateIdentity",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 59
+    },
+    {
+      "name": "ChangePassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 76
+    },
+    {
+      "name": "CreateSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 89
+    },
+    {
+      "name": "SessionUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 99
+    },
+    {
+      "name": "RevokeSessions",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 114
+    },
+    {
+      "name": "SaveAction",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 124
+    },
+    {
+      "name": "VerifyEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 128
+    },
+    {
+      "name": "ResetPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 141
+    },
+    {
+      "name": "CreateRegistration",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 158
+    },
+    {
+      "name": "PullRegistrationCallback",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 165
+    },
+    {
+      "name": "VerifySignedEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 169
+    },
+    {
+      "name": "CredentialsByLogin",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 178
+    },
+    {
+      "name": "ResetLegacyPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/users.go",
+      "line": 182
+    },
+    {
+      "name": "UserByWallet",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 16
+    },
+    {
+      "name": "UserByCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 20
+    },
+    {
+      "name": "WalletOf",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 24
+    },
+    {
+      "name": "WalletTaken",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 28
+    },
+    {
+      "name": "AttachWallet",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 32
+    },
+    {
+      "name": "CreateWalletUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 43
+    },
+    {
+      "name": "AttachWalletByCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 52
+    },
+    {
+      "name": "SaveChallenge",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 64
+    },
+    {
+      "name": "PullChallenge",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 68
+    },
+    {
+      "name": "SetSessionAttribute",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 74
+    },
+    {
+      "name": "SessionAttribute",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 78
+    },
+    {
+      "name": "PullSessionAttribute",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/cache/web3.go",
+      "line": 82
+    },
+    {
+      "name": "Load",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/envfile/envfile.go",
+      "line": 13
+    },
+    {
+      "name": "MustLoad",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/envfile/envfile.go",
+      "line": 35
+    },
+    {
+      "name": "New",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/logging/logging.go",
+      "line": 10
+    },
+    {
+      "name": "SMTPFromEnv",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/config.go",
+      "line": 11
+    },
+    {
+      "name": "File",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mail/file.go",
+      "line": 10
+    },
+    {
+      "name": "Send",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/file.go",
+      "line": 12
+    },
+    {
+      "name": "SendMultipart",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/file.go",
+      "line": 28
+    },
+    {
+      "name": "Notifications",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mail/notifications.go",
+      "line": 18
+    },
+    {
+      "name": "Send",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/notifications.go",
+      "line": 20
+    },
+    {
+      "name": "Render",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/notifications.go",
+      "line": 23
+    },
+    {
+      "name": "SendNotification",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/notifications.go",
+      "line": 58
+    },
+    {
+      "name": "Outbox",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mail/outbox.go",
+      "line": 11
+    },
+    {
+      "name": "Send",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/outbox.go",
+      "line": 16
+    },
+    {
+      "name": "SendMultipart",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/outbox.go",
+      "line": 19
+    },
+    {
+      "name": "DeliverOne",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/outbox.go",
+      "line": 25
+    },
+    {
+      "name": "SMTP",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mail/smtp.go",
+      "line": 21
+    },
+    {
+      "name": "Send",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/smtp.go",
+      "line": 27
+    },
+    {
+      "name": "SendMultipart",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mail/smtp.go",
+      "line": 30
+    },
+    {
+      "name": "Client",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/metarang/client.go",
+      "line": 18
+    },
+    {
+      "name": "LookupRegistration",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/metarang/client.go",
+      "line": 38
+    },
+    {
+      "name": "Registry",
+      "kind": "interface",
+      "exported": true,
+      "file": "internal/infrastructure/metarang/fixtures.go",
+      "line": 12
+    },
+    {
+      "name": "Fixture",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/metarang/fixtures.go",
+      "line": 16
+    },
+    {
+      "name": "LoadRegistry",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/metarang/fixtures.go",
+      "line": 25
+    },
+    {
+      "name": "LookupRegistration",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/metarang/fixtures.go",
+      "line": 57
+    },
+    {
+      "name": "CleanupResult",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/cleanup.go",
+      "line": 9
+    },
+    {
+      "name": "Cleanup",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/cleanup.go",
+      "line": 17
+    },
+    {
+      "name": "IssuePasswordOAuthToken",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/client_grants.go",
+      "line": 33
+    },
+    {
+      "name": "ConfigFromEnv",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/config.go",
+      "line": 10
+    },
+    {
+      "name": "QuoteIdentifier",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/identifiers.go",
+      "line": 12
+    },
+    {
+      "name": "ImportReport",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/import.go",
+      "line": 23
+    },
+    {
+      "name": "ImportLaravel",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/import.go",
+      "line": 55
+    },
+    {
+      "name": "ImportLaravelWithOptions",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/import.go",
+      "line": 58
+    },
+    {
+      "name": "ImportOptions",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/import_sessions.go",
+      "line": 15
+    },
+    {
+      "name": "ResetLegacyPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/legacy_reset.go",
+      "line": 12
+    },
+    {
+      "name": "LegacyRememberUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/legacy_sessions.go",
+      "line": 38
+    },
+    {
+      "name": "ReserveLoginAttempt",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/login_limits.go",
+      "line": 38
+    },
+    {
+      "name": "LegacyPublicMedia",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/media_paths.go",
+      "line": 29
+    },
+    {
+      "name": "Migrate",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/migrate.go",
+      "line": 26
+    },
+    {
+      "name": "Open",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/mysqltest/mysqltest.go",
+      "line": 25
+    },
+    {
+      "name": "Database",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/mysqltest/mysqltest.go",
+      "line": 37
+    },
+    {
+      "name": "OAuthClient",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 20
+    },
+    {
+      "name": "HasGrantedOAuthScopes",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 56
+    },
+    {
+      "name": "CreateOAuthClient",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 91
+    },
+    {
+      "name": "SaveOAuthCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 121
+    },
+    {
+      "name": "ExchangeOAuthCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 181
+    },
+    {
+      "name": "RotateOAuthRefresh",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 219
+    },
+    {
+      "name": "OAuthUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 256
+    },
+    {
+      "name": "RevokeOAuthToken",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 263
+    },
+    {
+      "name": "PersonalOAuthClient",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 268
+    },
+    {
+      "name": "IssuePersonalOAuthToken",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 277
+    },
+    {
+      "name": "BindLegacyCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/oauth.go",
+      "line": 297
+    },
+    {
+      "name": "EnqueueMail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/operations.go",
+      "line": 49
+    },
+    {
+      "name": "ClaimMail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/operations.go",
+      "line": 56
+    },
+    {
+      "name": "FinishMail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/operations.go",
+      "line": 84
+    },
+    {
+      "name": "CheckRate",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/operations.go",
+      "line": 98
+    },
+    {
+      "name": "ConfigureRateLimit",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/operations.go",
+      "line": 105
+    },
+    {
+      "name": "CheckBudget",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/operations.go",
+      "line": 106
+    },
+    {
+      "name": "Ready",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/ready.go",
+      "line": 5
+    },
+    {
+      "name": "RestoreLegacySession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/restore_session.go",
+      "line": 13
+    },
+    {
+      "name": "CreateSlidingSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/sliding_sessions.go",
+      "line": 35
+    },
+    {
+      "name": "SlidingSessionUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/sliding_sessions.go",
+      "line": 44
+    },
+    {
+      "name": "Store",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 28
+    },
+    {
+      "name": "DSN",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 36
+    },
+    {
+      "name": "Open",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 38
+    },
+    {
+      "name": "Close",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 57
+    },
+    {
+      "name": "Create",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 106
+    },
+    {
+      "name": "CreateRegistration",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 109
+    },
+    {
+      "name": "ByEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 136
+    },
+    {
+      "name": "ByLogin",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 140
+    },
+    {
+      "name": "ByID",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 144
+    },
+    {
+      "name": "CodeExists",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 148
+    },
+    {
+      "name": "CreateSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 154
+    },
+    {
+      "name": "SessionUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 159
+    },
+    {
+      "name": "SessionLookup",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 167
+    },
+    {
+      "name": "RevokeSessions",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 184
+    },
+    {
+      "name": "SaveAction",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 208
+    },
+    {
+      "name": "VerifyEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 237
+    },
+    {
+      "name": "ResetPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 258
+    },
+    {
+      "name": "UpdateIdentity",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 279
+    },
+    {
+      "name": "ChangePassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 296
+    },
+    {
+      "name": "PersonalInfo",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 325
+    },
+    {
+      "name": "SavePersonalInfo",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 339
+    },
+    {
+      "name": "SaveAvatar",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 362
+    },
+    {
+      "name": "Media",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 378
+    },
+    {
+      "name": "PublicProfile",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 387
+    },
+    {
+      "name": "PullRegistrationCallback",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 407
+    },
+    {
+      "name": "VerifySignedEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/store.go",
+      "line": 434
+    },
+    {
+      "name": "UserByWallet",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 22
+    },
+    {
+      "name": "UserByCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 26
+    },
+    {
+      "name": "WalletOf",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 31
+    },
+    {
+      "name": "WalletTaken",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 43
+    },
+    {
+      "name": "AttachWallet",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 57
+    },
+    {
+      "name": "CreateWalletUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 102
+    },
+    {
+      "name": "AttachWalletByCode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 151
+    },
+    {
+      "name": "SaveChallenge",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 183
+    },
+    {
+      "name": "PullChallenge",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 195
+    },
+    {
+      "name": "SetSessionAttribute",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 224
+    },
+    {
+      "name": "SessionAttribute",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 230
+    },
+    {
+      "name": "PullSessionAttribute",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/mysql/web3.go",
+      "line": 246
+    },
+    {
+      "name": "BreachedPasswords",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/security/breached.go",
+      "line": 18
+    },
+    {
+      "name": "Compromised",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/breached.go",
+      "line": 25
+    },
+    {
+      "name": "JWT",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/security/jwt.go",
+      "line": 20
+    },
+    {
+      "name": "LoadJWT",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/jwt.go",
+      "line": 31
+    },
+    {
+      "name": "SignAccess",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/jwt.go",
+      "line": 81
+    },
+    {
+      "name": "VerifyAccess",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/jwt.go",
+      "line": 98
+    },
+    {
+      "name": "MarshalJSON",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/jwt.go",
+      "line": 139
+    },
+    {
+      "name": "UnmarshalJSON",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/jwt.go",
+      "line": 145
+    },
+    {
+      "name": "DecodeCookie",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/laravel_cookie.go",
+      "line": 20
+    },
+    {
+      "name": "ParseLaravelFileSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/laravel_cookie.go",
+      "line": 104
+    },
+    {
+      "name": "LaravelPasswordMAC",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/laravel_cookie.go",
+      "line": 128
+    },
+    {
+      "name": "SessionGuardHash",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/laravel_cookie.go",
+      "line": 134
+    },
+    {
+      "name": "PassportCipher",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/security/passport_cipher.go",
+      "line": 20
+    },
+    {
+      "name": "NewPassportCipher",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/passport_cipher.go",
+      "line": 22
+    },
+    {
+      "name": "Decode",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/passport_cipher.go",
+      "line": 33
+    },
+    {
+      "name": "DummyPasswordHash",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/password.go",
+      "line": 13
+    },
+    {
+      "name": "Bcrypt",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/security/password.go",
+      "line": 15
+    },
+    {
+      "name": "Hash",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/password.go",
+      "line": 17
+    },
+    {
+      "name": "Matches",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/password.go",
+      "line": 21
+    },
+    {
+      "name": "ParsePHPSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/php_session.go",
+      "line": 10
+    },
+    {
+      "name": "LoadAppKey",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/signed.go",
+      "line": 18
+    },
+    {
+      "name": "EmailFingerprint",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/signed.go",
+      "line": 47
+    },
+    {
+      "name": "SignedVerificationURL",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/signed.go",
+      "line": 52
+    },
+    {
+      "name": "ValidLaravelSignature",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/signed.go",
+      "line": 58
+    },
+    {
+      "name": "VerifyWalletSignature",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/security/web3.go",
+      "line": 67
+    },
+    {
+      "name": "PersonalInfo",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/profile.go",
+      "line": 16
+    },
+    {
+      "name": "SavePersonalInfo",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/profile.go",
+      "line": 40
+    },
+    {
+      "name": "SaveAvatar",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/profile.go",
+      "line": 70
+    },
+    {
+      "name": "Media",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/profile.go",
+      "line": 82
+    },
+    {
+      "name": "PublicProfile",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/profile.go",
+      "line": 90
+    },
+    {
+      "name": "Store",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 18
+    },
+    {
+      "name": "Open",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 20
+    },
+    {
+      "name": "Close",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 124
+    },
+    {
+      "name": "Create",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 162
+    },
+    {
+      "name": "ByEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 181
+    },
+    {
+      "name": "ByLogin",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 184
+    },
+    {
+      "name": "ByID",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 187
+    },
+    {
+      "name": "CodeExists",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 190
+    },
+    {
+      "name": "CreateSession",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 195
+    },
+    {
+      "name": "SessionUser",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 199
+    },
+    {
+      "name": "SessionLookup",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 209
+    },
+    {
+      "name": "RevokeSessions",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 225
+    },
+    {
+      "name": "SaveAction",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 229
+    },
+    {
+      "name": "VerifyEmail",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 234
+    },
+    {
+      "name": "ResetPassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 265
+    },
+    {
+      "name": "UpdateIdentity",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 291
+    },
+    {
+      "name": "ChangePassword",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/infrastructure/sqlite/store.go",
+      "line": 307
+    },
+    {
+      "name": "ValidBrowserOrigin",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/origin.go",
+      "line": 13
+    },
+    {
+      "name": "Error",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/passport_contracts.go",
+      "line": 15
+    },
+    {
+      "name": "Header",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/routing.go",
+      "line": 10
+    },
+    {
+      "name": "WriteHeader",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/routing.go",
+      "line": 11
+    },
+    {
+      "name": "Write",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/routing.go",
+      "line": 12
+    },
+    {
+      "name": "Server",
+      "kind": "struct",
+      "exported": true,
+      "file": "internal/transport/httpapi/server.go",
+      "line": 25
+    },
+    {
+      "name": "New",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/server.go",
+      "line": 40
+    },
+    {
+      "name": "HandleFunc",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/swagger.go",
+      "line": 35
+    },
+    {
+      "name": "Header",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/web_contracts.go",
+      "line": 29
+    },
+    {
+      "name": "WriteHeader",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/web_contracts.go",
+      "line": 30
+    },
+    {
+      "name": "Write",
+      "kind": "func",
+      "exported": true,
+      "file": "internal/transport/httpapi/web_contracts.go",
+      "line": 35
+    }
+  ]
+}

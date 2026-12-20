@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T05:05:00Z",
+  "repo_id": "REPO-018",
+  "operational_alias_id": "REPO-018",
+  "repo_slug": "ui-ux",
+  "full_name": "WORLD-OF-METARANG/ui-ux",
+  "baseline_commit_sha": "83a0c9e74d475974c7270535ecc4d067c0ca9e25",
+  "taxonomy": {
+    "science_branch": "ui-ux-design-systems",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 88
+  },
+  "metrics": {
+    "total_repository_files": 218,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 358,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 358,
+    "total_exported_symbols": 11
+  },
+  "entrypoints": [
+    "00-design-system/tokens/colors-dark.json",
+    "00-design-system/tokens/colors-light.json",
+    "00-design-system/tokens/typography.json",
+    "00-design-system/CHANGELOG.md",
+    "05-contributors/TEMPLATE-contributor.json",
+    ".github/ISSUE_TEMPLATE/ui-task.yml",
+    ".github/ISSUE_TEMPLATE/design-system-update.yml",
+    ".github/ISSUE_TEMPLATE/ISSUE-STANDARD.md",
+    ".github/PULL_REQUEST_TEMPLATE.md",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {},
+    "dev": {}
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "color.brand (dark)",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/colors-dark.json",
+      "line": 5
+    },
+    {
+      "name": "color.surface (dark)",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/colors-dark.json",
+      "line": 12
+    },
+    {
+      "name": "color.text (dark)",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/colors-dark.json",
+      "line": 17
+    },
+    {
+      "name": "color.brand (light)",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/colors-light.json",
+      "line": 5
+    },
+    {
+      "name": "color.surface (light)",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/colors-light.json",
+      "line": 12
+    },
+    {
+      "name": "color.text (light)",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/colors-light.json",
+      "line": 17
+    },
+    {
+      "name": "typography.families",
+      "kind": "design-token-group",
+      "exported": true,
+      "file": "00-design-system/tokens/typography.json",
+      "line": 3
+    },
+    {
+      "name": "ui-task",
+      "kind": "issue-form",
+      "exported": true,
+      "file": ".github/ISSUE_TEMPLATE/ui-task.yml",
+      "line": 1
+    },
+    {
+      "name": "design-system-update",
+      "kind": "issue-form",
+      "exported": true,
+      "file": ".github/ISSUE_TEMPLATE/design-system-update.yml",
+      "line": 1
+    },
+    {
+      "name": "TEMPLATE-contributor",
+      "kind": "json-schema-template",
+      "exported": true,
+      "file": "05-contributors/TEMPLATE-contributor.json",
+      "line": 1
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "target_repo": "i18n-engine",
+      "relation": "atomic_lock_peer",
+      "contract": "7-locale RTL/LTR typography & directionality baseline"
+    },
+    {
+      "target_repo": "web-nextjs",
+      "relation": "downstream_ui_consumer",
+      "contract": "01-external-index (metarang.com)"
+    },
+    {
+      "target_repo": "app-reactjs",
+      "relation": "downstream_ui_consumer",
+      "contract": "02-internal-index (world.metarang.com)"
+    },
+    {
+      "target_repo": "sso-web",
+      "relation": "downstream_ui_consumer",
+      "contract": "00-design-system tokens (Dark+RTL primary)"
+    },
+    {
+      "target_repo": "admin-panel",
+      "relation": "downstream_ui_consumer",
+      "contract": "00-design-system tokens (Dark+RTL primary)"
+    },
+    {
+      "target_repo": "shop-3d-web",
+      "relation": "downstream_ui_consumer",
+      "contract": "00-design-system tokens (Dark+RTL primary)"
+    },
+    {
+      "target_repo": "faqhub-web",
+      "relation": "downstream_ui_consumer",
+      "contract": "00-design-system tokens (Dark+RTL primary)"
+    },
+    {
+      "target_repo": "world-3d-client",
+      "relation": "downstream_ui_consumer",
+      "contract": "03-3d-environments (WebGL/VR Spatial HUD)"
+    },
+    {
+      "target_repo": "ci-actions",
+      "relation": "uses_ci_workflow"
+    },
+    {
+      "target_repo": "task-hub",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

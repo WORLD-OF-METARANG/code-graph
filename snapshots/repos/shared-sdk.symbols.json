@@ -1,0 +1,179 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T18:45:00Z",
+  "repo_id": "REPO-007",
+  "repo_slug": "shared-sdk",
+  "full_name": "WORLD-OF-METARANG/shared-sdk",
+  "package_name": "@world-of-metarang/shared-sdk",
+  "package_version": "1.0.0",
+  "baseline_commit_sha": "361c05761616fe150fbbd6cc7e2d6eb4ede317b6",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 93
+  },
+  "metrics": {
+    "ts_source_files": 12,
+    "barrel_files": 5,
+    "implementation_files": 7,
+    "script_files": 1,
+    "test_files": 1,
+    "total_ts_loc": 3292,
+    "total_code_loc": 3474,
+    "total_exported_symbols": 47
+  },
+  "subpath_entrypoints": {
+    ".": {
+      "source": "src/index.ts",
+      "dist_js": "./dist/index.js",
+      "dist_dts": "./dist/index.d.ts",
+      "re_exports": [
+        "./contracts/index.js",
+        "./web3/index.js",
+        "./sso/index.js",
+        "./i18n/index.js"
+      ]
+    },
+    "./contracts": {
+      "source": "src/contracts/index.ts",
+      "dist_js": "./dist/contracts/index.js",
+      "dist_dts": "./dist/contracts/index.d.ts",
+      "re_exports": [
+        "./abis.js",
+        "./canonicalAuth.js"
+      ]
+    },
+    "./web3": {
+      "source": "src/web3/index.ts",
+      "dist_js": "./dist/web3/index.js",
+      "dist_dts": "./dist/web3/index.d.ts",
+      "re_exports": [
+        "./transports.js",
+        "./wagmiConfig.js",
+        "./accountAbstraction.js"
+      ]
+    },
+    "./sso": {
+      "source": "src/sso/index.ts",
+      "dist_js": "./dist/sso/index.js",
+      "dist_dts": "./dist/sso/index.d.ts",
+      "re_exports": [
+        "./timeTunnelClient.js"
+      ]
+    },
+    "./i18n": {
+      "source": "src/i18n/index.ts",
+      "dist_js": "./dist/i18n/index.js",
+      "dist_dts": "./dist/i18n/index.d.ts",
+      "re_exports": [
+        "./locales.js"
+      ]
+    }
+  },
+  "external_dependencies": {
+    "runtime": [
+      {
+        "name": "@wagmi/core",
+        "range": "^2.16.0",
+        "imported_by": [
+          "src/web3/wagmiConfig.ts"
+        ],
+        "used": true
+      },
+      {
+        "name": "viem",
+        "range": "^2.22.0",
+        "imported_by": [
+          "src/web3/transports.ts",
+          "src/web3/wagmiConfig.ts",
+          "src/web3/accountAbstraction.ts"
+        ],
+        "used": true
+      },
+      {
+        "name": "wagmi",
+        "range": "^2.14.0",
+        "imported_by": [],
+        "used": false
+      }
+    ],
+    "dev": [
+      {
+        "name": "typescript",
+        "range": "^5.7.2"
+      }
+    ]
+  },
+  "symbols": [
+    { "name": "ARBITRUM_ONE_CHAIN_ID", "kind": "const", "file": "src/contracts/abis.ts", "line": 2, "subpath": "./contracts", "value": 42161 },
+    { "name": "ARBITRUM_SEPOLIA_CHAIN_ID", "kind": "const", "file": "src/contracts/abis.ts", "line": 3, "subpath": "./contracts", "value": 421614 },
+    { "name": "PSCTokenAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 5, "subpath": "./contracts", "abi_source": "shared-contracts/abis/PSCToken.abi.json" },
+    { "name": "CitizenLevelCoreAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 263, "subpath": "./contracts", "abi_source": "shared-contracts/abis/CitizenLevelCore.abi.json" },
+    { "name": "LevelKeyNFTAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 290, "subpath": "./contracts", "abi_source": "shared-contracts/abis/LevelKeyNFT.abi.json" },
+    { "name": "LevelRewardNFTAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 1009, "subpath": "./contracts", "abi_source": "shared-contracts/abis/LevelRewardNFT.abi.json" },
+    { "name": "BatchUserStorageAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 1723, "subpath": "./contracts", "abi_source": "shared-contracts/abis/BatchUserStorage.abi.json" },
+    { "name": "UniswapV3LiquidityAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 1971, "subpath": "./contracts", "abi_source": "shared-contracts/abis/UniswapV3Liquidity.abi.json" },
+    { "name": "UserStorageAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 2022, "subpath": "./contracts", "abi_source": "shared-contracts/abis/UserStorage.abi.json" },
+    { "name": "WhitelistWithLevelsAdvancedAbi", "kind": "const", "file": "src/contracts/abis.ts", "line": 2345, "subpath": "./contracts", "abi_source": "shared-contracts/abis/WhitelistWithLevelsAdvanced.abi.json" },
+    { "name": "MetarangContractAbis", "kind": "const", "file": "src/contracts/abis.ts", "line": 2806, "subpath": "./contracts" },
+    { "name": "MetarangContractName", "kind": "type", "file": "src/contracts/abis.ts", "line": 2817, "subpath": "./contracts" },
+    { "name": "CitizenIdentityRef", "kind": "interface", "file": "src/contracts/canonicalAuth.ts", "line": 2, "subpath": "./contracts" },
+    { "name": "StandardStatus", "kind": "interface", "file": "src/contracts/canonicalAuth.ts", "line": 7, "subpath": "./contracts" },
+    { "name": "VerifyAccessTokenRequest", "kind": "interface", "file": "src/contracts/canonicalAuth.ts", "line": 13, "subpath": "./contracts" },
+    { "name": "VerifyAccessTokenResponse", "kind": "interface", "file": "src/contracts/canonicalAuth.ts", "line": 18, "subpath": "./contracts" },
+    { "name": "isValidCitizenId", "kind": "function", "file": "src/contracts/canonicalAuth.ts", "line": 25, "subpath": "./contracts", "signature": "(citizenId: string) => boolean" },
+    { "name": "HyperscaleRpcOptions", "kind": "interface", "file": "src/web3/transports.ts", "line": 4, "subpath": "./web3" },
+    { "name": "DEFAULT_ARBITRUM_ONE_RPCS", "kind": "const", "file": "src/web3/transports.ts", "line": 13, "subpath": "./web3" },
+    { "name": "DEFAULT_ARBITRUM_SEPOLIA_RPCS", "kind": "const", "file": "src/web3/transports.ts", "line": 19, "subpath": "./web3" },
+    { "name": "createArbitrumFallbackTransport", "kind": "function", "file": "src/web3/transports.ts", "line": 28, "subpath": "./web3", "signature": "(chainId?: 42161 | 421614, options?: HyperscaleRpcOptions) => Transport" },
+    { "name": "createMetarangPublicClient", "kind": "function", "file": "src/web3/transports.ts", "line": 50, "subpath": "./web3", "signature": "(chainId?: 42161 | 421614, options?: HyperscaleRpcOptions) => PublicClient" },
+    { "name": "MetarangContractAddresses", "kind": "interface", "file": "src/web3/transports.ts", "line": 65, "subpath": "./web3" },
+    { "name": "MetarangWagmiConfigOptions", "kind": "interface", "file": "src/web3/wagmiConfig.ts", "line": 5, "subpath": "./web3" },
+    { "name": "createMetarangBrowserWagmiConfig", "kind": "function", "file": "src/web3/wagmiConfig.ts", "line": 18, "subpath": "./web3", "signature": "(options?: MetarangWagmiConfigOptions) => Config" },
+    { "name": "SmartAccountConfig", "kind": "interface", "file": "src/web3/accountAbstraction.ts", "line": 8, "subpath": "./web3" },
+    { "name": "ScopedSessionKeyGrant", "kind": "interface", "file": "src/web3/accountAbstraction.ts", "line": 15, "subpath": "./web3" },
+    { "name": "ENTRYPOINT_V07_ADDRESS", "kind": "const", "file": "src/web3/accountAbstraction.ts", "line": 23, "subpath": "./web3", "value": "0x0000000071727De22E5E9d8BAf0edAc6f37da032" },
+    { "name": "createDefaultSmartAccountConfig", "kind": "function", "file": "src/web3/accountAbstraction.ts", "line": 25, "subpath": "./web3", "signature": "(bundlerRpcUrl: string, paymasterRpcUrl?: string) => SmartAccountConfig" },
+    { "name": "isSessionKeyActive", "kind": "function", "file": "src/web3/accountAbstraction.ts", "line": 40, "subpath": "./web3", "signature": "(grant: ScopedSessionKeyGrant, nowUnix?: number) => boolean" },
+    { "name": "UserOperationCall", "kind": "interface", "file": "src/web3/accountAbstraction.ts", "line": 44, "subpath": "./web3" },
+    { "name": "TIME_TUNNEL_DEFAULT_ISSUER", "kind": "const", "file": "src/sso/timeTunnelClient.ts", "line": 3, "subpath": "./sso", "value": "https://accounts.irpsc.com" },
+    { "name": "TimeTunnelOAuthConfig", "kind": "interface", "file": "src/sso/timeTunnelClient.ts", "line": 5, "subpath": "./sso" },
+    { "name": "PkceChallengePair", "kind": "interface", "file": "src/sso/timeTunnelClient.ts", "line": 12, "subpath": "./sso" },
+    { "name": "TimeTunnelTokenSet", "kind": "interface", "file": "src/sso/timeTunnelClient.ts", "line": 19, "subpath": "./sso" },
+    { "name": "generatePkceChallenge", "kind": "function", "file": "src/sso/timeTunnelClient.ts", "line": 59, "subpath": "./sso", "signature": "() => Promise<PkceChallengePair>" },
+    { "name": "TimeTunnelSsoClient", "kind": "class", "file": "src/sso/timeTunnelClient.ts", "line": 85, "subpath": "./sso", "methods": ["buildAuthorizationUrl", "exchangeAuthorizationCode"] },
+    { "name": "LocaleCode", "kind": "type", "file": "src/i18n/locales.ts", "line": 2, "subpath": "./i18n" },
+    { "name": "LocaleDescriptor", "kind": "interface", "file": "src/i18n/locales.ts", "line": 4, "subpath": "./i18n" },
+    { "name": "SUPPORTED_LOCALES", "kind": "const", "file": "src/i18n/locales.ts", "line": 16, "subpath": "./i18n" },
+    { "name": "DEFAULT_LOCALE", "kind": "const", "file": "src/i18n/locales.ts", "line": 17, "subpath": "./i18n", "value": "fa" },
+    { "name": "I18N_BUNDLE_SHA256", "kind": "const", "file": "src/i18n/locales.ts", "line": 18, "subpath": "./i18n", "value": "dce100d2e74e3609a89bb7e4de4b044de8bc044cde9c78950c698ea9f91b06f9" },
+    { "name": "ABI_BUNDLE_SHA256", "kind": "const", "file": "src/i18n/locales.ts", "line": 19, "subpath": "./i18n", "value": "cf221a919611fdd4d2733cbad59b95d46368a9d4b2a783ab40ef207900be8e66" },
+    { "name": "LOCALE_REGISTRY", "kind": "const", "file": "src/i18n/locales.ts", "line": 21, "subpath": "./i18n" },
+    { "name": "isSupportedLocale", "kind": "function", "file": "src/i18n/locales.ts", "line": 101, "subpath": "./i18n", "signature": "(code: string) => code is LocaleCode" },
+    { "name": "isRtlLocale", "kind": "function", "file": "src/i18n/locales.ts", "line": 105, "subpath": "./i18n", "signature": "(code: string) => boolean" },
+    { "name": "getLocaleMetadata", "kind": "function", "file": "src/i18n/locales.ts", "line": 109, "subpath": "./i18n", "signature": "(code: LocaleCode) => LocaleDescriptor" }
+  ],
+  "contract_drift": {
+    "missing_upstream_abis": [
+      "CitizenLevelsPele",
+      "LevelAssets1155",
+      "LevelRewardNFTLegacy"
+    ],
+    "missing_proto_messages": [
+      "IntrospectCitizenSessionRequest",
+      "IntrospectCitizenSessionResponse",
+      "PaginationRequest"
+    ]
+  },
+  "blast_radius_edges": [
+    { "source": "shared-sdk", "target": "shared-contracts", "relation": "consumes_contract" },
+    { "source": "shared-sdk", "target": "i18n-engine", "relation": "syncs_locale_registry" },
+    { "source": "shared-sdk", "target": "blockchain-abi", "relation": "transitive_abi_source" },
+    { "source": "shared-sdk", "target": "sso-core", "relation": "authenticates_via_oauth21" },
+    { "source": "web-nextjs", "target": "shared-sdk", "relation": "consumes_sdk" },
+    { "source": "app-reactjs", "target": "shared-sdk", "relation": "consumes_sdk" },
+    { "source": "ai-mcp-server", "target": "shared-sdk", "relation": "consumes_edge_sso_contracts" }
+  ]
+}

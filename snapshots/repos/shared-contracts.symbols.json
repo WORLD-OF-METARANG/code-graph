@@ -1,0 +1,511 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:55:00Z",
+  "repo_id": "REPO-006",
+  "operational_alias_id": "REPO-006",
+  "repo_slug": "shared-contracts",
+  "full_name": "WORLD-OF-METARANG/shared-contracts",
+  "baseline_commit_sha": "9ad017ad5bd355cf2bd1a8ac3ece3e097fa1e0b9",
+  "taxonomy": {
+    "science_branch": "architecture-topology",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 74
+  },
+  "metrics": {
+    "total_repository_files": 57,
+    "committed_pyc_binaries": 2,
+    "source_and_workflow_loc": 4671,
+    "test_files": 1,
+    "test_cases": 1,
+    "test_loc": 19,
+    "total_code_loc": 4690,
+    "total_exported_symbols": 63
+  },
+  "entrypoints": [
+    ".github/workflows/contract-breaking-gate.yml",
+    ".github/workflows/metarang-core.yml",
+    "proto/canonical/v1/auth_bridge.proto",
+    "proto/canonical/v1/common.proto",
+    "proto/core/auth.proto",
+    "proto/core/calendar.proto",
+    "proto/core/commercial.proto",
+    "proto/core/commercial_rates.proto",
+    "proto/core/common.proto",
+    "proto/core/dynasty.proto",
+    "proto/core/features.proto",
+    "proto/core/financial.proto",
+    "proto/core/levels.proto",
+    "proto/core/notifications.proto",
+    "proto/core/social.proto",
+    "proto/core/storage.proto",
+    "proto/core/support.proto",
+    "proto/core/training.proto",
+    "proto/world3d/protos/auth/auth.proto",
+    "proto/world3d/protos/common/common.proto",
+    "proto/world3d/protos/common/user.proto",
+    "proto/world3d/protos/health.proto",
+    "proto/world3d/protos/realtime/realtime.proto",
+    "proto/world3d/protos/realtime/realtime_stream.proto",
+    "proto/world3d/src/voice/npc/voiceNpcPublisher.proto",
+    "schemas/abi-envelope.schema.json",
+    "schemas/i18n-locales.schema.json",
+    "scripts/validate_contracts.py"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "python": "Python 3.12 (stdlib for scripts/validate_contracts.py)"
+    },
+    "dev": {
+      "pytest": "via pyproject.toml [tool.pytest.ini_options] (not pinned in requirements)"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/contract-breaking-gate.yml",
+      "kind": "workflow",
+      "display_name": "Contract Schema & Breaking-Change Gate",
+      "file": ".github/workflows/contract-breaking-gate.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "CanonicalAuthBridgeService",
+      "kind": "grpc_service",
+      "file": "proto/canonical/v1/auth_bridge.proto",
+      "line": 10
+    },
+    {
+      "name": "AuthService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 11
+    },
+    {
+      "name": "UserService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 27
+    },
+    {
+      "name": "ProfileLimitationService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 40
+    },
+    {
+      "name": "KYCService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 47
+    },
+    {
+      "name": "CitizenService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 58
+    },
+    {
+      "name": "PersonalInfoService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 68
+    },
+    {
+      "name": "ProfilePhotoService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 74
+    },
+    {
+      "name": "SettingsService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 82
+    },
+    {
+      "name": "UserEventsService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 92
+    },
+    {
+      "name": "WalletConnectionService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 896
+    },
+    {
+      "name": "SearchService",
+      "kind": "grpc_service",
+      "file": "proto/core/auth.proto",
+      "line": 956
+    },
+    {
+      "name": "CalendarService",
+      "kind": "grpc_service",
+      "file": "proto/core/calendar.proto",
+      "line": 10
+    },
+    {
+      "name": "WalletService",
+      "kind": "grpc_service",
+      "file": "proto/core/commercial.proto",
+      "line": 11
+    },
+    {
+      "name": "TransactionService",
+      "kind": "grpc_service",
+      "file": "proto/core/commercial.proto",
+      "line": 22
+    },
+    {
+      "name": "ReferralService",
+      "kind": "grpc_service",
+      "file": "proto/core/commercial.proto",
+      "line": 29
+    },
+    {
+      "name": "UserVariableService",
+      "kind": "grpc_service",
+      "file": "proto/core/commercial.proto",
+      "line": 34
+    },
+    {
+      "name": "WalletHistoryService",
+      "kind": "grpc_service",
+      "file": "proto/core/commercial.proto",
+      "line": 222
+    },
+    {
+      "name": "AssetRateService",
+      "kind": "grpc_service",
+      "file": "proto/core/commercial_rates.proto",
+      "line": 8
+    },
+    {
+      "name": "DynastyService",
+      "kind": "grpc_service",
+      "file": "proto/core/dynasty.proto",
+      "line": 10
+    },
+    {
+      "name": "JoinRequestService",
+      "kind": "grpc_service",
+      "file": "proto/core/dynasty.proto",
+      "line": 18
+    },
+    {
+      "name": "FamilyService",
+      "kind": "grpc_service",
+      "file": "proto/core/dynasty.proto",
+      "line": 31
+    },
+    {
+      "name": "DynastyPrizeService",
+      "kind": "grpc_service",
+      "file": "proto/core/dynasty.proto",
+      "line": 38
+    },
+    {
+      "name": "FeatureService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 11
+    },
+    {
+      "name": "FeatureMarketplaceService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 30
+    },
+    {
+      "name": "FeatureProfitService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 406
+    },
+    {
+      "name": "BuildingService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 414
+    },
+    {
+      "name": "MapsService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 689
+    },
+    {
+      "name": "CitizenFeaturesService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 746
+    },
+    {
+      "name": "CitizenBuildingsService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 835
+    },
+    {
+      "name": "IsicCodeService",
+      "kind": "grpc_service",
+      "file": "proto/core/features.proto",
+      "line": 895
+    },
+    {
+      "name": "OrderService",
+      "kind": "grpc_service",
+      "file": "proto/core/financial.proto",
+      "line": 11
+    },
+    {
+      "name": "StoreService",
+      "kind": "grpc_service",
+      "file": "proto/core/financial.proto",
+      "line": 17
+    },
+    {
+      "name": "LevelService",
+      "kind": "grpc_service",
+      "file": "proto/core/levels.proto",
+      "line": 8
+    },
+    {
+      "name": "ActivityService",
+      "kind": "grpc_service",
+      "file": "proto/core/levels.proto",
+      "line": 22
+    },
+    {
+      "name": "NotificationService",
+      "kind": "grpc_service",
+      "file": "proto/core/notifications.proto",
+      "line": 10
+    },
+    {
+      "name": "SMSService",
+      "kind": "grpc_service",
+      "file": "proto/core/notifications.proto",
+      "line": 19
+    },
+    {
+      "name": "EmailService",
+      "kind": "grpc_service",
+      "file": "proto/core/notifications.proto",
+      "line": 25
+    },
+    {
+      "name": "FollowService",
+      "kind": "grpc_service",
+      "file": "proto/core/social.proto",
+      "line": 10
+    },
+    {
+      "name": "ChallengeService",
+      "kind": "grpc_service",
+      "file": "proto/core/social.proto",
+      "line": 19
+    },
+    {
+      "name": "FileStorageService",
+      "kind": "grpc_service",
+      "file": "proto/core/storage.proto",
+      "line": 10
+    },
+    {
+      "name": "ImageService",
+      "kind": "grpc_service",
+      "file": "proto/core/storage.proto",
+      "line": 19
+    },
+    {
+      "name": "TicketService",
+      "kind": "grpc_service",
+      "file": "proto/core/support.proto",
+      "line": 10
+    },
+    {
+      "name": "ReportService",
+      "kind": "grpc_service",
+      "file": "proto/core/support.proto",
+      "line": 20
+    },
+    {
+      "name": "UserEventReportService",
+      "kind": "grpc_service",
+      "file": "proto/core/support.proto",
+      "line": 27
+    },
+    {
+      "name": "NoteService",
+      "kind": "grpc_service",
+      "file": "proto/core/support.proto",
+      "line": 37
+    },
+    {
+      "name": "VideoService",
+      "kind": "grpc_service",
+      "file": "proto/core/training.proto",
+      "line": 10
+    },
+    {
+      "name": "CategoryService",
+      "kind": "grpc_service",
+      "file": "proto/core/training.proto",
+      "line": 20
+    },
+    {
+      "name": "CommentService",
+      "kind": "grpc_service",
+      "file": "proto/core/training.proto",
+      "line": 28
+    },
+    {
+      "name": "ReplyService",
+      "kind": "grpc_service",
+      "file": "proto/core/training.proto",
+      "line": 38
+    },
+    {
+      "name": "AuthService",
+      "kind": "grpc_service",
+      "file": "proto/world3d/protos/auth/auth.proto",
+      "line": 8
+    },
+    {
+      "name": "HealthService",
+      "kind": "grpc_service",
+      "file": "proto/world3d/protos/health.proto",
+      "line": 9
+    },
+    {
+      "name": "RealtimeService",
+      "kind": "grpc_service",
+      "file": "proto/world3d/protos/realtime/realtime.proto",
+      "line": 14
+    },
+    {
+      "name": "RealtimeStreamService",
+      "kind": "grpc_service",
+      "file": "proto/world3d/protos/realtime/realtime_stream.proto",
+      "line": 9
+    },
+    {
+      "name": "VoiceNpcPublisher",
+      "kind": "grpc_service",
+      "file": "proto/world3d/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 4
+    },
+    {
+      "name": "MetaRang Normalized ABI Envelope v1.0.0",
+      "kind": "json_schema",
+      "file": "schemas/abi-envelope.schema.json",
+      "line": 1
+    },
+    {
+      "name": "WORLD-OF-METARANG Canonical 7-Language Manifest Schema",
+      "kind": "json_schema",
+      "file": "schemas/i18n-locales.schema.json",
+      "line": 1
+    },
+    {
+      "name": "read_json",
+      "kind": "function",
+      "file": "scripts/validate_contracts.py",
+      "line": 12,
+      "signature": "(fp)"
+    },
+    {
+      "name": "read_text",
+      "kind": "function",
+      "file": "scripts/validate_contracts.py",
+      "line": 17,
+      "signature": "(fp)"
+    },
+    {
+      "name": "validate_all",
+      "kind": "function",
+      "file": "scripts/validate_contracts.py",
+      "line": 22,
+      "signature": "()"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/validate_contracts.py",
+      "line": 100,
+      "signature": "()"
+    }
+  ],
+  "contract_verification": {
+    "abi_index_version": "1.1.0",
+    "abi_chain_id": 42161,
+    "shared_contracts_abi_count": 11,
+    "blockchain_abi_dist_count": 11,
+    "shared_sdk_total_const_exports": 11,
+    "shared_sdk_contract_abi_count": 8,
+    "shared_sdk_missing_3_abis": [
+      "CitizenLevelsPele (1 entry)",
+      "LevelAssets1155 (48 entries)",
+      "LevelRewardNFTLegacy (41 entries)"
+    ],
+    "abi_semantic_parity_sc_vs_ba": "11/11 semantically identical JSON arrays",
+    "abi_sha256_canonicalization_drift": "shared-contracts bundle_sha256=cf221a919611fdd4... (Python json.dumps default spaces) vs blockchain-abi bundle_sha256=19082e2373813c11... (Node JSON.stringify compact)",
+    "proto_total_files": 23,
+    "proto_locked_files": 21,
+    "proto_unlocked_canonical_v1": [
+      "proto/canonical/v1/common.proto",
+      "proto/canonical/v1/auth_bridge.proto"
+    ],
+    "proto_duplicate_service_resolved": "AuthService duplicated across proto/core/auth.proto (59 RPCs) and proto/world3d/protos/auth/auth.proto (8 RPCs); unified via metarang.canonical.v1.CanonicalAuthBridgeService",
+    "openapi_specs_count": 4,
+    "i18n_locales": [
+      "fa",
+      "en",
+      "ar",
+      "ru",
+      "zh",
+      "tr",
+      "ja"
+    ],
+    "i18n_keys_per_locale": 1819,
+    "i18n_bundle_sha256": "dce100d2e74e3609a89bb7e4de4b044de8bc044cde9c78950c698ea9f91b06f9"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "blockchain-abi",
+      "target": "shared-contracts",
+      "relation": "publishes_11_arbitrum_abis_with_compact_sha256_drift"
+    },
+    {
+      "source": "shared-contracts",
+      "target": "shared-sdk",
+      "relation": "supplies_11_abis_and_7_locales_with_3_missing_sdk_exports"
+    },
+    {
+      "source": "shared-contracts",
+      "target": "core-microservices",
+      "relation": "locks_14_core_grpc_protos_and_openapi"
+    },
+    {
+      "source": "shared-contracts",
+      "target": "world-3d-server",
+      "relation": "locks_7_world3d_protos_and_canonical_auth_bridge"
+    },
+    {
+      "source": "i18n-engine",
+      "target": "shared-contracts",
+      "relation": "publishes_7_locale_1819_key_manifest"
+    }
+  ]
+}

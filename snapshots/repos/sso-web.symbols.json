@@ -1,0 +1,534 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T05:50:00Z",
+  "repo_id": "REPO-014",
+  "operational_alias_id": "REPO-014",
+  "repo_slug": "sso-web",
+  "full_name": "WORLD-OF-METARANG/sso-web",
+  "baseline_commit_sha": "24f44ac2864a242b66cfdb33eba5234284b0e704",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 91
+  },
+  "metrics": {
+    "total_repository_files": 113,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 49,
+    "source_and_workflow_loc": 4256,
+    "test_files": 12,
+    "test_cases": 23,
+    "test_loc": 724,
+    "total_code_loc": 4980,
+    "total_exported_symbols": 63
+  },
+  "entrypoints": [
+    "next.config.ts",
+    "src/proxy.ts",
+    "src/app/layout.tsx",
+    "src/app/login/page.tsx",
+    "src/app/register/page.tsx",
+    "src/app/authorize/page.tsx",
+    "src/app/account/page.tsx",
+    "src/app/personal-info/page.tsx",
+    "src/lib/api.ts",
+    "src/lib/navigation.ts",
+    "src/lib/wallet.ts",
+    "src/features/auth/oauth-consent.tsx",
+    "src/components/auth/session-provider.tsx",
+    "Dockerfile"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@walletconnect/ethereum-provider": "2.26.0",
+      "next": "16.4.6",
+      "react": "19.3.0",
+      "react-dom": "19.3.0"
+    },
+    "dev": {
+      "@playwright/test": "1.63.0",
+      "@tailwindcss/postcss": "4.3.3",
+      "@types/node": "^22.0.0",
+      "@types/react": "^19.0.0",
+      "@types/react-dom": "^19.0.0",
+      "prettier": "3.6.2",
+      "tailwindcss": "4.3.3",
+      "typescript": "^5.9.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/account/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AuthorizePage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authorize/page.tsx",
+      "line": 2
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/change-password/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/email/verify/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "ErrorPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/error.tsx",
+      "line": 2
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/home/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/layout.tsx",
+      "line": 5
+    },
+    {
+      "name": "RootLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/layout.tsx",
+      "line": 10
+    },
+    {
+      "name": "Loading",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/loading.tsx",
+      "line": 1
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/login/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/login/page.tsx",
+      "line": 4
+    },
+    {
+      "name": "NotFound",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/not-found.tsx",
+      "line": 2
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/page.tsx",
+      "line": 6
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/password/confirm/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/password/email/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/password/reset/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/personal-info/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/register/page.tsx",
+      "line": 3
+    },
+    {
+      "name": "RequireSession",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/auth/require-session.tsx",
+      "line": 6
+    },
+    {
+      "name": "SessionProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/auth/session-provider.tsx",
+      "line": 21
+    },
+    {
+      "name": "useSession",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/auth/session-provider.tsx",
+      "line": 59
+    },
+    {
+      "name": "AmbientParticles",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/ambient-particles.tsx",
+      "line": 5
+    },
+    {
+      "name": "AppShell",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/app-shell.tsx",
+      "line": 9
+    },
+    {
+      "name": "FooterDetails",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/footer-details.tsx",
+      "line": 29
+    },
+    {
+      "name": "LegacyFlash",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/legacy-flash.tsx",
+      "line": 6
+    },
+    {
+      "name": "LegacyFooter",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/legacy-footer.tsx",
+      "line": 2
+    },
+    {
+      "name": "LegacyHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/legacy-header.tsx",
+      "line": 4
+    },
+    {
+      "name": "AccountMenu",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/session-controls.tsx",
+      "line": 7
+    },
+    {
+      "name": "SessionControl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/session-controls.tsx",
+      "line": 25
+    },
+    {
+      "name": "Field",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/field.tsx",
+      "line": 2
+    },
+    {
+      "name": "AccountForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/account/account-form.tsx",
+      "line": 8
+    },
+    {
+      "name": "AvatarForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/account/avatar-form.tsx",
+      "line": 4
+    },
+    {
+      "name": "Dashboard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/account/dashboard.tsx",
+      "line": 33
+    },
+    {
+      "name": "WalletLink",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/account/wallet-link.tsx",
+      "line": 7
+    },
+    {
+      "name": "AuthForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/auth-form.tsx",
+      "line": 38
+    },
+    {
+      "name": "ConfirmPassword",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/confirm-password.tsx",
+      "line": 8
+    },
+    {
+      "name": "OAuthConsent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/oauth-consent.tsx",
+      "line": 12
+    },
+    {
+      "name": "PasswordChecklist",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/password-checklist.tsx",
+      "line": 2
+    },
+    {
+      "name": "RegistrationValues",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/registration-validation.ts",
+      "line": 1
+    },
+    {
+      "name": "passwordRules",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/registration-validation.ts",
+      "line": 8
+    },
+    {
+      "name": "emailError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/registration-validation.ts",
+      "line": 50
+    },
+    {
+      "name": "loginErrors",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/registration-validation.ts",
+      "line": 60
+    },
+    {
+      "name": "registrationErrors",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/registration-validation.ts",
+      "line": 75
+    },
+    {
+      "name": "VerifyEmail",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/verify-email.tsx",
+      "line": 9
+    },
+    {
+      "name": "WalletOptions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/auth/wallet-options.tsx",
+      "line": 12
+    },
+    {
+      "name": "PersonalInfoForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/features/profile/personal-info-form.tsx",
+      "line": 8
+    },
+    {
+      "name": "User",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/api.ts",
+      "line": 2
+    },
+    {
+      "name": "PersonalInfo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/api.ts",
+      "line": 11
+    },
+    {
+      "name": "ApiError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/api.ts",
+      "line": 29
+    },
+    {
+      "name": "apiForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/api.ts",
+      "line": 38
+    },
+    {
+      "name": "api",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/api.ts",
+      "line": 65
+    },
+    {
+      "name": "message",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/api.ts",
+      "line": 98
+    },
+    {
+      "name": "verificationTarget",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/navigation.ts",
+      "line": 9
+    },
+    {
+      "name": "persianMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/persian-messages.ts",
+      "line": 15
+    },
+    {
+      "name": "errorMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/persian-messages.ts",
+      "line": 25
+    },
+    {
+      "name": "responseMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/persian-messages.ts",
+      "line": 40
+    },
+    {
+      "name": "localizeValidation",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/persian-validation.ts",
+      "line": 5
+    },
+    {
+      "name": "clearValidation",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/persian-validation.ts",
+      "line": 22
+    },
+    {
+      "name": "WalletKind",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/wallet.ts",
+      "line": 2
+    },
+    {
+      "name": "authenticateWallet",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/wallet.ts",
+      "line": 4
+    },
+    {
+      "name": "proxy",
+      "kind": "export",
+      "exported": true,
+      "file": "src/proxy.ts",
+      "line": 12
+    },
+    {
+      "name": "config",
+      "kind": "export",
+      "exported": true,
+      "file": "src/proxy.ts",
+      "line": 40
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "peer": "sso-core",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "shared-sdk",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "web-nextjs",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "app-reactjs",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "i18n-engine",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ui-ux",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "direction": "bidirectional_contract_peer"
+    }
+  ]
+}

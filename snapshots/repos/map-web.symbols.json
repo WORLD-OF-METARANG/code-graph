@@ -1,0 +1,179 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T11:25:00Z",
+  "repo_id": "REPO-017",
+  "operational_alias_id": "REPO-017",
+  "repo_slug": "map-web",
+  "full_name": "WORLD-OF-METARANG/map-web",
+  "baseline_commit_sha": "5484ee3887b0a86144906ce66a37656195f9b864",
+  "taxonomy": {
+    "science_branch": "3d-spatial-unity",
+    "execution_plane": "Spatial-Unity-GIS",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 21,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 8,
+    "source_and_workflow_loc": 481,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 481,
+    "total_exported_symbols": 18
+  },
+  "entrypoints": [
+    "index.html",
+    "src/main.js",
+    "src/style.css",
+    "vite.config.mjs",
+    "public/styleMap.json",
+    "public/tile.json",
+    "nginx.conf",
+    "Dockerfile",
+    "docker-compose.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "maplibre-gl": "6.16.0 (^6.16.0)",
+      "three": "0.186.1 (^0.186.1)"
+    },
+    "dev": {
+      "vite": "8.3.5 (^8.3.5)"
+    },
+    "container_images": {
+      "builder": "node:22-alpine (unpinned floating tag)",
+      "runtime": "nginx:alpine (unpinned floating tag, root user)"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "apiBaseUrl",
+      "kind": "constant",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 15
+    },
+    {
+      "name": "resolveApiUrl",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 23
+    },
+    {
+      "name": "modelLocations",
+      "kind": "constant",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 28
+    },
+    {
+      "name": "loadMapStyle",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 48
+    },
+    {
+      "name": "showStartupError",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 77
+    },
+    {
+      "name": "initializeMap",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 85
+    },
+    {
+      "name": "addModelLocations",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 117
+    },
+    {
+      "name": "createFbxLayer",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 161
+    },
+    {
+      "name": "createFbxLayer.onAdd",
+      "kind": "method",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 176
+    },
+    {
+      "name": "createFbxLayer.render",
+      "kind": "method",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 183
+    },
+    {
+      "name": "createFbxLayer.onRemove",
+      "kind": "method",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 205
+    },
+    {
+      "name": "createFbxLayer.loadModels",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 225
+    },
+    {
+      "name": "createFbxLayer.addModel",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 275
+    },
+    {
+      "name": "createFbxLayer.reportModelError",
+      "kind": "function",
+      "exported": false,
+      "file": "src/main.js",
+      "line": 311
+    },
+    {
+      "name": "viteConfig (default export)",
+      "kind": "config",
+      "exported": true,
+      "file": "vite.config.mjs",
+      "line": 5
+    },
+    {
+      "name": "styleMap.json (Positron v8 · 93 layers)",
+      "kind": "map_style",
+      "exported": true,
+      "file": "public/styleMap.json",
+      "line": 1
+    },
+    {
+      "name": "tile.json (OpenMapTiles TileJSON 2.0.0 · 16 layers)",
+      "kind": "tilejson",
+      "exported": true,
+      "file": "public/tile.json",
+      "line": 1
+    }
+  ]
+}

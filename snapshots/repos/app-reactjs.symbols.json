@@ -1,0 +1,1463 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T05:50:00Z",
+  "repo_id": "REPO-013",
+  "operational_alias_id": "REPO-013",
+  "repo_slug": "app-reactjs",
+  "full_name": "WORLD-OF-METARANG/app-reactjs",
+  "baseline_commit_sha": "87e3b0572173d32959a24dd37bfa6c1c478a9098",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 509,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 359,
+    "source_and_workflow_loc": 38355,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 38355,
+    "total_exported_symbols": 190
+  },
+  "entrypoints": [
+    "index.html",
+    "vite.config.js",
+    "nginx.conf",
+    "src/main.jsx",
+    "src/App.jsx",
+    "src/layouts/map/Routers.jsx",
+    "src/middleware/AuthMiddleware.jsx",
+    "src/hooks/useAuth.js",
+    "src/hooks/useRequest.js",
+    "src/hooks/useWalletLink.js",
+    "src/services/socket.js",
+    "src/i18n/i18n.js",
+    "dockerfile"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@persian-tools/persian-tools": "^3.4.1",
+      "@react-three/drei": "^10.0.0",
+      "@react-three/fiber": "^9.7.0",
+      "@sentry/react": "^8.55.2",
+      "@turf/turf": "^6.5.0",
+      "@walletconnect/ethereum-provider": "^2.26.0",
+      "axios": "^1.18.0",
+      "compressorjs": "^1.2.1",
+      "dompurify": "^3.3.0",
+      "i18next": "^27.2.10",
+      "jalaali-js": "^2.0.1",
+      "jscpd": "^5.4.3",
+      "keen-slider": "^6.8.6",
+      "knip": "^6.45.0",
+      "lodash.debounce": "^4.0.8",
+      "lottie-react": "^2.4.0",
+      "maplibre-gl": "^6.9.0",
+      "moment-jalaali": "^0.10.4",
+      "react": "^19.0.0",
+      "react-confetti-explosion": "^3.0.3",
+      "react-date-object": "^2.1.9",
+      "react-dom": "^19.0.0",
+      "react-easy-crop": "^6.2.3",
+      "react-hot-toast": "^2.4.0",
+      "react-i18next": "^13.2.2",
+      "react-icons": "^5.7.0",
+      "react-map-gl": "^8.1.3",
+      "react-multi-date-picker": "^3.3.4",
+      "react-quill-new": "^3.8.3",
+      "react-rnd": "^10.4.12",
+      "react-router": "^8.5.3",
+      "react-share-kit": "^1.1.0",
+      "react-spinners": "^0.13.7",
+      "react-three-map": "^1.0.1",
+      "react-tooltip": "^6.0.8",
+      "resumablejs": "^1.1.0",
+      "socket.io-client": "^4.8.3",
+      "styled-components": "^5.3.6",
+      "swiper": "^12.1.2",
+      "three": "^0.159.0"
+    },
+    "dev": {
+      "@types/react": "^19.0.0",
+      "@types/react-dom": "^19.0.0",
+      "@vitejs/plugin-react": "^4.0.0",
+      "eslint": "^9.39.5",
+      "eslint-plugin-react": "^7.37.5",
+      "eslint-plugin-unused-imports": "^4.4.1",
+      "globals": "^17.11.0",
+      "vite": "^7.3.1",
+      "vite-plugin-svgr": "^4.5.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "getTone",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ConversationDetails/messageTone.js",
+      "line": 1
+    },
+    {
+      "name": "DropdownLanguageModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/DropDownLang/DropdownLanguageModule.jsx",
+      "line": 27
+    },
+    {
+      "name": "ErrorMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ErrorMessage/ErrorMessage.jsx",
+      "line": 14
+    },
+    {
+      "name": "filterListRows",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/GenericList.jsx",
+      "line": 322
+    },
+    {
+      "name": "skeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/configs/helpers.js",
+      "line": 1
+    },
+    {
+      "name": "LIST_CONFIG",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/configs/index.js",
+      "line": 7
+    },
+    {
+      "name": "reportsConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/configs/reportsConfig.js",
+      "line": 5
+    },
+    {
+      "name": "requestsConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/configs/requestsConfig.js",
+      "line": 5
+    },
+    {
+      "name": "ticketsConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/configs/ticketsConfig.js",
+      "line": 12
+    },
+    {
+      "name": "transactionsConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/GenericList/configs/transactionsConfig.js",
+      "line": 8
+    },
+    {
+      "name": "ExitIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Icons/IconsHeader.jsx",
+      "line": 3
+    },
+    {
+      "name": "ImageCropper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ImageCropper/ImageCropper.jsx",
+      "line": 93
+    },
+    {
+      "name": "Commercial",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Commercial.jsx",
+      "line": 7
+    },
+    {
+      "name": "FRAME",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 2
+    },
+    {
+      "name": "OUTER_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 3
+    },
+    {
+      "name": "INNER_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 6
+    },
+    {
+      "name": "Glow",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 8
+    },
+    {
+      "name": "InnerShadow",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 18
+    },
+    {
+      "name": "BuildingFilters",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 43
+    },
+    {
+      "name": "ArrowFilters",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 47
+    },
+    {
+      "name": "Arrows",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 57
+    },
+    {
+      "name": "CenterPanel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 67
+    },
+    {
+      "name": "RoofDetails",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 82
+    },
+    {
+      "name": "CornerDetails",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/BuildingParts.jsx",
+      "line": 122
+    },
+    {
+      "name": "LottieLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Components/LottieLayout.jsx",
+      "line": 43
+    },
+    {
+      "name": "Educational",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Educational.jsx",
+      "line": 48
+    },
+    {
+      "name": "Residential",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/Residential.jsx",
+      "line": 4
+    },
+    {
+      "name": "SignupLottie",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Lottie/SignupLottie.jsx",
+      "line": 3
+    },
+    {
+      "name": "Overlay",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Modal/styles.jsx",
+      "line": 2
+    },
+    {
+      "name": "getTradeSidebarItems",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Sidebar.jsx",
+      "line": 103
+    },
+    {
+      "name": "AboutMeSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/AboutMeSkeleton.jsx",
+      "line": 104
+    },
+    {
+      "name": "AccountSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/AccountSkeleton..jsx",
+      "line": 87
+    },
+    {
+      "name": "BankCardSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/BankCardSkeleton.jsx",
+      "line": 2
+    },
+    {
+      "name": "DynastySkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/DynastySkeleton.jsx",
+      "line": 43
+    },
+    {
+      "name": "SecuritySkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/SecuritySkeleton..jsx",
+      "line": 3
+    },
+    {
+      "name": "SettingsSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/SettingsSkeleton.jsx",
+      "line": 22
+    },
+    {
+      "name": "Skeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/Skeleton.jsx",
+      "line": 12
+    },
+    {
+      "name": "TransactionSkeletons",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Skeletons/TransactionSkeletons.jsx",
+      "line": 28
+    },
+    {
+      "name": "ToolTip",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Tooltip/Tooltip.jsx",
+      "line": 77
+    },
+    {
+      "name": "useAppHeight",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useAppHeight.js",
+      "line": 4
+    },
+    {
+      "name": "useAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useAuth.js",
+      "line": 18
+    },
+    {
+      "name": "useLanguage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useLanguage.js",
+      "line": 3
+    },
+    {
+      "name": "showPolygons",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useMapUrlState.js",
+      "line": 4
+    },
+    {
+      "name": "useMapUrlState",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useMapUrlState.js",
+      "line": 12
+    },
+    {
+      "name": "BASE_URL",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useRequest.js",
+      "line": 13
+    },
+    {
+      "name": "useRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useRequest.js",
+      "line": 14
+    },
+    {
+      "name": "useScrollDirection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useScrollDirection.js",
+      "line": 2
+    },
+    {
+      "name": "useWalletUpdate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useWalletUpdate.js",
+      "line": 12
+    },
+    {
+      "name": "getLanguagesMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "src/i18n/i18n.js",
+      "line": 13
+    },
+    {
+      "name": "subscribeLanguagesMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "src/i18n/i18n.js",
+      "line": 15
+    },
+    {
+      "name": "Routers",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/map/Routers.jsx",
+      "line": 125
+    },
+    {
+      "name": "Container",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/map/styles.js",
+      "line": 4
+    },
+    {
+      "name": "ZoomContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/map/styles.js",
+      "line": 8
+    },
+    {
+      "name": "ControlContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/map/styles.js",
+      "line": 23
+    },
+    {
+      "name": "FullscreenControlContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/map/styles.js",
+      "line": 33
+    },
+    {
+      "name": "CustomButton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/map/styles.js",
+      "line": 46
+    },
+    {
+      "name": "LangContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/menu/LangSelector.styles.jsx",
+      "line": 3
+    },
+    {
+      "name": "LangButton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/menu/LangSelector.styles.jsx",
+      "line": 8
+    },
+    {
+      "name": "LangMenu",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/menu/LangSelector.styles.jsx",
+      "line": 38
+    },
+    {
+      "name": "ThemeMenuModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/layouts/menu/ThemeMenuModule.jsx",
+      "line": 62
+    },
+    {
+      "name": "options",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Documents/Tabs/writeWodTab/SelectInputs.jsx",
+      "line": 154
+    },
+    {
+      "name": "Sanad",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Documents/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "ConditionalPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/ConditionalPage.jsx",
+      "line": 15
+    },
+    {
+      "name": "FeatureContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/Context/FeatureProvider.jsx",
+      "line": 3
+    },
+    {
+      "name": "FeatureProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/Context/FeatureProvider.jsx",
+      "line": 5
+    },
+    {
+      "name": "Title",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/Styles.jsx",
+      "line": 2
+    },
+    {
+      "name": "InfoTab",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/pages/Feature/Tabs/index.js",
+      "line": 1
+    },
+    {
+      "name": "SellerTab",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/pages/Feature/Tabs/index.js",
+      "line": 2
+    },
+    {
+      "name": "BuyerTab",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/pages/Feature/Tabs/index.js",
+      "line": 3
+    },
+    {
+      "name": "Album",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/pages/Feature/Tabs/index.js",
+      "line": 4
+    },
+    {
+      "name": "KeenSlider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/Tabs/info-tab/KeenSlider.jsx",
+      "line": 150
+    },
+    {
+      "name": "ParticipantsContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/Tabs/participation-tab/ParticipationTab.jsx",
+      "line": 69
+    },
+    {
+      "name": "Feature",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Feature/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "Container",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/dynasty-members/styles/CitizenInvite.styles.js",
+      "line": 2
+    },
+    {
+      "name": "Header",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/dynasty-members/styles/CitizenInvite.styles.js",
+      "line": 18
+    },
+    {
+      "name": "Citizens",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/dynasty-members/styles/CitizenInvite.styles.js",
+      "line": 46
+    },
+    {
+      "name": "Buttons",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/dynasty-members/styles/CitizenInvite.styles.js",
+      "line": 109
+    },
+    {
+      "name": "SelectButton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/dynasty-members/styles/CitizenInvite.styles.js",
+      "line": 134
+    },
+    {
+      "name": "IconWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/dynasty-members/styles/CitizenInvite.styles.js",
+      "line": 186
+    },
+    {
+      "name": "useDynastySidebarItems",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/dynasty/useDynastySidebarItems.jsx",
+      "line": 11
+    },
+    {
+      "name": "Info",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 3
+    },
+    {
+      "name": "SuggestionsContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 16
+    },
+    {
+      "name": "Divider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 22
+    },
+    {
+      "name": "Wrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 27
+    },
+    {
+      "name": "Location",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 33
+    },
+    {
+      "name": "Property",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 53
+    },
+    {
+      "name": "Value",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 65
+    },
+    {
+      "name": "Suggestions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 82
+    },
+    {
+      "name": "AreaContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 87
+    },
+    {
+      "name": "StyledSVG",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 101
+    },
+    {
+      "name": "Polygon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 105
+    },
+    {
+      "name": "proposerContainer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 116
+    },
+    {
+      "name": "BasePrice",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 129
+    },
+    {
+      "name": "Prices",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 141
+    },
+    {
+      "name": "Text",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/suggestion-tab/suggestionStyles.jsx",
+      "line": 162
+    },
+    {
+      "name": "Slider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/Tabs/total-tab/Slider.jsx",
+      "line": 138
+    },
+    {
+      "name": "Profile",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Profile/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "Report",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Report/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "Search",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Search/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "Settings",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Settings/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "Store",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Store/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "tools",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Store/shop/data.js",
+      "line": 1
+    },
+    {
+      "name": "currencies",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Store/shop/data.js",
+      "line": 33
+    },
+    {
+      "name": "Verification",
+      "kind": "export",
+      "exported": true,
+      "file": "src/pages/Verification/index.jsx",
+      "line": 6
+    },
+    {
+      "name": "PrivateRoute",
+      "kind": "export",
+      "exported": true,
+      "file": "src/routes/PrivateRoute.jsx",
+      "line": 3
+    },
+    {
+      "name": "setItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/LocalStorage/index.jsx",
+      "line": 1
+    },
+    {
+      "name": "removeItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/LocalStorage/index.jsx",
+      "line": 4
+    },
+    {
+      "name": "getItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/LocalStorage/index.jsx",
+      "line": 8
+    },
+    {
+      "name": "calculatePolygonCentroid",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/calculatePolygonCentroid.js",
+      "line": 1
+    },
+    {
+      "name": "flyToMapPosition",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/flyToMapPosition.js",
+      "line": 1
+    },
+    {
+      "name": "getPolygonShape",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/getPolygonShape.js",
+      "line": 5
+    },
+    {
+      "name": "SanitizeHTML",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 49
+    },
+    {
+      "name": "ConvertJalali",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 139
+    },
+    {
+      "name": "TimeAgo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 167
+    },
+    {
+      "name": "parseServerDate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 204
+    },
+    {
+      "name": "GetTimeElapsed",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 225
+    },
+    {
+      "name": "formatNumber",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 266
+    },
+    {
+      "name": "calculateFee",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 274
+    },
+    {
+      "name": "convertToPersian",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 279
+    },
+    {
+      "name": "convertToEnglish",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 294
+    },
+    {
+      "name": "ToastError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 306
+    },
+    {
+      "name": "ToastSuccess",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 320
+    },
+    {
+      "name": "formatAmount",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 336
+    },
+    {
+      "name": "metarangUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 355
+    },
+    {
+      "name": "metarangUrlCitizen",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 358
+    },
+    {
+      "name": "truncateText",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 361
+    },
+    {
+      "name": "pscToIrr",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 373
+    },
+    {
+      "name": "calculateTotalIrr",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 377
+    },
+    {
+      "name": "calculateFallbackPriceIrr",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 384
+    },
+    {
+      "name": "getTranslation",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 387
+    },
+    {
+      "name": "getFieldsByTabName",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 441
+    },
+    {
+      "name": "isMobile",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 490
+    },
+    {
+      "name": "getBrowser",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 492
+    },
+    {
+      "name": "formatTime",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 518
+    },
+    {
+      "name": "levelIds",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 527
+    },
+    {
+      "name": "metarangLevelUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 575
+    },
+    {
+      "name": "metarangLevelUrlById",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 579
+    },
+    {
+      "name": "DATE_PATTERN",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 584
+    },
+    {
+      "name": "stripInvisibleChars",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 591
+    },
+    {
+      "name": "cleanSearchText",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 595
+    },
+    {
+      "name": "normalizeRequestPath",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/Utility/index.jsx",
+      "line": 598
+    },
+    {
+      "name": "UserContextTypes",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/actions/UserContextAction.jsx",
+      "line": 2
+    },
+    {
+      "name": "AddUserAction",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/actions/UserContextAction.jsx",
+      "line": 9
+    },
+    {
+      "name": "DeleteUserAction",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/actions/UserContextAction.jsx",
+      "line": 14
+    },
+    {
+      "name": "BORDER_COLORS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/BorderColors.jsx",
+      "line": 1
+    },
+    {
+      "name": "COMBINE_FEATURE",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/FeatureType.jsx",
+      "line": 2
+    },
+    {
+      "name": "FeatureColor",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/FeatureType.jsx",
+      "line": 102
+    },
+    {
+      "name": "FeaturePrice",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/FeatureType.jsx",
+      "line": 120
+    },
+    {
+      "name": "FeatureSvg",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/FeatureType.jsx",
+      "line": 134
+    },
+    {
+      "name": "POLYGON_COLORS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/PolygonColors.jsx",
+      "line": 1
+    },
+    {
+      "name": "slugLabels",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/UserType.jsx",
+      "line": 1
+    },
+    {
+      "name": "COLOR_CONFIG",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/constants/colorConfig.js",
+      "line": 10
+    },
+    {
+      "name": "AlertContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/AlertContext.jsx",
+      "line": 2
+    },
+    {
+      "name": "AlertProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/AlertContext.jsx",
+      "line": 4
+    },
+    {
+      "name": "useFollow",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/FollowContext.jsx",
+      "line": 15
+    },
+    {
+      "name": "FollowProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/FollowContext.jsx",
+      "line": 17
+    },
+    {
+      "name": "useLanguage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/LanguageContext.jsx",
+      "line": 8
+    },
+    {
+      "name": "useIsRtl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/LanguageContext.jsx",
+      "line": 10
+    },
+    {
+      "name": "LanguageProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/LanguageContext.jsx",
+      "line": 12
+    },
+    {
+      "name": "useMapLands",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/MapLandsContext.jsx",
+      "line": 4
+    },
+    {
+      "name": "MapLandsProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/MapLandsContext.jsx",
+      "line": 12
+    },
+    {
+      "name": "useMenuContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/MenuContext.jsx",
+      "line": 4
+    },
+    {
+      "name": "MenuContextProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/MenuContext.jsx",
+      "line": 6
+    },
+    {
+      "name": "useScrollDirectionContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/ScrollDirectionContext.jsx",
+      "line": 4
+    },
+    {
+      "name": "ScrollDirectionProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/ScrollDirectionContext.jsx",
+      "line": 14
+    },
+    {
+      "name": "useSelectedEnvironment",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/SelectedEnvironmentContext.jsx",
+      "line": 3
+    },
+    {
+      "name": "SelectedEnvironmentProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/SelectedEnvironmentContext.jsx",
+      "line": 6
+    },
+    {
+      "name": "useTheme",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/ThemeContext.jsx",
+      "line": 6
+    },
+    {
+      "name": "ThemeProviderContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/ThemeContext.jsx",
+      "line": 14
+    },
+    {
+      "name": "UserContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/UserContext.jsx",
+      "line": 3
+    },
+    {
+      "name": "UserProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/UserContext.jsx",
+      "line": 25
+    },
+    {
+      "name": "WalletContext",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/WalletContext.jsx",
+      "line": 2
+    },
+    {
+      "name": "WalletContextTypes",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/WalletContext.jsx",
+      "line": 4
+    },
+    {
+      "name": "WALLET_KEYS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/WalletContext.jsx",
+      "line": 10
+    },
+    {
+      "name": "WalletProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/WalletContext.jsx",
+      "line": 53
+    },
+    {
+      "name": "useAccountSecurity",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/accountSecurityContext.jsx",
+      "line": 8
+    },
+    {
+      "name": "AccountSecurityProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/accountSecurityContext.jsx",
+      "line": 10
+    },
+    {
+      "name": "useMapData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/mapContext.jsx",
+      "line": 4
+    },
+    {
+      "name": "MapContextProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/reducers/mapContext.jsx",
+      "line": 12
+    },
+    {
+      "name": "connectSocket",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/socket.js",
+      "line": 67
+    },
+    {
+      "name": "connectPublicSocket",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/socket.js",
+      "line": 118
+    },
+    {
+      "name": "onSocketEvent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/socket.js",
+      "line": 138
+    },
+    {
+      "name": "getTitleColor",
+      "kind": "export",
+      "exported": true,
+      "file": "src/styles/getTitleColor.js",
+      "line": 2
+    },
+    {
+      "name": "getSize",
+      "kind": "export",
+      "exported": true,
+      "file": "src/styles/sizes.js",
+      "line": 10
+    },
+    {
+      "name": "responsiveFontSize",
+      "kind": "export",
+      "exported": true,
+      "file": "src/styles/sizes.js",
+      "line": 12
+    },
+    {
+      "name": "inputFontSize",
+      "kind": "export",
+      "exported": true,
+      "file": "src/styles/sizes.js",
+      "line": 23
+    },
+    {
+      "name": "scale",
+      "kind": "export",
+      "exported": true,
+      "file": "src/styles/sizes.js",
+      "line": 30
+    },
+    {
+      "name": "lightTheme",
+      "kind": "export",
+      "exported": true,
+      "file": "src/theme/theme.js",
+      "line": 2
+    },
+    {
+      "name": "darkTheme",
+      "kind": "export",
+      "exported": true,
+      "file": "src/theme/theme.js",
+      "line": 89
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "peer": "shared-sdk",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "core-microservices",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "sso-web",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "sso-core",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "i18n-engine",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ui-ux",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "map-api",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "direction": "bidirectional_contract_peer"
+    }
+  ]
+}

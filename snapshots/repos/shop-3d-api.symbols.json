@@ -1,0 +1,4634 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T10:18:00Z",
+  "repo_id": "REPO-022",
+  "operational_alias_id": "REPO-022",
+  "repo_slug": "shop-3d-api",
+  "full_name": "WORLD-OF-METARANG/shop-3d-api",
+  "baseline_commit_sha": "8e83d14a7d6f2c019af4a55c3e550b5ac6caeab1",
+  "taxonomy": {
+    "science_branch": "backend-distributed",
+    "execution_plane": "Backend-Go-Laravel",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 89
+  },
+  "metrics": {
+    "total_repository_files": 330,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 234,
+    "source_and_workflow_loc": 15791,
+    "test_files": 49,
+    "test_cases": 290,
+    "test_loc": 6922,
+    "total_code_loc": 22713,
+    "total_exported_symbols": 653
+  },
+  "entrypoints": [
+    "artisan",
+    "bootstrap/app.php",
+    "routes/api.php",
+    "routes/web.php",
+    "openapi.yaml",
+    "app/Services/CheckoutService.php",
+    "app/Http/Controllers/FileUploadController.php",
+    "app/Http/Controllers/Api/V1/UserAssetController.php",
+    "app/Rules/SecureFile.php",
+    "app/Jobs/DownloadFileJob.php",
+    "Dockerfile",
+    "docker-compose.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "php": "^8.3 (Dockerfile: 8.4-fpm-alpine)",
+      "laravel/framework": "^13.0",
+      "laravel/sanctum": "^4.0",
+      "pion/laravel-chunk-upload": "^1.6",
+      "spatie/laravel-permission": "^6.25 (installed, unused)",
+      "maatwebsite/excel": "^3.1",
+      "predis/predis": "^3.7.1",
+      "sentry/sentry-laravel": "^4.27",
+      "spatie/laravel-sitemap": "^8.0",
+      "guzzlehttp/guzzle": "^7.15.2"
+    },
+    "dev": {
+      "phpunit/phpunit": "^12.0",
+      "brianium/paratest": "^7.20",
+      "laravel/pint": "^1.0",
+      "barryvdh/laravel-debugbar": "^4.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "AdminAttributeController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminAttributeController.php",
+      "line": 13
+    },
+    {
+      "name": "AdminAttributeController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminAttributeController.php",
+      "line": 19
+    },
+    {
+      "name": "AdminAttributeController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminAttributeController.php",
+      "line": 39
+    },
+    {
+      "name": "AdminAttributeController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminAttributeController.php",
+      "line": 51
+    },
+    {
+      "name": "AdminAttributeController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminAttributeController.php",
+      "line": 63
+    },
+    {
+      "name": "AdminCategoryController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 14
+    },
+    {
+      "name": "AdminCategoryController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 20
+    },
+    {
+      "name": "AdminCategoryController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 35
+    },
+    {
+      "name": "AdminCategoryController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 48
+    },
+    {
+      "name": "AdminCategoryController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 55
+    },
+    {
+      "name": "AdminCategoryController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 69
+    },
+    {
+      "name": "AdminCategoryController::formData",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminCategoryController.php",
+      "line": 76
+    },
+    {
+      "name": "AdminContactMessageController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminContactMessageController.php",
+      "line": 11
+    },
+    {
+      "name": "AdminContactMessageController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminContactMessageController.php",
+      "line": 17
+    },
+    {
+      "name": "AdminDashboardController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminDashboardController.php",
+      "line": 10
+    },
+    {
+      "name": "AdminDashboardController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminDashboardController.php",
+      "line": 16
+    },
+    {
+      "name": "AdminProductController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 21
+    },
+    {
+      "name": "AdminProductController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 27
+    },
+    {
+      "name": "AdminProductController::formData",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 36
+    },
+    {
+      "name": "AdminProductController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 48
+    },
+    {
+      "name": "AdminProductController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 68
+    },
+    {
+      "name": "AdminProductController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 75
+    },
+    {
+      "name": "AdminProductController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 96
+    },
+    {
+      "name": "AdminProductController::import",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 103
+    },
+    {
+      "name": "AdminProductController::destroyImage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 110
+    },
+    {
+      "name": "AdminProductController::destroyFile",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 119
+    },
+    {
+      "name": "AdminProductController::upload",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 128
+    },
+    {
+      "name": "AdminProductController::discardTempUpload",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminProductController.php",
+      "line": 133
+    },
+    {
+      "name": "AdminReviewController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 18
+    },
+    {
+      "name": "AdminReviewController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 24
+    },
+    {
+      "name": "AdminReviewController::approve",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 39
+    },
+    {
+      "name": "AdminReviewController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 49
+    },
+    {
+      "name": "AdminReviewController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 59
+    },
+    {
+      "name": "AdminReviewController::replies",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 66
+    },
+    {
+      "name": "AdminReviewController::storeReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 76
+    },
+    {
+      "name": "AdminReviewController::approveReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 89
+    },
+    {
+      "name": "AdminReviewController::updateReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 99
+    },
+    {
+      "name": "AdminReviewController::destroyReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminReviewController.php",
+      "line": 109
+    },
+    {
+      "name": "AdminSubmitOrderController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminSubmitOrderController.php",
+      "line": 13
+    },
+    {
+      "name": "AdminSubmitOrderController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminSubmitOrderController.php",
+      "line": 19
+    },
+    {
+      "name": "AdminSubmitOrderController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminSubmitOrderController.php",
+      "line": 34
+    },
+    {
+      "name": "AdminTagController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminTagController.php",
+      "line": 13
+    },
+    {
+      "name": "AdminTagController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminTagController.php",
+      "line": 19
+    },
+    {
+      "name": "AdminTagController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminTagController.php",
+      "line": 34
+    },
+    {
+      "name": "AdminTagController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminTagController.php",
+      "line": 44
+    },
+    {
+      "name": "AdminUserController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminUserController.php",
+      "line": 12
+    },
+    {
+      "name": "AdminUserController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AdminUserController.php",
+      "line": 18
+    },
+    {
+      "name": "AuthController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AuthController.php",
+      "line": 12
+    },
+    {
+      "name": "AuthController::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AuthController.php",
+      "line": 17
+    },
+    {
+      "name": "AuthController::logout",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AuthController.php",
+      "line": 25
+    },
+    {
+      "name": "AvatarController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AvatarController.php",
+      "line": 12
+    },
+    {
+      "name": "AvatarController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AvatarController.php",
+      "line": 14
+    },
+    {
+      "name": "AvatarController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AvatarController.php",
+      "line": 25
+    },
+    {
+      "name": "AvatarController::download",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/AvatarController.php",
+      "line": 50
+    },
+    {
+      "name": "BuildPackageController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/BuildPackageController.php",
+      "line": 10
+    },
+    {
+      "name": "BuildPackageController::getBuildPackage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/BuildPackageController.php",
+      "line": 12
+    },
+    {
+      "name": "CartController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CartController.php",
+      "line": 16
+    },
+    {
+      "name": "CartController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CartController.php",
+      "line": 22
+    },
+    {
+      "name": "CartController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CartController.php",
+      "line": 27
+    },
+    {
+      "name": "CartController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CartController.php",
+      "line": 41
+    },
+    {
+      "name": "CartController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CartController.php",
+      "line": 52
+    },
+    {
+      "name": "CategoryController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CategoryController.php",
+      "line": 14
+    },
+    {
+      "name": "CategoryController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CategoryController.php",
+      "line": 21
+    },
+    {
+      "name": "CategoryController::popular",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CategoryController.php",
+      "line": 36
+    },
+    {
+      "name": "CategoryController::topLevel",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CategoryController.php",
+      "line": 45
+    },
+    {
+      "name": "CategoryController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CategoryController.php",
+      "line": 52
+    },
+    {
+      "name": "CheckoutController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CheckoutController.php",
+      "line": 16
+    },
+    {
+      "name": "CheckoutController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CheckoutController.php",
+      "line": 22
+    },
+    {
+      "name": "CheckoutController::account",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CheckoutController.php",
+      "line": 43
+    },
+    {
+      "name": "CheckoutController::payment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CheckoutController.php",
+      "line": 53
+    },
+    {
+      "name": "CheckoutController::verify",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CheckoutController.php",
+      "line": 68
+    },
+    {
+      "name": "CheckoutController::repay",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/CheckoutController.php",
+      "line": 87
+    },
+    {
+      "name": "ContactController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ContactController.php",
+      "line": 11
+    },
+    {
+      "name": "ContactController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ContactController.php",
+      "line": 17
+    },
+    {
+      "name": "ProductController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 26
+    },
+    {
+      "name": "ProductController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 34
+    },
+    {
+      "name": "ProductController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 59
+    },
+    {
+      "name": "ProductController::reviews",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 68
+    },
+    {
+      "name": "ProductController::storeReview",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 85
+    },
+    {
+      "name": "ProductController::updateReview",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 102
+    },
+    {
+      "name": "ProductController::storeReviewReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 112
+    },
+    {
+      "name": "ProductController::updateReviewReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 127
+    },
+    {
+      "name": "ProductController::storeFilters",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/ProductController.php",
+      "line": 142
+    },
+    {
+      "name": "SubmitOrderController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/SubmitOrderController.php",
+      "line": 11
+    },
+    {
+      "name": "SubmitOrderController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/SubmitOrderController.php",
+      "line": 17
+    },
+    {
+      "name": "TagController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TagController.php",
+      "line": 13
+    },
+    {
+      "name": "TagController::products",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TagController.php",
+      "line": 19
+    },
+    {
+      "name": "TicketController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 18
+    },
+    {
+      "name": "TicketController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 24
+    },
+    {
+      "name": "TicketController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 39
+    },
+    {
+      "name": "TicketController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 53
+    },
+    {
+      "name": "TicketController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 60
+    },
+    {
+      "name": "TicketController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 75
+    },
+    {
+      "name": "TicketController::storeResponse",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 82
+    },
+    {
+      "name": "TicketController::downloadAttachment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 96
+    },
+    {
+      "name": "TicketController::downloadResponseAttachment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/TicketController.php",
+      "line": 101
+    },
+    {
+      "name": "UserAssetController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 11
+    },
+    {
+      "name": "UserAssetController::getCategories",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 18
+    },
+    {
+      "name": "UserAssetController::getCategoryProducts",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 58
+    },
+    {
+      "name": "UserAssetController::getProduct",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 100
+    },
+    {
+      "name": "UserAssetController::search",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 128
+    },
+    {
+      "name": "UserAssetController::getAvatars",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 174
+    },
+    {
+      "name": "UserAssetController::getAvatar",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAssetController.php",
+      "line": 224
+    },
+    {
+      "name": "UserAvatarController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAvatarController.php",
+      "line": 13
+    },
+    {
+      "name": "UserAvatarController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAvatarController.php",
+      "line": 19
+    },
+    {
+      "name": "UserAvatarController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserAvatarController.php",
+      "line": 37
+    },
+    {
+      "name": "UserDashboardController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserDashboardController.php",
+      "line": 11
+    },
+    {
+      "name": "UserDashboardController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserDashboardController.php",
+      "line": 17
+    },
+    {
+      "name": "UserOrderController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserOrderController.php",
+      "line": 13
+    },
+    {
+      "name": "UserOrderController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserOrderController.php",
+      "line": 19
+    },
+    {
+      "name": "UserOrderController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserOrderController.php",
+      "line": 34
+    },
+    {
+      "name": "UserProfileController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserProfileController.php",
+      "line": 13
+    },
+    {
+      "name": "UserProfileController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserProfileController.php",
+      "line": 19
+    },
+    {
+      "name": "UserProfileController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/UserProfileController.php",
+      "line": 24
+    },
+    {
+      "name": "ApiDocumentationController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/ApiDocumentationController.php",
+      "line": 8
+    },
+    {
+      "name": "ApiDocumentationController::ui",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/ApiDocumentationController.php",
+      "line": 10
+    },
+    {
+      "name": "ApiDocumentationController::specification",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/ApiDocumentationController.php",
+      "line": 31
+    },
+    {
+      "name": "LoginController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/LoginController.php",
+      "line": 15
+    },
+    {
+      "name": "LoginController::redirect",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/LoginController.php",
+      "line": 22
+    },
+    {
+      "name": "LoginController::callback",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/LoginController.php",
+      "line": 53
+    },
+    {
+      "name": "LoginController::logout",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/LoginController.php",
+      "line": 110
+    },
+    {
+      "name": "RegisterController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/RegisterController.php",
+      "line": 9
+    },
+    {
+      "name": "Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Controller.php",
+      "line": 9
+    },
+    {
+      "name": "FileUploadController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/FileUploadController.php",
+      "line": 17
+    },
+    {
+      "name": "FileUploadController::upload",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/FileUploadController.php",
+      "line": 28
+    },
+    {
+      "name": "Admin",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/Admin.php",
+      "line": 9
+    },
+    {
+      "name": "Admin::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Middleware/Admin.php",
+      "line": 16
+    },
+    {
+      "name": "AuthenticateWithOnceBasic",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/AuthenticateWithOnceBasic.php",
+      "line": 13
+    },
+    {
+      "name": "AuthenticateWithOnceBasic::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Middleware/AuthenticateWithOnceBasic.php",
+      "line": 20
+    },
+    {
+      "name": "StartSessionForTicketAttachments",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/StartSessionForTicketAttachments.php",
+      "line": 15
+    },
+    {
+      "name": "StartSessionForTicketAttachments::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Middleware/StartSessionForTicketAttachments.php",
+      "line": 24
+    },
+    {
+      "name": "AddToCartRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/AddToCartRequest.php",
+      "line": 7
+    },
+    {
+      "name": "AddToCartRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/AddToCartRequest.php",
+      "line": 9
+    },
+    {
+      "name": "AddToCartRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/AddToCartRequest.php",
+      "line": 17
+    },
+    {
+      "name": "CheckoutAccountRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/CheckoutAccountRequest.php",
+      "line": 8
+    },
+    {
+      "name": "CheckoutAccountRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/CheckoutAccountRequest.php",
+      "line": 10
+    },
+    {
+      "name": "CheckoutAccountRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/CheckoutAccountRequest.php",
+      "line": 18
+    },
+    {
+      "name": "ImportAdminProductsRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/ImportAdminProductsRequest.php",
+      "line": 7
+    },
+    {
+      "name": "ImportAdminProductsRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/ImportAdminProductsRequest.php",
+      "line": 9
+    },
+    {
+      "name": "ImportAdminProductsRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/ImportAdminProductsRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreAdminAttributeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminAttributeRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreAdminAttributeRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminAttributeRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAdminAttributeRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminAttributeRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreAdminCategoryRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminCategoryRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreAdminCategoryRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminCategoryRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAdminCategoryRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminCategoryRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreAdminProductRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminProductRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAdminProductRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminProductRequest.php",
+      "line": 11
+    },
+    {
+      "name": "StoreAdminProductRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminProductRequest.php",
+      "line": 19
+    },
+    {
+      "name": "StoreAdminReviewReplyRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminReviewReplyRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreAdminReviewReplyRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminReviewReplyRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAdminReviewReplyRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminReviewReplyRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreAdminTagRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminTagRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreAdminTagRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminTagRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAdminTagRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAdminTagRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreAvatarRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAvatarRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreAvatarRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAvatarRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAvatarRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreAvatarRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreContactUsRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreContactUsRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreContactUsRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreContactUsRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreContactUsRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreContactUsRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreReviewReplyRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreReviewReplyRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreReviewReplyRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreReviewReplyRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreReviewReplyRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreReviewReplyRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreReviewRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreReviewRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreReviewRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreReviewRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreReviewRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreReviewRequest.php",
+      "line": 17
+    },
+    {
+      "name": "StoreSubmitOrderRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreSubmitOrderRequest.php",
+      "line": 8
+    },
+    {
+      "name": "StoreSubmitOrderRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreSubmitOrderRequest.php",
+      "line": 10
+    },
+    {
+      "name": "StoreSubmitOrderRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreSubmitOrderRequest.php",
+      "line": 18
+    },
+    {
+      "name": "StoreTicketRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreTicketRequest.php",
+      "line": 8
+    },
+    {
+      "name": "StoreTicketRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreTicketRequest.php",
+      "line": 10
+    },
+    {
+      "name": "StoreTicketRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreTicketRequest.php",
+      "line": 18
+    },
+    {
+      "name": "StoreTicketResponseRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreTicketResponseRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreTicketResponseRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreTicketResponseRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreTicketResponseRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/StoreTicketResponseRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateAdminAttributeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminAttributeRequest.php",
+      "line": 8
+    },
+    {
+      "name": "UpdateAdminAttributeRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminAttributeRequest.php",
+      "line": 10
+    },
+    {
+      "name": "UpdateAdminAttributeRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminAttributeRequest.php",
+      "line": 18
+    },
+    {
+      "name": "UpdateAdminCategoryRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminCategoryRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateAdminCategoryRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminCategoryRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateAdminCategoryRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminCategoryRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateAdminProductRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminProductRequest.php",
+      "line": 10
+    },
+    {
+      "name": "UpdateAdminProductRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminProductRequest.php",
+      "line": 12
+    },
+    {
+      "name": "UpdateAdminProductRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminProductRequest.php",
+      "line": 20
+    },
+    {
+      "name": "UpdateAdminReviewReplyRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminReviewReplyRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateAdminReviewReplyRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminReviewReplyRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateAdminReviewReplyRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminReviewReplyRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateAdminReviewRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminReviewRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateAdminReviewRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminReviewRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateAdminReviewRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateAdminReviewRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateCartRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateCartRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateCartRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateCartRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateCartRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateCartRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateProfileRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateProfileRequest.php",
+      "line": 8
+    },
+    {
+      "name": "UpdateProfileRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateProfileRequest.php",
+      "line": 10
+    },
+    {
+      "name": "UpdateProfileRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateProfileRequest.php",
+      "line": 18
+    },
+    {
+      "name": "UpdateReviewReplyRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateReviewReplyRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateReviewReplyRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateReviewReplyRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateReviewReplyRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateReviewReplyRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateReviewRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateReviewRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateReviewRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateReviewRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateReviewRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateReviewRequest.php",
+      "line": 17
+    },
+    {
+      "name": "UpdateTicketRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateTicketRequest.php",
+      "line": 8
+    },
+    {
+      "name": "UpdateTicketRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateTicketRequest.php",
+      "line": 10
+    },
+    {
+      "name": "UpdateTicketRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/UpdateTicketRequest.php",
+      "line": 18
+    },
+    {
+      "name": "VerifyCheckoutRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Api/VerifyCheckoutRequest.php",
+      "line": 7
+    },
+    {
+      "name": "VerifyCheckoutRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/VerifyCheckoutRequest.php",
+      "line": 9
+    },
+    {
+      "name": "VerifyCheckoutRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/Api/VerifyCheckoutRequest.php",
+      "line": 17
+    },
+    {
+      "name": "AdminContactMessageResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AdminContactMessageResource.php",
+      "line": 7
+    },
+    {
+      "name": "AdminContactMessageResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminContactMessageResource.php",
+      "line": 12
+    },
+    {
+      "name": "AdminProductResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AdminProductResource.php",
+      "line": 9
+    },
+    {
+      "name": "AdminProductResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminProductResource.php",
+      "line": 14
+    },
+    {
+      "name": "AdminProductResource::paginated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminProductResource.php",
+      "line": 52
+    },
+    {
+      "name": "AdminReviewReplyResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AdminReviewReplyResource.php",
+      "line": 7
+    },
+    {
+      "name": "AdminReviewReplyResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminReviewReplyResource.php",
+      "line": 12
+    },
+    {
+      "name": "AdminReviewResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AdminReviewResource.php",
+      "line": 7
+    },
+    {
+      "name": "AdminReviewResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminReviewResource.php",
+      "line": 12
+    },
+    {
+      "name": "AdminSubmitOrderResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AdminSubmitOrderResource.php",
+      "line": 7
+    },
+    {
+      "name": "AdminSubmitOrderResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminSubmitOrderResource.php",
+      "line": 12
+    },
+    {
+      "name": "AdminUserResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AdminUserResource.php",
+      "line": 7
+    },
+    {
+      "name": "AdminUserResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AdminUserResource.php",
+      "line": 12
+    },
+    {
+      "name": "ApiResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/ApiResource.php",
+      "line": 12
+    },
+    {
+      "name": "ApiResource::withMessage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ApiResource.php",
+      "line": 29
+    },
+    {
+      "name": "ApiResource::with",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ApiResource.php",
+      "line": 39
+    },
+    {
+      "name": "ApiResource::success",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ApiResource.php",
+      "line": 53
+    },
+    {
+      "name": "ApiResource::error",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ApiResource.php",
+      "line": 69
+    },
+    {
+      "name": "AvatarResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AvatarResource.php",
+      "line": 7
+    },
+    {
+      "name": "AvatarResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AvatarResource.php",
+      "line": 12
+    },
+    {
+      "name": "BuildPackageResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/BuildPackageResource.php",
+      "line": 8
+    },
+    {
+      "name": "BuildPackageResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/BuildPackageResource.php",
+      "line": 15
+    },
+    {
+      "name": "CategoryResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/CategoryResource.php",
+      "line": 7
+    },
+    {
+      "name": "CategoryResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/CategoryResource.php",
+      "line": 12
+    },
+    {
+      "name": "ImageResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/ImageResource.php",
+      "line": 7
+    },
+    {
+      "name": "ImageResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ImageResource.php",
+      "line": 12
+    },
+    {
+      "name": "OrderSummaryResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/OrderSummaryResource.php",
+      "line": 7
+    },
+    {
+      "name": "OrderSummaryResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/OrderSummaryResource.php",
+      "line": 12
+    },
+    {
+      "name": "ProductResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/ProductResource.php",
+      "line": 7
+    },
+    {
+      "name": "ProductResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ProductResource.php",
+      "line": 12
+    },
+    {
+      "name": "ReviewResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/ReviewResource.php",
+      "line": 7
+    },
+    {
+      "name": "ReviewResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/ReviewResource.php",
+      "line": 12
+    },
+    {
+      "name": "TagResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/TagResource.php",
+      "line": 7
+    },
+    {
+      "name": "TagResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/TagResource.php",
+      "line": 12
+    },
+    {
+      "name": "TicketResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/TicketResource.php",
+      "line": 7
+    },
+    {
+      "name": "TicketResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/TicketResource.php",
+      "line": 12
+    },
+    {
+      "name": "TicketResponseResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/TicketResponseResource.php",
+      "line": 7
+    },
+    {
+      "name": "TicketResponseResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/TicketResponseResource.php",
+      "line": 12
+    },
+    {
+      "name": "UserResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/UserResource.php",
+      "line": 7
+    },
+    {
+      "name": "UserResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/UserResource.php",
+      "line": 12
+    },
+    {
+      "name": "ProductImport",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Imports/ProductImport.php",
+      "line": 15
+    },
+    {
+      "name": "ProductImport::array",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Imports/ProductImport.php",
+      "line": 23
+    },
+    {
+      "name": "ProductImport::chunkSize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Imports/ProductImport.php",
+      "line": 221
+    },
+    {
+      "name": "DownloadFileJob",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/DownloadFileJob.php",
+      "line": 14
+    },
+    {
+      "name": "DownloadFileJob::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Jobs/DownloadFileJob.php",
+      "line": 31
+    },
+    {
+      "name": "SitemapGenerator",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/SitemapGenerator.php",
+      "line": 15
+    },
+    {
+      "name": "SitemapGenerator::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Jobs/SitemapGenerator.php",
+      "line": 30
+    },
+    {
+      "name": "Attribute",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Attribute.php",
+      "line": 9
+    },
+    {
+      "name": "Attribute::products",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Attribute.php",
+      "line": 28
+    },
+    {
+      "name": "Category",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 15
+    },
+    {
+      "name": "Category::getUrlAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 38
+    },
+    {
+      "name": "Category::getBreadcrumbAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 70
+    },
+    {
+      "name": "Category::toSitemapTag",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 106
+    },
+    {
+      "name": "Category::parent",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 126
+    },
+    {
+      "name": "Category::children",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 136
+    },
+    {
+      "name": "Category::products",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 146
+    },
+    {
+      "name": "Category::image",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 156
+    },
+    {
+      "name": "ContactUsMessage",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/ContactUsMessage.php",
+      "line": 8
+    },
+    {
+      "name": "ContactUsMessage::markAsRead",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ContactUsMessage.php",
+      "line": 18
+    },
+    {
+      "name": "File",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/File.php",
+      "line": 10
+    },
+    {
+      "name": "File::product",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/File.php",
+      "line": 38
+    },
+    {
+      "name": "File::getUrlAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/File.php",
+      "line": 48
+    },
+    {
+      "name": "Image",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Image.php",
+      "line": 9
+    },
+    {
+      "name": "Image::imageable",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Image.php",
+      "line": 22
+    },
+    {
+      "name": "Image::getUrlAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Image.php",
+      "line": 32
+    },
+    {
+      "name": "Interaction",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 8
+    },
+    {
+      "name": "Interaction::interactable",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 27
+    },
+    {
+      "name": "Interaction::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 32
+    },
+    {
+      "name": "Interaction::scopeType",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 37
+    },
+    {
+      "name": "Interaction::scopeUser",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 42
+    },
+    {
+      "name": "Interaction::scopeIp",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 47
+    },
+    {
+      "name": "Interaction::scopeInteractable",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 52
+    },
+    {
+      "name": "Order",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 13
+    },
+    {
+      "name": "Order::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 64
+    },
+    {
+      "name": "Order::orderItems",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 74
+    },
+    {
+      "name": "Order::transaction",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 84
+    },
+    {
+      "name": "Order::products",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 94
+    },
+    {
+      "name": "Order::isPaid",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 104
+    },
+    {
+      "name": "OrderItem",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/OrderItem.php",
+      "line": 9
+    },
+    {
+      "name": "OrderItem::product",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/OrderItem.php",
+      "line": 26
+    },
+    {
+      "name": "OrderItem::order",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/OrderItem.php",
+      "line": 36
+    },
+    {
+      "name": "Product",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 18
+    },
+    {
+      "name": "Product::setDelevileryTimeAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 79
+    },
+    {
+      "name": "Product::setSlugAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 84
+    },
+    {
+      "name": "Product::getIsFreeAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 89
+    },
+    {
+      "name": "Product::getUrlAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 94
+    },
+    {
+      "name": "Product::toSitemapTag",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 101
+    },
+    {
+      "name": "Product::scopeCreatedByAdmin",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 117
+    },
+    {
+      "name": "Product::category",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 127
+    },
+    {
+      "name": "Product::images",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 137
+    },
+    {
+      "name": "Product::latestImage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 147
+    },
+    {
+      "name": "Product::oldestImage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 157
+    },
+    {
+      "name": "Product::files",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 167
+    },
+    {
+      "name": "Product::tags",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 177
+    },
+    {
+      "name": "Product::attributes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 187
+    },
+    {
+      "name": "Product::users",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 197
+    },
+    {
+      "name": "Product::scopePublished",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 208
+    },
+    {
+      "name": "Product::getDiscountAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 218
+    },
+    {
+      "name": "Product::getFinalPriceAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 228
+    },
+    {
+      "name": "Product::sales",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 238
+    },
+    {
+      "name": "Product::reviews",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 255
+    },
+    {
+      "name": "Product::orders",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 265
+    },
+    {
+      "name": "Product::hasOrders",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 275
+    },
+    {
+      "name": "Product::likes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 285
+    },
+    {
+      "name": "Product::shares",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 295
+    },
+    {
+      "name": "Product::downloads",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 305
+    },
+    {
+      "name": "Product::views",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 315
+    },
+    {
+      "name": "Product::bookmarks",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Product.php",
+      "line": 325
+    },
+    {
+      "name": "Review",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 12
+    },
+    {
+      "name": "Review::product",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 40
+    },
+    {
+      "name": "Review::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 50
+    },
+    {
+      "name": "Review::scopeApproved",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 61
+    },
+    {
+      "name": "Review::approve",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 72
+    },
+    {
+      "name": "Review::likes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 85
+    },
+    {
+      "name": "Review::replies",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Review.php",
+      "line": 95
+    },
+    {
+      "name": "ReviewReply",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 10
+    },
+    {
+      "name": "ReviewReply::review",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 28
+    },
+    {
+      "name": "ReviewReply::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 38
+    },
+    {
+      "name": "ReviewReply::scopeApproved",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 49
+    },
+    {
+      "name": "ReviewReply::approve",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 60
+    },
+    {
+      "name": "ReviewReply::disapprove",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 74
+    },
+    {
+      "name": "ReviewReply::isApproved",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/ReviewReply.php",
+      "line": 88
+    },
+    {
+      "name": "SubmitOrder",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/SubmitOrder.php",
+      "line": 8
+    },
+    {
+      "name": "Tag",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 11
+    },
+    {
+      "name": "Tag::products",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 22
+    },
+    {
+      "name": "Tag::setSlugAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 27
+    },
+    {
+      "name": "Tag::getUrlAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 32
+    },
+    {
+      "name": "Tag::toSitemapTag",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 42
+    },
+    {
+      "name": "Ticket",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 8
+    },
+    {
+      "name": "Ticket::responses",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 23
+    },
+    {
+      "name": "Ticket::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 28
+    },
+    {
+      "name": "Ticket::isOpen",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 33
+    },
+    {
+      "name": "Ticket::isClosed",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 38
+    },
+    {
+      "name": "Ticket::isHighPriority",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 43
+    },
+    {
+      "name": "Ticket::isLowPriority",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 48
+    },
+    {
+      "name": "Ticket::isNormalPriority",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 53
+    },
+    {
+      "name": "Ticket::close",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 58
+    },
+    {
+      "name": "Ticket::getPriorityTitleAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 63
+    },
+    {
+      "name": "Ticket::getResponseStatusAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 78
+    },
+    {
+      "name": "Ticket::getStatusAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 90
+    },
+    {
+      "name": "TicketResponse",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 8
+    },
+    {
+      "name": "TicketResponse::ticket",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 14
+    },
+    {
+      "name": "TicketResponse::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 19
+    },
+    {
+      "name": "TicketResponse::isRead",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 26
+    },
+    {
+      "name": "TicketResponse::isUnread",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 31
+    },
+    {
+      "name": "TicketResponse::isReplied",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 36
+    },
+    {
+      "name": "TicketResponse::isUnreplied",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 41
+    },
+    {
+      "name": "TicketResponse::read",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 46
+    },
+    {
+      "name": "TicketResponse::unread",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 51
+    },
+    {
+      "name": "TicketResponse::reply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 56
+    },
+    {
+      "name": "TicketResponse::unreplied",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 61
+    },
+    {
+      "name": "TicketResponse::isOwner",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 66
+    },
+    {
+      "name": "Transaction",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Transaction.php",
+      "line": 10
+    },
+    {
+      "name": "Transaction::order",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Transaction.php",
+      "line": 53
+    },
+    {
+      "name": "Transaction::scopePending",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Transaction.php",
+      "line": 63
+    },
+    {
+      "name": "User",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 14
+    },
+    {
+      "name": "User::role",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 82
+    },
+    {
+      "name": "User::hasRole",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 92
+    },
+    {
+      "name": "User::orders",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 102
+    },
+    {
+      "name": "User::transactions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 112
+    },
+    {
+      "name": "User::products",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 122
+    },
+    {
+      "name": "User::hasPurchased",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 132
+    },
+    {
+      "name": "User::tickets",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 142
+    },
+    {
+      "name": "User::hasReviewed",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 152
+    },
+    {
+      "name": "TicketResponse",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/TicketResponse.php",
+      "line": 9
+    },
+    {
+      "name": "TicketResponse::via",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/TicketResponse.php",
+      "line": 27
+    },
+    {
+      "name": "TicketResponse::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/TicketResponse.php",
+      "line": 37
+    },
+    {
+      "name": "Error",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Parsian/Error.php",
+      "line": 5
+    },
+    {
+      "name": "Error::code",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Error.php",
+      "line": 27
+    },
+    {
+      "name": "Error::message",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Error.php",
+      "line": 37
+    },
+    {
+      "name": "Parsian",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 5
+    },
+    {
+      "name": "Parsian::orderId",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 32
+    },
+    {
+      "name": "Parsian::amount",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 44
+    },
+    {
+      "name": "Parsian::merchantId",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 54
+    },
+    {
+      "name": "Parsian::token",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 66
+    },
+    {
+      "name": "Parsian::request",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 78
+    },
+    {
+      "name": "Parsian::verification",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Parsian.php",
+      "line": 90
+    },
+    {
+      "name": "Request",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Parsian/Request.php",
+      "line": 5
+    },
+    {
+      "name": "Request::send",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Request.php",
+      "line": 55
+    },
+    {
+      "name": "Request::callbackurl",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Request.php",
+      "line": 80
+    },
+    {
+      "name": "Request::additionalData",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Request.php",
+      "line": 92
+    },
+    {
+      "name": "Request::originator",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Request.php",
+      "line": 104
+    },
+    {
+      "name": "RequestResponse",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 7
+    },
+    {
+      "name": "RequestResponse::success",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 41
+    },
+    {
+      "name": "RequestResponse::message",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 51
+    },
+    {
+      "name": "RequestResponse::token",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 61
+    },
+    {
+      "name": "RequestResponse::url",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 71
+    },
+    {
+      "name": "RequestResponse::redirect",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 87
+    },
+    {
+      "name": "RequestResponse::error",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/RequestResponse.php",
+      "line": 99
+    },
+    {
+      "name": "Verification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Parsian/Verification.php",
+      "line": 5
+    },
+    {
+      "name": "Verification::send",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Verification.php",
+      "line": 34
+    },
+    {
+      "name": "Verification::merchantId",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Verification.php",
+      "line": 53
+    },
+    {
+      "name": "Verification::token",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/Verification.php",
+      "line": 65
+    },
+    {
+      "name": "VerificationResponse",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Parsian/VerificationResponse.php",
+      "line": 5
+    },
+    {
+      "name": "VerificationResponse::status",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/VerificationResponse.php",
+      "line": 38
+    },
+    {
+      "name": "VerificationResponse::cardHash",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/VerificationResponse.php",
+      "line": 48
+    },
+    {
+      "name": "VerificationResponse::referenceId",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/VerificationResponse.php",
+      "line": 58
+    },
+    {
+      "name": "VerificationResponse::success",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/VerificationResponse.php",
+      "line": 68
+    },
+    {
+      "name": "VerificationResponse::error",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Parsian/VerificationResponse.php",
+      "line": 78
+    },
+    {
+      "name": "AttributePolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/AttributePolicy.php",
+      "line": 8
+    },
+    {
+      "name": "AttributePolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AttributePolicy.php",
+      "line": 13
+    },
+    {
+      "name": "AttributePolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AttributePolicy.php",
+      "line": 21
+    },
+    {
+      "name": "AttributePolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AttributePolicy.php",
+      "line": 29
+    },
+    {
+      "name": "CategoryPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 9
+    },
+    {
+      "name": "CategoryPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 14
+    },
+    {
+      "name": "CategoryPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 24
+    },
+    {
+      "name": "CategoryPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 34
+    },
+    {
+      "name": "OrderPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/OrderPolicy.php",
+      "line": 8
+    },
+    {
+      "name": "OrderPolicy::view",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/OrderPolicy.php",
+      "line": 10
+    },
+    {
+      "name": "OrderPolicy::pay",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/OrderPolicy.php",
+      "line": 15
+    },
+    {
+      "name": "ProductPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 9
+    },
+    {
+      "name": "ProductPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 11
+    },
+    {
+      "name": "ProductPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 16
+    },
+    {
+      "name": "ProductPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 21
+    },
+    {
+      "name": "ProductPolicy::import",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 34
+    },
+    {
+      "name": "ProductPolicy::download",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 39
+    },
+    {
+      "name": "ProductPolicy::addReview",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 46
+    },
+    {
+      "name": "ProductPolicy::approveReview",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 59
+    },
+    {
+      "name": "ProductPolicy::deleteReview",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/ProductPolicy.php",
+      "line": 64
+    },
+    {
+      "name": "TagPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 9
+    },
+    {
+      "name": "TagPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 14
+    },
+    {
+      "name": "TagPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 22
+    },
+    {
+      "name": "TagPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 30
+    },
+    {
+      "name": "TicketPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/TicketPolicy.php",
+      "line": 9
+    },
+    {
+      "name": "TicketPolicy::view",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TicketPolicy.php",
+      "line": 14
+    },
+    {
+      "name": "TicketPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TicketPolicy.php",
+      "line": 22
+    },
+    {
+      "name": "TicketPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TicketPolicy.php",
+      "line": 30
+    },
+    {
+      "name": "TicketPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TicketPolicy.php",
+      "line": 38
+    },
+    {
+      "name": "TicketPolicy::respond",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TicketPolicy.php",
+      "line": 46
+    },
+    {
+      "name": "AppServiceProvider",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 14
+    },
+    {
+      "name": "AppServiceProvider::register",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 19
+    },
+    {
+      "name": "AppServiceProvider::boot",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 27
+    },
+    {
+      "name": "SecureFile",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Rules/SecureFile.php",
+      "line": 9
+    },
+    {
+      "name": "SecureFile::validate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Rules/SecureFile.php",
+      "line": 25
+    },
+    {
+      "name": "AdminAttributeService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminAttributeService.php",
+      "line": 9
+    },
+    {
+      "name": "AdminAttributeService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminAttributeService.php",
+      "line": 11
+    },
+    {
+      "name": "AdminAttributeService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminAttributeService.php",
+      "line": 19
+    },
+    {
+      "name": "AdminAttributeService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminAttributeService.php",
+      "line": 29
+    },
+    {
+      "name": "AdminAttributeService::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminAttributeService.php",
+      "line": 38
+    },
+    {
+      "name": "AdminCategoryService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 11
+    },
+    {
+      "name": "AdminCategoryService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 13
+    },
+    {
+      "name": "AdminCategoryService::all",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 26
+    },
+    {
+      "name": "AdminCategoryService::find",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 31
+    },
+    {
+      "name": "AdminCategoryService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 39
+    },
+    {
+      "name": "AdminCategoryService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 62
+    },
+    {
+      "name": "AdminCategoryService::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminCategoryService.php",
+      "line": 83
+    },
+    {
+      "name": "AdminContactMessageService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminContactMessageService.php",
+      "line": 8
+    },
+    {
+      "name": "AdminContactMessageService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminContactMessageService.php",
+      "line": 10
+    },
+    {
+      "name": "AdminDashboardService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminDashboardService.php",
+      "line": 9
+    },
+    {
+      "name": "AdminDashboardService::summary",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminDashboardService.php",
+      "line": 20
+    },
+    {
+      "name": "AdminProductService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 20
+    },
+    {
+      "name": "AdminProductService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 24
+    },
+    {
+      "name": "AdminProductService::find",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 35
+    },
+    {
+      "name": "AdminProductService::nextSku",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 40
+    },
+    {
+      "name": "AdminProductService::formData",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 59
+    },
+    {
+      "name": "AdminProductService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 76
+    },
+    {
+      "name": "AdminProductService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 113
+    },
+    {
+      "name": "AdminProductService::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 150
+    },
+    {
+      "name": "AdminProductService::removeImage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 158
+    },
+    {
+      "name": "AdminProductService::removeFile",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 175
+    },
+    {
+      "name": "AdminProductService::import",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 188
+    },
+    {
+      "name": "AdminProductService::discardTempUpload",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminProductService.php",
+      "line": 213
+    },
+    {
+      "name": "AdminReviewService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 10
+    },
+    {
+      "name": "AdminReviewService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 12
+    },
+    {
+      "name": "AdminReviewService::findWithReplies",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 19
+    },
+    {
+      "name": "AdminReviewService::approve",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 24
+    },
+    {
+      "name": "AdminReviewService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 34
+    },
+    {
+      "name": "AdminReviewService::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 47
+    },
+    {
+      "name": "AdminReviewService::storeReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 59
+    },
+    {
+      "name": "AdminReviewService::approveReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 67
+    },
+    {
+      "name": "AdminReviewService::updateReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 77
+    },
+    {
+      "name": "AdminReviewService::deleteReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminReviewService.php",
+      "line": 89
+    },
+    {
+      "name": "AdminSubmitOrderService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminSubmitOrderService.php",
+      "line": 8
+    },
+    {
+      "name": "AdminSubmitOrderService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminSubmitOrderService.php",
+      "line": 10
+    },
+    {
+      "name": "AdminSubmitOrderService::find",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminSubmitOrderService.php",
+      "line": 15
+    },
+    {
+      "name": "AdminTagService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminTagService.php",
+      "line": 9
+    },
+    {
+      "name": "AdminTagService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminTagService.php",
+      "line": 11
+    },
+    {
+      "name": "AdminTagService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminTagService.php",
+      "line": 19
+    },
+    {
+      "name": "AdminTagService::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminTagService.php",
+      "line": 29
+    },
+    {
+      "name": "AdminUserService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AdminUserService.php",
+      "line": 8
+    },
+    {
+      "name": "AdminUserService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AdminUserService.php",
+      "line": 10
+    },
+    {
+      "name": "AvatarService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/AvatarService.php",
+      "line": 14
+    },
+    {
+      "name": "AvatarService::paginateForUser",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AvatarService.php",
+      "line": 33
+    },
+    {
+      "name": "AvatarService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/AvatarService.php",
+      "line": 50
+    },
+    {
+      "name": "CartService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 9
+    },
+    {
+      "name": "CartService::items",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 16
+    },
+    {
+      "name": "CartService::snapshot",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 29
+    },
+    {
+      "name": "CartService::add",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 45
+    },
+    {
+      "name": "CartService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 76
+    },
+    {
+      "name": "CartService::remove",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 97
+    },
+    {
+      "name": "CartService::clear",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CartService.php",
+      "line": 112
+    },
+    {
+      "name": "CategoryService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/CategoryService.php",
+      "line": 9
+    },
+    {
+      "name": "CategoryService::popular",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CategoryService.php",
+      "line": 14
+    },
+    {
+      "name": "CategoryService::paginate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CategoryService.php",
+      "line": 29
+    },
+    {
+      "name": "CategoryService::topLevel",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CategoryService.php",
+      "line": 43
+    },
+    {
+      "name": "CategoryService::findBySlugPath",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CategoryService.php",
+      "line": 53
+    },
+    {
+      "name": "CategoryService::forStoreFilter",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CategoryService.php",
+      "line": 73
+    },
+    {
+      "name": "CheckoutService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/CheckoutService.php",
+      "line": 16
+    },
+    {
+      "name": "CheckoutService::state",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CheckoutService.php",
+      "line": 27
+    },
+    {
+      "name": "CheckoutService::accountRedirect",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CheckoutService.php",
+      "line": 49
+    },
+    {
+      "name": "CheckoutService::initiatePayment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CheckoutService.php",
+      "line": 70
+    },
+    {
+      "name": "CheckoutService::verify",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CheckoutService.php",
+      "line": 132
+    },
+    {
+      "name": "CheckoutService::initiateOrderRepayment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/CheckoutService.php",
+      "line": 201
+    },
+    {
+      "name": "ContactService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ContactService.php",
+      "line": 7
+    },
+    {
+      "name": "ContactService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ContactService.php",
+      "line": 14
+    },
+    {
+      "name": "ProductService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 13
+    },
+    {
+      "name": "ProductService::list",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 30
+    },
+    {
+      "name": "ProductService::latestProducts",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 58
+    },
+    {
+      "name": "ProductService::findBySku",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 75
+    },
+    {
+      "name": "ProductService::similarProducts",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 112
+    },
+    {
+      "name": "ProductService::paginateForCategory",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 130
+    },
+    {
+      "name": "ProductService::paginateForTag",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ProductService.php",
+      "line": 145
+    },
+    {
+      "name": "ReviewService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ReviewService.php",
+      "line": 12
+    },
+    {
+      "name": "ReviewService::forProduct",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ReviewService.php",
+      "line": 19
+    },
+    {
+      "name": "ReviewService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ReviewService.php",
+      "line": 49
+    },
+    {
+      "name": "ReviewService::storeReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ReviewService.php",
+      "line": 66
+    },
+    {
+      "name": "ReviewService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ReviewService.php",
+      "line": 79
+    },
+    {
+      "name": "ReviewService::updateReply",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ReviewService.php",
+      "line": 101
+    },
+    {
+      "name": "SubmitOrderService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/SubmitOrderService.php",
+      "line": 9
+    },
+    {
+      "name": "SubmitOrderService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/SubmitOrderService.php",
+      "line": 16
+    },
+    {
+      "name": "TicketService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 15
+    },
+    {
+      "name": "TicketService::paginateForUser",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 17
+    },
+    {
+      "name": "TicketService::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 32
+    },
+    {
+      "name": "TicketService::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 45
+    },
+    {
+      "name": "TicketService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 55
+    },
+    {
+      "name": "TicketService::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 74
+    },
+    {
+      "name": "TicketService::respond",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 81
+    },
+    {
+      "name": "TicketService::downloadAttachment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 97
+    },
+    {
+      "name": "TicketService::downloadResponseAttachment",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/TicketService.php",
+      "line": 104
+    },
+    {
+      "name": "UserDashboardService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/UserDashboardService.php",
+      "line": 9
+    },
+    {
+      "name": "UserDashboardService::summary",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/UserDashboardService.php",
+      "line": 14
+    },
+    {
+      "name": "UserOrderService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/UserOrderService.php",
+      "line": 9
+    },
+    {
+      "name": "UserOrderService::paginateForUser",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/UserOrderService.php",
+      "line": 11
+    },
+    {
+      "name": "UserOrderService::showForUser",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/UserOrderService.php",
+      "line": 24
+    },
+    {
+      "name": "UserProfileService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/UserProfileService.php",
+      "line": 8
+    },
+    {
+      "name": "UserProfileService::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/UserProfileService.php",
+      "line": 14
+    },
+    {
+      "name": "IntendedUrl",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Support/IntendedUrl.php",
+      "line": 7
+    },
+    {
+      "name": "IntendedUrl::resolve",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Support/IntendedUrl.php",
+      "line": 9
+    },
+    {
+      "name": "IntendedUrl::fromRequest",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Support/IntendedUrl.php",
+      "line": 24
+    },
+    {
+      "name": "AttributeFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/AttributeFactory.php",
+      "line": 11
+    },
+    {
+      "name": "AttributeFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AttributeFactory.php",
+      "line": 18
+    },
+    {
+      "name": "CategoryFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 11
+    },
+    {
+      "name": "CategoryFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 18
+    },
+    {
+      "name": "CategoryFactory::withParent",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 31
+    },
+    {
+      "name": "ProductFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/ProductFactory.php",
+      "line": 11
+    },
+    {
+      "name": "ProductFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/ProductFactory.php",
+      "line": 18
+    },
+    {
+      "name": "TagFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/TagFactory.php",
+      "line": 11
+    },
+    {
+      "name": "TagFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/TagFactory.php",
+      "line": 18
+    },
+    {
+      "name": "UserFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 13
+    },
+    {
+      "name": "UserFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 22
+    },
+    {
+      "name": "UserFactory::admin",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 37
+    },
+    {
+      "name": "UserFactory::unverified",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 47
+    },
+    {
+      "name": "CreateWebSocketsStatisticsEntriesTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/0000_00_00_000000_create_websockets_statistics_entries_table.php",
+      "line": 7
+    },
+    {
+      "name": "CreateWebSocketsStatisticsEntriesTable::up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0000_00_00_000000_create_websockets_statistics_entries_table.php",
+      "line": 14
+    },
+    {
+      "name": "CreateWebSocketsStatisticsEntriesTable::down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0000_00_00_000000_create_websockets_statistics_entries_table.php",
+      "line": 31
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2014_10_12_000000_create_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2014_10_12_000000_create_users_table.php",
+      "line": 29
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2014_10_12_100000_create_password_reset_tokens_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2014_10_12_100000_create_password_reset_tokens_table.php",
+      "line": 24
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2019_08_19_000000_create_failed_jobs_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2019_08_19_000000_create_failed_jobs_table.php",
+      "line": 28
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2019_12_14_000001_create_personal_access_tokens_table.php",
+      "line": 29
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_20_115443_create_categories_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_20_115443_create_categories_table.php",
+      "line": 27
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_20_151506_create_tags_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_20_151506_create_tags_table.php",
+      "line": 25
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_20_155323_create_attributes_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_20_155323_create_attributes_table.php",
+      "line": 25
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_21_095354_create_products_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_21_095354_create_products_table.php",
+      "line": 36
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_24_091436_create_images_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_24_091436_create_images_table.php",
+      "line": 25
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_27_130918_create_files_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_27_130918_create_files_table.php",
+      "line": 28
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_27_131857_create_tag_product_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_27_131857_create_tag_product_table.php",
+      "line": 25
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_27_131925_create_attribute_product_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_11_27_131925_create_attribute_product_table.php",
+      "line": 27
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_190836_create_orders_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_190836_create_orders_table.php",
+      "line": 27
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_190841_create_order_items_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_190841_create_order_items_table.php",
+      "line": 24
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_192736_create_transactions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_192736_create_transactions_table.php",
+      "line": 33
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_202433_create_product_user_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_01_202433_create_product_user_table.php",
+      "line": 28
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_03_190621_add_avatar_to_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_03_190621_add_avatar_to_users_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_03_190841_add_phone_to_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_03_190841_add_phone_to_users_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_09_130730_create_tickets_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_09_130730_create_tickets_table.php",
+      "line": 31
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_09_132259_create_ticket_responses_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_09_132259_create_ticket_responses_table.php",
+      "line": 29
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_11_092142_create_jobs_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_11_092142_create_jobs_table.php",
+      "line": 28
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_11_092600_create_notifications_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_11_092600_create_notifications_table.php",
+      "line": 27
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_18_102934_create_reviews_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_18_102934_create_reviews_table.php",
+      "line": 30
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_27_104931_add_seo_fields_to_products_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_27_104931_add_seo_fields_to_products_table.php",
+      "line": 23
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_28_110400_rename_tag_product_table.php",
+      "line": 11
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2023_12_28_110400_rename_tag_product_table.php",
+      "line": 19
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_01_10_113106_add_new_fields_to_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_01_10_113106_add_new_fields_to_users_table.php",
+      "line": 25
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_01_15_111022_add_code_to_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_01_15_111022_add_code_to_users_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_03_18_133100_create_submit_orders_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_03_18_133100_create_submit_orders_table.php",
+      "line": 29
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_04_02_151217_create_contact_us_messages_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_04_02_151217_create_contact_us_messages_table.php",
+      "line": 29
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_04_08_123707_add_quantity_to_order_items_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_04_08_123707_add_quantity_to_order_items_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_04_08_123758_add_quantity_to_product_user_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_04_08_123758_add_quantity_to_product_user_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_06_15_175226_create_interactions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_06_15_175226_create_interactions_table.php",
+      "line": 27
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_06_15_182914_create_review_replies_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_06_15_182914_create_review_replies_table.php",
+      "line": 30
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_03_153348_rename_columns_from_transactions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_03_153348_rename_columns_from_transactions_table.php",
+      "line": 23
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_04_202836_change_status_from_transactions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_04_202836_change_status_from_transactions_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_04_202922_change_status_from_orders_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_04_202922_change_status_from_orders_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_05_000952_change_order_id_from_order_items_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_08_05_000952_change_order_id_from_order_items_table.php",
+      "line": 50
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_12_24_123421_add_created_by_to_products_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2024_12_24_123421_add_created_by_to_products_table.php",
+      "line": 22
+    },
+    {
+      "name": "AttributeSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/AttributeSeeder.php",
+      "line": 8
+    },
+    {
+      "name": "AttributeSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/AttributeSeeder.php",
+      "line": 13
+    },
+    {
+      "name": "CategorySeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/CategorySeeder.php",
+      "line": 8
+    },
+    {
+      "name": "CategorySeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/CategorySeeder.php",
+      "line": 13
+    },
+    {
+      "name": "DatabaseSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/DatabaseSeeder.php",
+      "line": 9
+    },
+    {
+      "name": "DatabaseSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/DatabaseSeeder.php",
+      "line": 14
+    },
+    {
+      "name": "ProductSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ProductSeeder.php",
+      "line": 10
+    },
+    {
+      "name": "ProductSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/ProductSeeder.php",
+      "line": 15
+    },
+    {
+      "name": "SetProductsCreatedBySeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/SetProductsCreatedBySeeder.php",
+      "line": 9
+    },
+    {
+      "name": "SetProductsCreatedBySeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/SetProductsCreatedBySeeder.php",
+      "line": 16
+    },
+    {
+      "name": "TagSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/TagSeeder.php",
+      "line": 8
+    },
+    {
+      "name": "TagSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/TagSeeder.php",
+      "line": 13
+    }
+  ]
+}

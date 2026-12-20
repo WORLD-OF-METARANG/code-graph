@@ -1,0 +1,180 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T05:05:00Z",
+  "repo_id": "REPO-024",
+  "operational_alias_id": "REPO-024",
+  "repo_slug": "i18n-engine",
+  "full_name": "WORLD-OF-METARANG/i18n-engine",
+  "baseline_commit_sha": "6ad6bca3cdce71ce09eab2c80c6aa106544b5541",
+  "taxonomy": {
+    "science_branch": "ui-ux-design-systems",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 89
+  },
+  "metrics": {
+    "total_repository_files": 293,
+    "committed_pyc_binaries": 0,
+    "source_and_workflow_loc": 313,
+    "test_files": 1,
+    "test_cases": 2,
+    "test_loc": 26,
+    "total_code_loc": 339,
+    "total_exported_symbols": 11
+  },
+  "entrypoints": [
+    "package.json",
+    "registry/locales.json",
+    "scripts/sync-i18n-keys.mjs",
+    "dist/index.mjs",
+    "dist/index.d.ts",
+    "dist/i18n-manifest.json",
+    "lang/fa.json",
+    "lang/en.json",
+    "lang/ar.json",
+    "lang/ru.json",
+    "lang/zh.json",
+    "lang/tr.json",
+    "lang/ja.json"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "node": ">=22.0.0 (zero external npm runtime dependencies)"
+    },
+    "dev": {
+      "node:test": "Node.js 22 built-in test runner"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "LOCALE_FILES",
+      "kind": "const",
+      "exported": false,
+      "file": "scripts/sync-i18n-keys.mjs",
+      "line": 9
+    },
+    {
+      "name": "sha256Hex",
+      "kind": "function",
+      "exported": false,
+      "file": "scripts/sync-i18n-keys.mjs",
+      "line": 19,
+      "signature": "(s)"
+    },
+    {
+      "name": "I18N_MANIFEST",
+      "kind": "const",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 6
+    },
+    {
+      "name": "SUPPORTED_LOCALES",
+      "kind": "const",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 99
+    },
+    {
+      "name": "RTL_LOCALES",
+      "kind": "const",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 100
+    },
+    {
+      "name": "isRtlLocale",
+      "kind": "function",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 105,
+      "signature": "(code: string): boolean"
+    },
+    {
+      "name": "loadLocaleDictionary",
+      "kind": "function",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 108,
+      "signature": "(code: LocaleCode): Record<string, string>"
+    },
+    {
+      "name": "LocaleCode",
+      "kind": "type",
+      "exported": true,
+      "file": "dist/index.d.ts",
+      "line": 1
+    },
+    {
+      "name": "LocaleManifestEntry",
+      "kind": "interface",
+      "exported": true,
+      "file": "dist/index.d.ts",
+      "line": 2
+    },
+    {
+      "name": "I18nManifest",
+      "kind": "interface",
+      "exported": true,
+      "file": "dist/index.d.ts",
+      "line": 14
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "target_repo": "shared-contracts",
+      "relation": "publishes_i18n_manifest_sha256",
+      "contract": "i18n/locales-manifest.json (bundle_sha256=dce100d2e74e3609a89bb7e4de4b044de8bc044cde9c78950c698ea9f91b06f9)"
+    },
+    {
+      "target_repo": "shared-sdk",
+      "relation": "consumed_via_typed_registry",
+      "contract": "src/i18n/locales.ts"
+    },
+    {
+      "target_repo": "ui-ux",
+      "relation": "atomic_lock_peer",
+      "contract": "7-locale typography & RTL/LTR baseline"
+    },
+    {
+      "target_repo": "web-nextjs",
+      "relation": "downstream_consumer"
+    },
+    {
+      "target_repo": "app-reactjs",
+      "relation": "downstream_consumer"
+    },
+    {
+      "target_repo": "sso-web",
+      "relation": "downstream_consumer"
+    },
+    {
+      "target_repo": "admin-panel",
+      "relation": "downstream_consumer"
+    },
+    {
+      "target_repo": "shop-3d-web",
+      "relation": "downstream_consumer"
+    },
+    {
+      "target_repo": "faqhub-web",
+      "relation": "downstream_consumer"
+    },
+    {
+      "target_repo": "audit-engine",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "target_repo": "ci-actions",
+      "relation": "uses_ci_workflow"
+    }
+  ]
+}

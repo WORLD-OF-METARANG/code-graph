@@ -1,0 +1,158 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T11:25:00Z",
+  "repo_id": "REPO-027",
+  "operational_alias_id": "REPO-027",
+  "repo_slug": "geo-maps",
+  "full_name": "WORLD-OF-METARANG/geo-maps",
+  "baseline_commit_sha": "45114abc79b801ee7a3ccc1b6b4adaaf7e85c334",
+  "taxonomy": {
+    "science_branch": "3d-spatial-unity",
+    "execution_plane": "Spatial-Unity-GIS",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 86
+  },
+  "metrics": {
+    "total_repository_files": 356,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 1,
+    "source_and_workflow_loc": 60,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 60,
+    "total_exported_symbols": 16
+  },
+  "entrypoints": [
+    "Earh/AryanaIsland/Airport/airport.geojson",
+    "Earh/AryanaIsland/ArianaTower/ArianaTower_F1.geojson",
+    "Earh/AryanaIsland/MiddleTower/MiddleTower_F1.geojson",
+    "Earh/AryanaIsland/OneTower/TowerOne_F0.geojson",
+    "Earh/AryanaIsland/Park/park.geojson",
+    "Earh/AryanaIsland/Tejari/tejari.geojson",
+    "Earh/AryanaIsland/ZeroTower/ZeroTower_F1.geojson",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "gis_tooling": {
+      "qgis_metadata_version": "3.26.0-Buenos Aires (176 .qmd XML sidecars)",
+      "geojson_rfc": "Mixed: 2x OGC:1.3:CRS84 (WGS84) + 174x EPSG:32640 (UTM Zone 40N meters)"
+    },
+    "runtime_dependencies": {}
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/Airport (1 layer · CRS84)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/Airport/airport.geojson",
+      "line": 1
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/ArianaTower (40 floors · EPSG:32640)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/ArianaTower/ArianaTower_F1.geojson",
+      "line": 1
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/MiddleTower (7 floors · EPSG:32640)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/MiddleTower/MiddleTower_F1.geojson",
+      "line": 1
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/OneTower (52 floors · EPSG:32640)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/OneTower/TowerOne_F0.geojson",
+      "line": 1
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/Park (1 layer · EPSG:32640)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/Park/park.geojson",
+      "line": 1
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/Tejari (1 layer · EPSG:32640)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/Tejari/tejari.geojson",
+      "line": 1
+    },
+    {
+      "name": "Dataset::Earh/AryanaIsland/ZeroTower (12 floors · EPSG:32640)",
+      "kind": "geojson_dataset",
+      "exported": true,
+      "file": "Earh/AryanaIsland/ZeroTower/ZeroTower_F1.geojson",
+      "line": 1
+    },
+    {
+      "name": "LegacyDuplicate::airport (1 file · SHA-256 dup)",
+      "kind": "geojson_dataset",
+      "exported": false,
+      "file": "airport/airport.geojson",
+      "line": 1
+    },
+    {
+      "name": "LegacyDuplicate::aryana-tower (40 files · SHA-256 dup)",
+      "kind": "geojson_dataset",
+      "exported": false,
+      "file": "aryana-tower/F1.geojson",
+      "line": 1
+    },
+    {
+      "name": "LegacyDuplicate::middle-tower (7 files · SHA-256 dup)",
+      "kind": "geojson_dataset",
+      "exported": false,
+      "file": "middle-tower/F1.geojson",
+      "line": 1
+    },
+    {
+      "name": "LegacyDuplicate::park (1 file · SHA-256 dup)",
+      "kind": "geojson_dataset",
+      "exported": false,
+      "file": "park/park.geojson",
+      "line": 1
+    },
+    {
+      "name": "LegacyDuplicate::tejari (1 file · SHA-256 dup)",
+      "kind": "geojson_dataset",
+      "exported": false,
+      "file": "tejari/tejari.geojson",
+      "line": 1
+    },
+    {
+      "name": "LegacyDuplicate::zero-tower (12 files · SHA-256 dup)",
+      "kind": "geojson_dataset",
+      "exported": false,
+      "file": "zero-tower/F1.geojson",
+      "line": 1
+    },
+    {
+      "name": "ParcelSchema::{id,owner,karbari,Region,stability,rgb,density,date,area,address}",
+      "kind": "property_schema",
+      "exported": true,
+      "file": "Earh/AryanaIsland/ArianaTower/ArianaTower_F1.geojson",
+      "line": 5
+    },
+    {
+      "name": "QGISMetadataSidecar::*.qmd (176 XML files)",
+      "kind": "qmd_metadata",
+      "exported": true,
+      "file": "Earh/AryanaIsland/ArianaTower/ArianaTower_F1.qmd",
+      "line": 1
+    }
+  ]
+}

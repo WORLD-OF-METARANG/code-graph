@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:15:00Z",
+  "repo_id": "REPO-025",
+  "operational_alias_id": "REPO-019",
+  "repo_slug": "security-http3-api",
+  "full_name": "WORLD-OF-METARANG/security-http3-api",
+  "baseline_commit_sha": "d2f0fbb3e6d3c5c777aa85b6eb8e557be8d8ce29",
+  "taxonomy": {
+    "science_branch": "devops-cybersecurity",
+    "execution_plane": "Edge-Worker",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 78
+  },
+  "metrics": {
+    "total_repository_files": 19,
+    "committed_pyc_binaries": 3,
+    "source_and_workflow_loc": 183,
+    "test_files": 1,
+    "test_cases": 3,
+    "test_loc": 43,
+    "total_code_loc": 226,
+    "total_exported_symbols": 4
+  },
+  "entrypoints": [
+    ".github/workflows/metarang-core.yml",
+    "configs/Caddyfile.h3-strict",
+    "scripts/__init__.py",
+    "scripts/validate_http3_security.py"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "python": "3.12+ (stdlib only for scripts/validate_http3_security.py)",
+      "caddy": "Caddy v2 HTTP/3 QUIC reference (configs/Caddyfile.h3-strict)"
+    },
+    "dev": {
+      "pytest": "unpinned in requirements.txt (finding SEC-H3-04)"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "validate_policy_dict",
+      "kind": "function",
+      "file": "scripts/validate_http3_security.py",
+      "line": 7,
+      "signature": "(policy)"
+    },
+    {
+      "name": "validate_caddyfile_text",
+      "kind": "function",
+      "file": "scripts/validate_http3_security.py",
+      "line": 37,
+      "signature": "(text)"
+    },
+    {
+      "name": "run_repository_audit",
+      "kind": "function",
+      "file": "scripts/validate_http3_security.py",
+      "line": 60,
+      "signature": "(repo_root)"
+    }
+  ],
+  "contract_verification": {
+    "policy_id": "METARANG-HTTP3-ZERO-OVERRIDE",
+    "policy_schema_version": "2.2.0",
+    "required_alpn": [
+      "h3"
+    ],
+    "listen_protocol": "udp/443",
+    "tls_pin": "tls1.3..tls1.3",
+    "allow_0rtt_early_data": false,
+    "edge_mtls_mode": "require_and_verify",
+    "max_leaf_validity_days": 90,
+    "validator_gap": "validate_policy_dict() does not validate token_requirements (require_oauth2_jwt, allowed_jwt_algs, require_idempotency_key_on_mutations) or per_client_dedicated_issuing_ca"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "security-http3-api",
+      "target": "ci-actions",
+      "relation": "enforces_zero_override_http3_policy_gate"
+    },
+    {
+      "source": "security-http3-api",
+      "target": "core-microservices",
+      "relation": "protects_upstream_api_ingress_with_dual_mtls"
+    },
+    {
+      "source": "security-http3-api",
+      "target": "sso-core",
+      "relation": "enforces_oauth2_jwt_es256_es384_rs256"
+    },
+    {
+      "source": "audit-engine",
+      "target": "security-http3-api",
+      "relation": "tracks_readiness_and_policy_compliance"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T12:40:00Z",
+  "repo_id": "REPO-035",
+  "operational_alias_id": "REPO-035",
+  "repo_slug": "defi-uniswap-liquidity",
+  "full_name": "WORLD-OF-METARANG/defi-uniswap-liquidity",
+  "baseline_commit_sha": "5b2b79c7cc4670b5a64c820a3aba0e73e5348601",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 17,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 5,
+    "source_and_workflow_loc": 966,
+    "test_files": 3,
+    "test_cases": 3,
+    "test_loc": 314,
+    "total_code_loc": 1280,
+    "total_exported_symbols": 15
+  },
+  "entrypoints": [
+    "scripts/deploy-uniswap-pool.js",
+    "scripts/uniswap-config.js",
+    "mocks/MockPSC.sol",
+    "test/testuniswap-pool.fork.test.js",
+    "tests/test_audit_baseline.py",
+    ".env.example",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161) / Arbitrum Sepolia (421614)",
+    "primary_stack": "Node.js / Hardhat (Ethers v5 & v6 dual-compat JS) + Solidity ^0.8.20 (`mocks/MockPSC.sol`) + Python `unittest` baseline"
+  },
+  "symbols": [
+    {
+      "name": "FEE_TIERS",
+      "kind": "constant",
+      "exported": true,
+      "file": "scripts/uniswap-config.js",
+      "line": 9
+    },
+    {
+      "name": "CANONICAL_DEPLOYMENTS",
+      "kind": "constant",
+      "exported": true,
+      "file": "scripts/uniswap-config.js",
+      "line": 15
+    },
+    {
+      "name": "POOL_SPEC",
+      "kind": "constant",
+      "exported": true,
+      "file": "scripts/uniswap-config.js",
+      "line": 42
+    },
+    {
+      "name": "getUniswapConfig",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/uniswap-config.js",
+      "line": 55
+    },
+    {
+      "name": "encodePriceSqrt",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/deploy-uniswap-pool.js",
+      "line": 38
+    },
+    {
+      "name": "sqrtBigInt",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/deploy-uniswap-pool.js",
+      "line": 49
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/deploy-uniswap-pool.js",
+      "line": 61
+    },
+    {
+      "name": "MockPSC",
+      "kind": "contract",
+      "exported": true,
+      "file": "mocks/MockPSC.sol",
+      "line": 4
+    },
+    {
+      "name": "MockPSC.approve",
+      "kind": "function",
+      "exported": true,
+      "file": "mocks/MockPSC.sol",
+      "line": 22
+    },
+    {
+      "name": "MockPSC.transfer",
+      "kind": "function",
+      "exported": true,
+      "file": "mocks/MockPSC.sol",
+      "line": 28
+    },
+    {
+      "name": "MockPSC.transferFrom",
+      "kind": "function",
+      "exported": true,
+      "file": "mocks/MockPSC.sol",
+      "line": 32
+    },
+    {
+      "name": "LegacyRoot::uniswap-config.js (stale 1M PSC ratio)",
+      "kind": "duplicate_module",
+      "exported": true,
+      "file": "uniswap-config.js",
+      "line": 1
+    },
+    {
+      "name": "LegacyRoot::deploy-uniswap-pool.js (missing Safe guard)",
+      "kind": "duplicate_module",
+      "exported": true,
+      "file": "deploy-uniswap-pool.js",
+      "line": 1
+    },
+    {
+      "name": "TestWeb3ContractAuditBaseline",
+      "kind": "test_class",
+      "exported": true,
+      "file": "tests/test_audit_baseline.py",
+      "line": 4
+    },
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    }
+  ],
+  "atomic_lock_peers": [
+    "token-psc",
+    "blockchain-abi",
+    "shared-contracts",
+    "shared-sdk",
+    "ci-actions"
+  ]
+}

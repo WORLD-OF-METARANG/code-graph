@@ -1,0 +1,571 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-19T19:15:00Z",
+  "repo_id": "REPO-040",
+  "operational_alias_id": "REPO-040",
+  "repo_slug": "audit-engine",
+  "full_name": "WORLD-OF-METARANG/audit-engine",
+  "baseline_commit_sha": "93f32ecd9cf7c13e5a7d37aa5fb3f4644f636375",
+  "taxonomy": {
+    "science_branch": "devops-cybersecurity",
+    "execution_plane": "AI-Governance-Specs",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 87
+  },
+  "metrics": {
+    "total_repository_files": 47,
+    "committed_pyc_binaries": 9,
+    "source_and_workflow_loc": 1371,
+    "test_files": 2,
+    "test_cases": 3,
+    "test_loc": 46,
+    "total_code_loc": 1417,
+    "total_exported_symbols": 71
+  },
+  "entrypoints": [
+    ".github/workflows/cloud-gemini-7lang-readme-sync.yml",
+    ".github/workflows/cyclic-audit-loop.yml",
+    ".github/workflows/metarang-core.yml",
+    "engine/__init__.py",
+    "engine/badge_generator.py"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "python": "3.12+ (stdlib only)",
+      "node": "20+ (stdlib ESM for MCP server)"
+    },
+    "dev": {
+      "unittest": "Python stdlib",
+      "@google/gemini-cli": "unpinned in cloud-gemini-7lang-readme-sync.yml (finding SEC-AE-01)"
+    }
+  },
+  "symbols": [
+    {
+      "name": ".github/workflows/cloud-gemini-7lang-readme-sync.yml",
+      "kind": "workflow",
+      "display_name": "Cloud Gemini CLI + MCP Staged Deep Forensic & 7-Lang Pipeline",
+      "file": ".github/workflows/cloud-gemini-7lang-readme-sync.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/cyclic-audit-loop.yml",
+      "kind": "workflow",
+      "display_name": "Cyclic Two-Plane Polyrepo & Operational Flow Audit Loop",
+      "file": ".github/workflows/cyclic-audit-loop.yml",
+      "line": 1
+    },
+    {
+      "name": ".github/workflows/metarang-core.yml",
+      "kind": "workflow",
+      "display_name": "MetaRang Unified Governance & CI",
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "render_flat_svg_badge",
+      "kind": "function",
+      "file": "engine/badge_generator.py",
+      "line": 5,
+      "signature": "(label, value, color)"
+    },
+    {
+      "name": "generate_all_badges",
+      "kind": "function",
+      "file": "engine/badge_generator.py",
+      "line": 20,
+      "signature": "(report, badges_dir, include_per_repo)"
+    },
+    {
+      "name": "AUDIT_ROOT",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 19
+    },
+    {
+      "name": "SAFE_SLUG_RE",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 20
+    },
+    {
+      "name": "GEMINI_API_BASE",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 21
+    },
+    {
+      "name": "MODEL_CASCADE",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 23
+    },
+    {
+      "name": "AUDIT_VERSION_R3",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 30
+    },
+    {
+      "name": "HEADER_START",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 31
+    },
+    {
+      "name": "HEADER_END",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 32
+    },
+    {
+      "name": "SKIP_DIRS",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 34
+    },
+    {
+      "name": "CODE_EXTS",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 38
+    },
+    {
+      "name": "FUNC_PATTERNS",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 43
+    },
+    {
+      "name": "IMPORT_PATTERNS",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 55
+    },
+    {
+      "name": "LOCALES_7",
+      "kind": "const",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 60
+    },
+    {
+      "name": "get_work_dirs",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 71,
+      "signature": "()"
+    },
+    {
+      "name": "sanitize_md",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 78,
+      "signature": "(raw)"
+    },
+    {
+      "name": "query_local_mcp_context",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 99,
+      "signature": "(slug, work_base)"
+    },
+    {
+      "name": "harvest_deep_source_forensics",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 132,
+      "signature": "(rdir, slug)"
+    },
+    {
+      "name": "build_header",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 218,
+      "signature": "(slug, stack, root_rel, bcp47)"
+    },
+    {
+      "name": "setup_workspace_mcp",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 241,
+      "signature": "(work_base)"
+    },
+    {
+      "name": "detect_cli_flags",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 268,
+      "signature": "()"
+    },
+    {
+      "name": "call_gemini_rest_fallback",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 281,
+      "signature": "(prompt_text, models)"
+    },
+    {
+      "name": "invoke_gemini",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 332,
+      "signature": "(prompt_text, supports_model_flag, use_skip_trust, models, work_base)"
+    },
+    {
+      "name": "process_one_repo_forensic_and_7lang",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 373,
+      "signature": "(slug, catalog, supports_model_flag, use_skip_trust, models, stage_id, work_base, bundle_out)"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "engine/cloud_gemini_7lang_worker.py",
+      "line": 531,
+      "signature": "()"
+    },
+    {
+      "name": "ROOT",
+      "kind": "const",
+      "file": "engine/evidence_pack_builder.py",
+      "line": 5
+    },
+    {
+      "name": "CATALOG_FP",
+      "kind": "const",
+      "file": "engine/evidence_pack_builder.py",
+      "line": 6
+    },
+    {
+      "name": "load_40_repo_catalog",
+      "kind": "function",
+      "file": "engine/evidence_pack_builder.py",
+      "line": 9,
+      "signature": "()"
+    },
+    {
+      "name": "INFRA_AUDIT_BALE_GROUP_ID",
+      "kind": "const",
+      "file": "engine/operational_flow_probes.py",
+      "line": 8
+    },
+    {
+      "name": "FLOW_WEIGHTS",
+      "kind": "const",
+      "file": "engine/operational_flow_probes.py",
+      "line": 9
+    },
+    {
+      "name": "PERSIAN_CHAR_RE",
+      "kind": "const",
+      "file": "engine/operational_flow_probes.py",
+      "line": 20
+    },
+    {
+      "name": "BOILERPLATE_EN_RE",
+      "kind": "const",
+      "file": "engine/operational_flow_probes.py",
+      "line": 21
+    },
+    {
+      "name": "USER_AGENT",
+      "kind": "const",
+      "file": "engine/operational_flow_probes.py",
+      "line": 22
+    },
+    {
+      "name": "GOV_WORKER_URL",
+      "kind": "const",
+      "file": "engine/operational_flow_probes.py",
+      "line": 23
+    },
+    {
+      "name": "check_bilingual_title_defects",
+      "kind": "function",
+      "file": "engine/operational_flow_probes.py",
+      "line": 26,
+      "signature": "(items)"
+    },
+    {
+      "name": "_http_json",
+      "kind": "function",
+      "file": "engine/operational_flow_probes.py",
+      "line": 37,
+      "signature": "(url, method, payload)"
+    },
+    {
+      "name": "run_eight_operational_flow_probes",
+      "kind": "function",
+      "file": "engine/operational_flow_probes.py",
+      "line": 51,
+      "signature": "(org_base, total_repos_expected)"
+    },
+    {
+      "name": "FALLBACK_LOCALES",
+      "kind": "const",
+      "file": "engine/readme_7lang_synchronizer.py",
+      "line": 5
+    },
+    {
+      "name": "load_dynamic_locales",
+      "kind": "function",
+      "file": "engine/readme_7lang_synchronizer.py",
+      "line": 16,
+      "signature": "(org_base)"
+    },
+    {
+      "name": "build_audit_header_block",
+      "kind": "function",
+      "file": "engine/readme_7lang_synchronizer.py",
+      "line": 28,
+      "signature": "(repo_slug, audit_version, locales)"
+    },
+    {
+      "name": "INFRA_AUDIT_BALE_GROUP_ID",
+      "kind": "const",
+      "file": "engine/self_healing_orchestrator.py",
+      "line": 5
+    },
+    {
+      "name": "MAX_ATTEMPTS_PER_24H",
+      "kind": "const",
+      "file": "engine/self_healing_orchestrator.py",
+      "line": 6
+    },
+    {
+      "name": "SELF_HEAL_COMMIT_PREFIX",
+      "kind": "const",
+      "file": "engine/self_healing_orchestrator.py",
+      "line": 7
+    },
+    {
+      "name": "compute_fault_fingerprint",
+      "kind": "function",
+      "file": "engine/self_healing_orchestrator.py",
+      "line": 10,
+      "signature": "(repo_slug, layer_or_flow, message)"
+    },
+    {
+      "name": "evaluate_repair_eligibility",
+      "kind": "function",
+      "file": "engine/self_healing_orchestrator.py",
+      "line": 15,
+      "signature": "(fingerprint, commit_message, history_records, now_utc)"
+    },
+    {
+      "name": "evaluate_blast_radius_gate",
+      "kind": "function",
+      "file": "engine/self_healing_orchestrator.py",
+      "line": 48,
+      "signature": "(target_tests_passed, neighbor_results)"
+    },
+    {
+      "name": "ROOT",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 10
+    },
+    {
+      "name": "ORG_BASE",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 11
+    },
+    {
+      "name": "INFRA_AUDIT_BALE_GROUP_ID",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 19
+    },
+    {
+      "name": "USES_RE",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 20
+    },
+    {
+      "name": "SHA40_RE",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 21
+    },
+    {
+      "name": "SECRET_RE",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 22
+    },
+    {
+      "name": "TEN_LAYER_WEIGHTS",
+      "kind": "const",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 24
+    },
+    {
+      "name": "load_40_registry",
+      "kind": "function",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 38,
+      "signature": "()"
+    },
+    {
+      "name": "audit_repo_10_layers",
+      "kind": "function",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 51,
+      "signature": "(meta, rdir, locales)"
+    },
+    {
+      "name": "run_two_plane_audit",
+      "kind": "function",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 167,
+      "signature": "(audit_version)"
+    },
+    {
+      "name": "validate_committed_snapshots",
+      "kind": "function",
+      "file": "engine/ten_layer_auditor.py",
+      "line": 227,
+      "signature": "()"
+    },
+    {
+      "name": "ORG_BASE",
+      "kind": "const",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 12
+    },
+    {
+      "name": "CACHE_FP",
+      "kind": "const",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 13
+    },
+    {
+      "name": "AUDIT_CATALOG_FP",
+      "kind": "const",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 14
+    },
+    {
+      "name": "LOCAL_CATALOG_FP",
+      "kind": "const",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 15
+    },
+    {
+      "name": "LOCALES_FP",
+      "kind": "const",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 16
+    },
+    {
+      "name": "loadCatalog",
+      "kind": "function",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 18,
+      "signature": "()"
+    },
+    {
+      "name": "CANONICAL_GLOSSARY",
+      "kind": "const",
+      "exported": false,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 25
+    },
+    {
+      "name": "TOOLS",
+      "kind": "const",
+      "exported": true,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 32
+    },
+    {
+      "name": "handleToolCall",
+      "kind": "function",
+      "exported": true,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 59,
+      "signature": "(name, args = {})"
+    },
+    {
+      "name": "handleJsonRpcMessage",
+      "kind": "function",
+      "exported": true,
+      "file": "mcp/polyrepo-stdio-server.mjs",
+      "line": 99,
+      "signature": "(msg)"
+    },
+    {
+      "name": "evaluate_telemetry_circuit_breaker",
+      "kind": "function",
+      "file": "perf_k6/adaptive_scheduler.py",
+      "line": 4,
+      "signature": "(cpu_pct, ram_pct)"
+    }
+  ],
+  "contract_verification": {
+    "total_repositories_indexed": 40,
+    "science_branches_count": 8,
+    "plane_a_structural_signals": 400,
+    "plane_b_operational_flows": 8,
+    "total_combined_signals": 408,
+    "bale_infra_audit_group_id": "6129972728",
+    "mcp_tools_exported": [
+      "get_repo_evidence_pack",
+      "list_org_40_taxonomy",
+      "get_i18n_glossary",
+      "read_repo_source_file"
+    ],
+    "registry_schema_drift": "registry/repos-40.json uses 'name' on entries 1-39 vs 'repo_slug' on entry 40; badge_generator.py hardcodes '95%' on audit-engine.svg vs 87% computed readiness"
+  },
+  "blast_radius_edges": [
+    {
+      "source": "audit-engine",
+      "target": "ci-actions",
+      "relation": "audits_workflow_drift_and_enforces_gates"
+    },
+    {
+      "source": "audit-engine",
+      "target": "github-bale-router",
+      "relation": "probes_receipts_and_escalates_group_6129972728"
+    },
+    {
+      "source": "audit-engine",
+      "target": "i18n-engine",
+      "relation": "reads_7_locale_registry"
+    },
+    {
+      "source": "audit-engine",
+      "target": "code-graph",
+      "relation": "archives_ast_symbol_snapshots"
+    },
+    {
+      "source": "audit-engine",
+      "target": "repo-topology",
+      "relation": "publishes_gemini_agent_guides"
+    },
+    {
+      "source": "audit-engine",
+      "target": "executive-specs",
+      "relation": "publishes_architecture_charters"
+    },
+    {
+      "source": "audit-engine",
+      "target": "metarang-media",
+      "relation": "publishes_geo_dossiers"
+    },
+    {
+      "source": "audit-engine",
+      "target": "task-hub",
+      "relation": "tracks_remediation_epics"
+    }
+  ]
+}
