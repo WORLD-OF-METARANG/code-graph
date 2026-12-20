@@ -1,0 +1,135 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T11:25:00Z",
+  "repo_id": "REPO-026",
+  "operational_alias_id": "REPO-026",
+  "repo_slug": "map-api",
+  "full_name": "WORLD-OF-METARANG/map-api",
+  "baseline_commit_sha": "108f670422c3023347e1a740f1a659674b07b696",
+  "taxonomy": {
+    "science_branch": "3d-spatial-unity",
+    "execution_plane": "Backend-Go-Laravel",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 18,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 6,
+    "source_and_workflow_loc": 344,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 344,
+    "total_exported_symbols": 12
+  },
+  "entrypoints": [
+    "index.js",
+    "schema.sql",
+    "Dockerfile",
+    "docker-compose.yml",
+    "vercel.json",
+    ".env.example"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "axios": "1.21.0 (^1.6.2)",
+      "cors": "2.8.5 (^2.8.5)",
+      "express": "4.22.3 (^4.18.2)",
+      "mysql2": "3.24.6 (^3.24.6)"
+    },
+    "database": {
+      "mysql": "8.4 (docker-compose.yml, InnoDB LONGBLOB tables: tiles, fonts)"
+    },
+    "container_images": {
+      "runtime": "docker.arvancloud.ir/node:22-alpine (unpinned floating tag, root user)"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "allowedOrigins",
+      "kind": "constant",
+      "exported": false,
+      "file": "index.js",
+      "line": 6
+    },
+    {
+      "name": "scheduleReconnect",
+      "kind": "function",
+      "exported": false,
+      "file": "index.js",
+      "line": 16
+    },
+    {
+      "name": "handleDisconnect",
+      "kind": "function",
+      "exported": false,
+      "file": "index.js",
+      "line": 27
+    },
+    {
+      "name": "query",
+      "kind": "function",
+      "exported": false,
+      "file": "index.js",
+      "line": 53
+    },
+    {
+      "name": "baseUrl (CartoCDN upstream)",
+      "kind": "constant",
+      "exported": false,
+      "file": "index.js",
+      "line": 67
+    },
+    {
+      "name": "downloadTile",
+      "kind": "function",
+      "exported": false,
+      "file": "index.js",
+      "line": 70
+    },
+    {
+      "name": "GET /health",
+      "kind": "http_endpoint",
+      "exported": true,
+      "file": "index.js",
+      "line": 80
+    },
+    {
+      "name": "GET /tiles/:zoom/:x/:y",
+      "kind": "http_endpoint",
+      "exported": true,
+      "file": "index.js",
+      "line": 84
+    },
+    {
+      "name": "downloadFontData",
+      "kind": "function",
+      "exported": false,
+      "file": "index.js",
+      "line": 124
+    },
+    {
+      "name": "GET /fonts/:fontStack/:fontRange",
+      "kind": "http_endpoint",
+      "exported": true,
+      "file": "index.js",
+      "line": 171
+    },
+    {
+      "name": "map_main.{tiles,fonts}",
+      "kind": "sql_schema",
+      "exported": true,
+      "file": "schema.sql",
+      "line": 4
+    }
+  ]
+}
