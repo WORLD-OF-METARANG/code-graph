@@ -1,0 +1,2602 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T07:00:00Z",
+  "repo_id": "REPO-015",
+  "operational_alias_id": "REPO-015",
+  "repo_slug": "shop-3d-web",
+  "full_name": "WORLD-OF-METARANG/shop-3d-web",
+  "baseline_commit_sha": "f30023c647be6fef5e41de82a727929baaafe7f8",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 85
+  },
+  "metrics": {
+    "total_repository_files": 238,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 152,
+    "source_and_workflow_loc": 15133,
+    "test_files": 12,
+    "test_cases": 23,
+    "test_loc": 342,
+    "total_code_loc": 15475,
+    "total_exported_symbols": 357
+  },
+  "entrypoints": [
+    "next.config.ts",
+    "proxy.ts",
+    "app/layout.tsx",
+    "app/page.tsx",
+    "app/products/page.tsx",
+    "app/products/[sku]/page.tsx",
+    "app/cart/page.tsx",
+    "app/checkout/page.tsx",
+    "app/admin/dashboard/page.tsx",
+    "app/api/health/route.ts",
+    "app/api/sentry-test/route.ts",
+    "lib/api-client.ts",
+    "lib/auth.ts",
+    "lib/auth-context.tsx",
+    "lib/sanitize-html.ts",
+    "components/auth/RequireAuth.tsx",
+    "components/home/AvatarViewer.tsx",
+    "components/layout/AppShell.tsx",
+    "Dockerfile"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@sentry/nextjs": "^10.72.0",
+      "next": "16.3.8",
+      "react": "19.2.4",
+      "react-dom": "19.2.4",
+      "sweetalert2": "^11.26.25",
+      "swiper": "^14.0.6",
+      "three": "^0.185.1"
+    },
+    "dev": {
+      "@playwright/test": "^1.62.0",
+      "@tailwindcss/postcss": "^4",
+      "@types/node": "^20",
+      "@types/react": "^19",
+      "@types/react-dom": "^19",
+      "@types/three": "^0.185.1",
+      "eslint": "^9",
+      "eslint-config-next": "16.3.8",
+      "tailwindcss": "^4",
+      "typescript": "^5"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/about-us/page.tsx",
+      "line": 12
+    },
+    {
+      "name": "AboutUsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/about-us/page.tsx",
+      "line": 29
+    },
+    {
+      "name": "AdminAttributesPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/attributes/AdminAttributesPageClient.tsx",
+      "line": 22
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/attributes/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminAttributesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/attributes/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminCategoriesPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/AdminCategoriesPageClient.tsx",
+      "line": 15
+    },
+    {
+      "name": "EditCategoryPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/[id]/edit/EditCategoryPageClient.tsx",
+      "line": 22
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/[id]/edit/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "EditCategoryPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/[id]/edit/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "CreateCategoryPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/create/CreateCategoryPageClient.tsx",
+      "line": 14
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/create/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "CreateCategoryPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/create/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminCategoriesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/categories/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminContactMessagesPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/contact-us-messages/AdminContactMessagesPageClient.tsx",
+      "line": 15
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/contact-us-messages/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminContactMessagesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/contact-us-messages/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminDashboardPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/dashboard/AdminDashboardPageClient.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/dashboard/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminDashboardPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/dashboard/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminProductsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/AdminProductsPageClient.tsx",
+      "line": 18
+    },
+    {
+      "name": "EditProductPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/[id]/edit/EditProductPageClient.tsx",
+      "line": 20
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/[id]/edit/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "EditProductPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/[id]/edit/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "CreateProductPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/create/CreateProductPageClient.tsx",
+      "line": 11
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/create/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "CreateProductPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/create/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "ImportProductsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/import/ImportProductsPageClient.tsx",
+      "line": 10
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/import/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "ImportProductsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/import/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminProductsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/products/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminReviewsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/reviews/AdminReviewsPageClient.tsx",
+      "line": 16
+    },
+    {
+      "name": "AdminReviewRepliesPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/reviews/[id]/replies/AdminReviewRepliesPageClient.tsx",
+      "line": 25
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/reviews/[id]/replies/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminReviewRepliesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/reviews/[id]/replies/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/reviews/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminReviewsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/reviews/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminSubmitOrdersPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/submited-orders/AdminSubmitOrdersPageClient.tsx",
+      "line": 14
+    },
+    {
+      "name": "AdminSubmitOrderShowPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/submited-orders/[id]/AdminSubmitOrderShowPageClient.tsx",
+      "line": 14
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/submited-orders/[id]/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminSubmitOrderShowPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/submited-orders/[id]/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/submited-orders/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminSubmitOrdersPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/submited-orders/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminTagsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/tags/AdminTagsPageClient.tsx",
+      "line": 16
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/tags/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminTagsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/tags/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminUsersPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/users/AdminUsersPageClient.tsx",
+      "line": 14
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/users/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AdminUsersPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/admin/users/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "app/api/health/route.ts",
+      "line": 3
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "app/api/health/route.ts",
+      "line": 5
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "app/api/sentry-test/route.ts",
+      "line": 4
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "app/api/sentry-test/route.ts",
+      "line": 6
+    },
+    {
+      "name": "AvatarsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/avatars/AvatarsPageClient.tsx",
+      "line": 20
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/avatars/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "AvatarsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/avatars/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "CartPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/cart/CartPageClient.tsx",
+      "line": 101
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/cart/page.tsx",
+      "line": 4
+    },
+    {
+      "name": "Page",
+      "kind": "export",
+      "exported": true,
+      "file": "app/cart/page.tsx",
+      "line": 8
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/categories/[...slug]/page.tsx",
+      "line": 23
+    },
+    {
+      "name": "CategoryShowPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/categories/[...slug]/page.tsx",
+      "line": 55
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/categories/page.tsx",
+      "line": 19
+    },
+    {
+      "name": "CategoriesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/categories/page.tsx",
+      "line": 38
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/checkout/page.tsx",
+      "line": 4
+    },
+    {
+      "name": "CheckoutPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/checkout/page.tsx",
+      "line": 8
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/contact-us/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "ContactUsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/contact-us/page.tsx",
+      "line": 30
+    },
+    {
+      "name": "DashboardPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/dashboard/DashboardPageClient.tsx",
+      "line": 11
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/dashboard/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "DashboardPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/dashboard/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "GlobalError",
+      "kind": "export",
+      "exported": true,
+      "file": "app/global-error.tsx",
+      "line": 7
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/layout.tsx",
+      "line": 8
+    },
+    {
+      "name": "RootLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "app/layout.tsx",
+      "line": 39
+    },
+    {
+      "name": "OrdersPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/orders/OrdersPageClient.tsx",
+      "line": 15
+    },
+    {
+      "name": "OrderDetailsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/orders/[order]/OrderDetailsPageClient.tsx",
+      "line": 18
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/orders/[order]/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "OrderDetailsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/orders/[order]/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/orders/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "OrdersPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/orders/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/page.tsx",
+      "line": 18
+    },
+    {
+      "name": "HomePage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/page.tsx",
+      "line": 35
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/products/[sku]/page.tsx",
+      "line": 19
+    },
+    {
+      "name": "ProductDetailsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/products/[sku]/page.tsx",
+      "line": 55
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/products/page.tsx",
+      "line": 23
+    },
+    {
+      "name": "ProductsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/products/page.tsx",
+      "line": 54
+    },
+    {
+      "name": "ProfilePageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/profile/ProfilePageClient.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/profile/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "ProfilePage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/profile/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "robots",
+      "kind": "export",
+      "exported": true,
+      "file": "app/robots.ts",
+      "line": 4
+    },
+    {
+      "name": "sitemap",
+      "kind": "export",
+      "exported": true,
+      "file": "app/sitemap.ts",
+      "line": 10
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/submit-order/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "SubmitOrderPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/submit-order/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tags/[slug]/page.tsx",
+      "line": 23
+    },
+    {
+      "name": "TagPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tags/[slug]/page.tsx",
+      "line": 49
+    },
+    {
+      "name": "TicketsPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/TicketsPageClient.tsx",
+      "line": 16
+    },
+    {
+      "name": "ShowTicketPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/[ticket]/ShowTicketPageClient.tsx",
+      "line": 39
+    },
+    {
+      "name": "EditTicketPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/[ticket]/edit/EditTicketPageClient.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/[ticket]/edit/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "EditTicketPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/[ticket]/edit/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/[ticket]/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "ShowTicketPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/[ticket]/page.tsx",
+      "line": 13
+    },
+    {
+      "name": "CreateTicketPageClient",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/create/CreateTicketPageClient.tsx",
+      "line": 13
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/create/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "CreateTicketPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/create/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "TicketsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/tickets/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "app/verify/page.tsx",
+      "line": 4
+    },
+    {
+      "name": "VerifyPage",
+      "kind": "export",
+      "exported": true,
+      "file": "app/verify/page.tsx",
+      "line": 12
+    },
+    {
+      "name": "ProductFileUpload",
+      "kind": "export",
+      "exported": true,
+      "file": "components/admin/ProductFileUpload.tsx",
+      "line": 32
+    },
+    {
+      "name": "ProductForm",
+      "kind": "export",
+      "exported": true,
+      "file": "components/admin/ProductForm.tsx",
+      "line": 139
+    },
+    {
+      "name": "RequireAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "components/auth/RequireAuth.tsx",
+      "line": 19
+    },
+    {
+      "name": "CheckoutFlow",
+      "kind": "export",
+      "exported": true,
+      "file": "components/checkout/CheckoutFlow.tsx",
+      "line": 161
+    },
+    {
+      "name": "CheckoutSteps",
+      "kind": "export",
+      "exported": true,
+      "file": "components/checkout/CheckoutSteps.tsx",
+      "line": 83
+    },
+    {
+      "name": "VerifyPayment",
+      "kind": "export",
+      "exported": true,
+      "file": "components/checkout/VerifyPayment.tsx",
+      "line": 16
+    },
+    {
+      "name": "ContactForm",
+      "kind": "export",
+      "exported": true,
+      "file": "components/contact/ContactForm.tsx",
+      "line": 12
+    },
+    {
+      "name": "FormFileInput",
+      "kind": "export",
+      "exported": true,
+      "file": "components/form/file-input.tsx",
+      "line": 15
+    },
+    {
+      "name": "formControlClassName",
+      "kind": "export",
+      "exported": true,
+      "file": "components/form/form-control-classes.ts",
+      "line": 1
+    },
+    {
+      "name": "formControlClass",
+      "kind": "export",
+      "exported": true,
+      "file": "components/form/form-control-classes.ts",
+      "line": 4
+    },
+    {
+      "name": "FormFieldError",
+      "kind": "export",
+      "exported": true,
+      "file": "components/form/form-field-error.tsx",
+      "line": 8
+    },
+    {
+      "name": "FormTextInput",
+      "kind": "export",
+      "exported": true,
+      "file": "components/form/text-input.tsx",
+      "line": 17
+    },
+    {
+      "name": "FormTextarea",
+      "kind": "export",
+      "exported": true,
+      "file": "components/form/textarea.tsx",
+      "line": 18
+    },
+    {
+      "name": "AvatarViewer",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/AvatarViewer.tsx",
+      "line": 6
+    },
+    {
+      "name": "HomeSearch",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/HomeSearch.tsx",
+      "line": 11
+    },
+    {
+      "name": "HOME_SLIDER_BREAKPOINTS",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/HomeSlider.tsx",
+      "line": 10
+    },
+    {
+      "name": "POPULAR_CATEGORY_BREAKPOINTS",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/HomeSlider.tsx",
+      "line": 34
+    },
+    {
+      "name": "HomeSlider",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/HomeSlider.tsx",
+      "line": 75
+    },
+    {
+      "name": "PopularCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/PopularCategories.tsx",
+      "line": 17
+    },
+    {
+      "name": "TabSwitcher",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/TabSwitcher.tsx",
+      "line": 38
+    },
+    {
+      "name": "TopLevelCategorySlider",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/TopLevelCategorySlider.tsx",
+      "line": 14
+    },
+    {
+      "name": "SearchIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/icons.tsx",
+      "line": 5
+    },
+    {
+      "name": "SearchIconLarge",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/icons.tsx",
+      "line": 36
+    },
+    {
+      "name": "ArrowLeftIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/home/icons.tsx",
+      "line": 71
+    },
+    {
+      "name": "AppFooter",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/AppFooter.tsx",
+      "line": 26
+    },
+    {
+      "name": "AppShell",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/AppShell.tsx",
+      "line": 16
+    },
+    {
+      "name": "LegalTopBar",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/LegalTopBar.tsx",
+      "line": 1
+    },
+    {
+      "name": "SideNav",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/SideNav.tsx",
+      "line": 58
+    },
+    {
+      "name": "StorefrontBreadcrumb",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/StorefrontBreadcrumb.tsx",
+      "line": 10
+    },
+    {
+      "name": "HamburgerIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 12
+    },
+    {
+      "name": "ProfileIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 33
+    },
+    {
+      "name": "CartIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 63
+    },
+    {
+      "name": "ChevronDownIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 84
+    },
+    {
+      "name": "LoginIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 99
+    },
+    {
+      "name": "MoonIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 123
+    },
+    {
+      "name": "SunIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 138
+    },
+    {
+      "name": "SubmitOrderIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 150
+    },
+    {
+      "name": "ContactIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 179
+    },
+    {
+      "name": "AboutIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 200
+    },
+    {
+      "name": "ModelsBankIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 213
+    },
+    {
+      "name": "GuestAvatarIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 241
+    },
+    {
+      "name": "TicketIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 254
+    },
+    {
+      "name": "LanguageIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "components/layout/icons.tsx",
+      "line": 269
+    },
+    {
+      "name": "ProductDetailTabs",
+      "kind": "export",
+      "exported": true,
+      "file": "components/product/ProductDetailTabs.tsx",
+      "line": 16
+    },
+    {
+      "name": "ProductDownloadFile",
+      "kind": "export",
+      "exported": true,
+      "file": "components/product/ProductFileDownload.tsx",
+      "line": 7
+    },
+    {
+      "name": "ProductFileDownload",
+      "kind": "export",
+      "exported": true,
+      "file": "components/product/ProductFileDownload.tsx",
+      "line": 28
+    },
+    {
+      "name": "ProductGalleryActions",
+      "kind": "export",
+      "exported": true,
+      "file": "components/product/ProductGalleryActions.tsx",
+      "line": 53
+    },
+    {
+      "name": "Reviews",
+      "kind": "export",
+      "exported": true,
+      "file": "components/product/Reviews.tsx",
+      "line": 99
+    },
+    {
+      "name": "SimilarProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "components/product/SimilarProducts.tsx",
+      "line": 11
+    },
+    {
+      "name": "Providers",
+      "kind": "export",
+      "exported": true,
+      "file": "components/providers.tsx",
+      "line": 8
+    },
+    {
+      "name": "JsonLd",
+      "kind": "export",
+      "exported": true,
+      "file": "components/seo/JsonLd.tsx",
+      "line": 10
+    },
+    {
+      "name": "StoreFilters",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/StoreFilters.tsx",
+      "line": 87
+    },
+    {
+      "name": "StoreSearchSort",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/StoreFilters.tsx",
+      "line": 257
+    },
+    {
+      "name": "StoreProductsSection",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/StoreProductsSection.tsx",
+      "line": 32
+    },
+    {
+      "name": "StoreFilterState",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 1
+    },
+    {
+      "name": "DEFAULT_STORE_FILTERS",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 12
+    },
+    {
+      "name": "hasActiveStoreFilters",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 23
+    },
+    {
+      "name": "PRICE_MAX_DEFAULT",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 34
+    },
+    {
+      "name": "PRICE_MIN_LIMIT",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 35
+    },
+    {
+      "name": "PRICE_MAX_LIMIT",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 36
+    },
+    {
+      "name": "VISIBLE_TAGS_COUNT",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 37
+    },
+    {
+      "name": "buildStoreQuery",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 42
+    },
+    {
+      "name": "buildApiParams",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 60
+    },
+    {
+      "name": "filtersToQueryParts",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 77
+    },
+    {
+      "name": "syncStoreUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 94
+    },
+    {
+      "name": "parseStoreFilters",
+      "kind": "export",
+      "exported": true,
+      "file": "components/store/store-utils.ts",
+      "line": 108
+    },
+    {
+      "name": "SubmitOrderForm",
+      "kind": "export",
+      "exported": true,
+      "file": "components/submit-order/SubmitOrderForm.tsx",
+      "line": 14
+    },
+    {
+      "name": "ButtonVariant",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/button.tsx",
+      "line": 15
+    },
+    {
+      "name": "ButtonSize",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/button.tsx",
+      "line": 39
+    },
+    {
+      "name": "ButtonProps",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/button.tsx",
+      "line": 126
+    },
+    {
+      "name": "Button",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/button.tsx",
+      "line": 183
+    },
+    {
+      "name": "ConfirmDialogOptions",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/confirm-dialog.tsx",
+      "line": 5
+    },
+    {
+      "name": "confirmDialog",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/confirm-dialog.tsx",
+      "line": 13
+    },
+    {
+      "name": "EmptyPage",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/empty-page.tsx",
+      "line": 5
+    },
+    {
+      "name": "Modal",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/modal.tsx",
+      "line": 14
+    },
+    {
+      "name": "NavigationProgress",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/navigation-progress.tsx",
+      "line": 215
+    },
+    {
+      "name": "PageLoading",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/page-loading.tsx",
+      "line": 6
+    },
+    {
+      "name": "PageWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/page-wrapper.tsx",
+      "line": 14
+    },
+    {
+      "name": "Pagination",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/pagination.tsx",
+      "line": 57
+    },
+    {
+      "name": "ProductCard",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/product-card.tsx",
+      "line": 25
+    },
+    {
+      "name": "Table",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 65
+    },
+    {
+      "name": "TableHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 89
+    },
+    {
+      "name": "TableBody",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 93
+    },
+    {
+      "name": "TableFooter",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 97
+    },
+    {
+      "name": "TableRow",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 106
+    },
+    {
+      "name": "TableHead",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 112
+    },
+    {
+      "name": "TableCell",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/table.tsx",
+      "line": 117
+    },
+    {
+      "name": "ToastType",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/toast.tsx",
+      "line": 5
+    },
+    {
+      "name": "showToast",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/toast.tsx",
+      "line": 27
+    },
+    {
+      "name": "showSuccessToast",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/toast.tsx",
+      "line": 37
+    },
+    {
+      "name": "showErrorToast",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/toast.tsx",
+      "line": 41
+    },
+    {
+      "name": "showWarningToast",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/toast.tsx",
+      "line": 45
+    },
+    {
+      "name": "showInfoToast",
+      "kind": "export",
+      "exported": true,
+      "file": "components/ui/toast.tsx",
+      "line": 49
+    },
+    {
+      "name": "onRouterTransitionStart",
+      "kind": "export",
+      "exported": true,
+      "file": "instrumentation-client.ts",
+      "line": 25
+    },
+    {
+      "name": "register",
+      "kind": "export",
+      "exported": true,
+      "file": "instrumentation.ts",
+      "line": 3
+    },
+    {
+      "name": "onRequestError",
+      "kind": "export",
+      "exported": true,
+      "file": "instrumentation.ts",
+      "line": 13
+    },
+    {
+      "name": "fetchAdminDashboard",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 21
+    },
+    {
+      "name": "fetchAdminProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 26
+    },
+    {
+      "name": "fetchAdminProductFormData",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 35
+    },
+    {
+      "name": "fetchAdminProduct",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 40
+    },
+    {
+      "name": "createAdminProduct",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 45
+    },
+    {
+      "name": "discardAdminTempUpload",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 50
+    },
+    {
+      "name": "getAdminProductUploadUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 57
+    },
+    {
+      "name": "updateAdminProduct",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 61
+    },
+    {
+      "name": "deleteAdminProduct",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 72
+    },
+    {
+      "name": "deleteAdminProductImage",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 77
+    },
+    {
+      "name": "deleteAdminProductFile",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 84
+    },
+    {
+      "name": "importAdminProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 91
+    },
+    {
+      "name": "fetchAdminCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 98
+    },
+    {
+      "name": "fetchAdminCategoryFormData",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 105
+    },
+    {
+      "name": "fetchAdminCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 110
+    },
+    {
+      "name": "createAdminCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 115
+    },
+    {
+      "name": "updateAdminCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 120
+    },
+    {
+      "name": "deleteAdminCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 131
+    },
+    {
+      "name": "fetchAdminTags",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 136
+    },
+    {
+      "name": "createAdminTag",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 143
+    },
+    {
+      "name": "deleteAdminTag",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 151
+    },
+    {
+      "name": "fetchAdminAttributes",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 156
+    },
+    {
+      "name": "createAdminAttribute",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 163
+    },
+    {
+      "name": "updateAdminAttribute",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 174
+    },
+    {
+      "name": "deleteAdminAttribute",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 185
+    },
+    {
+      "name": "fetchAdminReviews",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 190
+    },
+    {
+      "name": "approveAdminReview",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 197
+    },
+    {
+      "name": "updateAdminReview",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 202
+    },
+    {
+      "name": "deleteAdminReview",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 213
+    },
+    {
+      "name": "fetchAdminReviewReplies",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 218
+    },
+    {
+      "name": "createAdminReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 228
+    },
+    {
+      "name": "approveAdminReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 239
+    },
+    {
+      "name": "updateAdminReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 246
+    },
+    {
+      "name": "deleteAdminReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 254
+    },
+    {
+      "name": "fetchAdminUsers",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 259
+    },
+    {
+      "name": "fetchAdminSubmitOrders",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 268
+    },
+    {
+      "name": "fetchAdminSubmitOrder",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 275
+    },
+    {
+      "name": "fetchAdminContactMessages",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/admin-api.ts",
+      "line": 280
+    },
+    {
+      "name": "ApiEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/api-client.ts",
+      "line": 3
+    },
+    {
+      "name": "ApiError",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/api-client.ts",
+      "line": 12
+    },
+    {
+      "name": "apiFetch",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/api-client.ts",
+      "line": 74
+    },
+    {
+      "name": "getApiBaseUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/api-client.ts",
+      "line": 120
+    },
+    {
+      "name": "prepareCsrfForUpload",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/api-client.ts",
+      "line": 128
+    },
+    {
+      "name": "AuthProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth-context.tsx",
+      "line": 26
+    },
+    {
+      "name": "useAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth-context.tsx",
+      "line": 82
+    },
+    {
+      "name": "AuthUser",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth.ts",
+      "line": 4
+    },
+    {
+      "name": "getUser",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth.ts",
+      "line": 11
+    },
+    {
+      "name": "logout",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth.ts",
+      "line": 26
+    },
+    {
+      "name": "loginRedirect",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth.ts",
+      "line": 52
+    },
+    {
+      "name": "registerRedirect",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/auth.ts",
+      "line": 63
+    },
+    {
+      "name": "fetchCart",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/cart-api.ts",
+      "line": 4
+    },
+    {
+      "name": "addToCart",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/cart-api.ts",
+      "line": 9
+    },
+    {
+      "name": "updateCartItem",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/cart-api.ts",
+      "line": 20
+    },
+    {
+      "name": "removeFromCart",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/cart-api.ts",
+      "line": 31
+    },
+    {
+      "name": "CartProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/cart-context.tsx",
+      "line": 22
+    },
+    {
+      "name": "useCart",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/cart-context.tsx",
+      "line": 55
+    },
+    {
+      "name": "CheckoutAccountAction",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/checkout-api.ts",
+      "line": 4
+    },
+    {
+      "name": "fetchCheckout",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/checkout-api.ts",
+      "line": 6
+    },
+    {
+      "name": "checkoutAccountRedirect",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/checkout-api.ts",
+      "line": 11
+    },
+    {
+      "name": "initiateCheckoutPayment",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/checkout-api.ts",
+      "line": 32
+    },
+    {
+      "name": "verifyCheckoutPayment",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/checkout-api.ts",
+      "line": 39
+    },
+    {
+      "name": "repayOrder",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/checkout-api.ts",
+      "line": 47
+    },
+    {
+      "name": "formatDate",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/formatters.ts",
+      "line": 1
+    },
+    {
+      "name": "formatDateTime",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/formatters.ts",
+      "line": 9
+    },
+    {
+      "name": "formatPrice",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/formatters.ts",
+      "line": 14
+    },
+    {
+      "name": "formatAdminDate",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/formatters.ts",
+      "line": 19
+    },
+    {
+      "name": "getPaginationRange",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/pagination.ts",
+      "line": 1
+    },
+    {
+      "name": "fetchProductWithAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/product-api.ts",
+      "line": 4
+    },
+    {
+      "name": "unwrapImages",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/product-images.ts",
+      "line": 27
+    },
+    {
+      "name": "getProductGalleryImages",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/product-images.ts",
+      "line": 50
+    },
+    {
+      "name": "sanitizeHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/sanitize-html.ts",
+      "line": 134
+    },
+    {
+      "name": "getSiteUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 23
+    },
+    {
+      "name": "organizationId",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 42
+    },
+    {
+      "name": "websiteId",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 46
+    },
+    {
+      "name": "absoluteUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 54
+    },
+    {
+      "name": "publicAssetUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 68
+    },
+    {
+      "name": "createOrganizationSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 107
+    },
+    {
+      "name": "createWebsiteSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 171
+    },
+    {
+      "name": "createBreadcrumbSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 200
+    },
+    {
+      "name": "createProductSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 222
+    },
+    {
+      "name": "createCollectionPageSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/seo.ts",
+      "line": 384
+    },
+    {
+      "name": "ServerApiError",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/server-api.ts",
+      "line": 4
+    },
+    {
+      "name": "serverApiFetch",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/server-api.ts",
+      "line": 17
+    },
+    {
+      "name": "submitContactUs",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 4
+    },
+    {
+      "name": "submitSubmitOrder",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 17
+    },
+    {
+      "name": "submitReview",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 24
+    },
+    {
+      "name": "submitReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 31
+    },
+    {
+      "name": "updateReview",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 38
+    },
+    {
+      "name": "updateReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 45
+    },
+    {
+      "name": "clientFetchProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-client-api.ts",
+      "line": 53
+    },
+    {
+      "name": "fetchProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 12
+    },
+    {
+      "name": "fetchHomeProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 25
+    },
+    {
+      "name": "fetchPopularCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 30
+    },
+    {
+      "name": "fetchTopLevelCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 35
+    },
+    {
+      "name": "fetchProduct",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 40
+    },
+    {
+      "name": "fetchProductReviews",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 47
+    },
+    {
+      "name": "fetchCategoriesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 56
+    },
+    {
+      "name": "fetchCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 62
+    },
+    {
+      "name": "fetchTagProducts",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 69
+    },
+    {
+      "name": "fetchStoreFilters",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/storefront-server-api.ts",
+      "line": 77
+    },
+    {
+      "name": "ProductImage",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 1
+    },
+    {
+      "name": "CategorySummary",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 7
+    },
+    {
+      "name": "TagSummary",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 36
+    },
+    {
+      "name": "ProductCard",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 44
+    },
+    {
+      "name": "ProductDetail",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 61
+    },
+    {
+      "name": "PaginationMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 91
+    },
+    {
+      "name": "ReviewItem",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 98
+    },
+    {
+      "name": "CartItem",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 112
+    },
+    {
+      "name": "CartSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 117
+    },
+    {
+      "name": "CheckoutStep",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 124
+    },
+    {
+      "name": "CheckoutState",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 126
+    },
+    {
+      "name": "VerifyPaymentResult",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 130
+    },
+    {
+      "name": "DashboardStats",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 145
+    },
+    {
+      "name": "DashboardSummary",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 153
+    },
+    {
+      "name": "OrderSummary",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 158
+    },
+    {
+      "name": "OrderDetail",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 171
+    },
+    {
+      "name": "UserProfile",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 190
+    },
+    {
+      "name": "AvatarItem",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 200
+    },
+    {
+      "name": "TicketItem",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 210
+    },
+    {
+      "name": "Paginated",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 237
+    },
+    {
+      "name": "PaginatedEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 242
+    },
+    {
+      "name": "AdminDashboardStats",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 250
+    },
+    {
+      "name": "AdminProduct",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 258
+    },
+    {
+      "name": "AdminProductFormData",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 268
+    },
+    {
+      "name": "ChunkUploadedFile",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 275
+    },
+    {
+      "name": "AdminReview",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 282
+    },
+    {
+      "name": "AdminReviewReply",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 296
+    },
+    {
+      "name": "AdminUser",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 306
+    },
+    {
+      "name": "AdminSubmitOrder",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 316
+    },
+    {
+      "name": "AdminContactMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 328
+    },
+    {
+      "name": "AdminAttribute",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/types.ts",
+      "line": 339
+    },
+    {
+      "name": "useDebounce",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/use-debounce.ts",
+      "line": 5
+    },
+    {
+      "name": "ToastMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/use-toast-message.ts",
+      "line": 11
+    },
+    {
+      "name": "useToastMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/use-toast-message.ts",
+      "line": 17
+    },
+    {
+      "name": "useToastState",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/use-toast-message.ts",
+      "line": 43
+    },
+    {
+      "name": "useZoomable",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/use-zoomable.ts",
+      "line": 13
+    },
+    {
+      "name": "fetchDashboard",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 12
+    },
+    {
+      "name": "fetchOrders",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 17
+    },
+    {
+      "name": "fetchOrder",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 22
+    },
+    {
+      "name": "fetchProfile",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 27
+    },
+    {
+      "name": "updateProfile",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 32
+    },
+    {
+      "name": "fetchAvatars",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 49
+    },
+    {
+      "name": "createAvatar",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 58
+    },
+    {
+      "name": "fetchTickets",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 70
+    },
+    {
+      "name": "fetchTicket",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 75
+    },
+    {
+      "name": "createTicket",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 80
+    },
+    {
+      "name": "updateTicket",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 88
+    },
+    {
+      "name": "deleteTicket",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 99
+    },
+    {
+      "name": "respondToTicket",
+      "kind": "export",
+      "exported": true,
+      "file": "lib/user-api.ts",
+      "line": 104
+    },
+    {
+      "name": "proxy",
+      "kind": "export",
+      "exported": true,
+      "file": "proxy.ts",
+      "line": 11
+    },
+    {
+      "name": "config",
+      "kind": "export",
+      "exported": true,
+      "file": "proxy.ts",
+      "line": 15
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "peer": "shop-3d-api",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "sso-core",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "assets-3d-models",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "shared-sdk",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "i18n-engine",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ui-ux",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "direction": "bidirectional_contract_peer"
+    }
+  ]
+}

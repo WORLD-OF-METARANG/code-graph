@@ -1,0 +1,1370 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T07:00:00Z",
+  "repo_id": "REPO-016",
+  "operational_alias_id": "REPO-016",
+  "repo_slug": "faqhub-web",
+  "full_name": "WORLD-OF-METARANG/faqhub-web",
+  "baseline_commit_sha": "1f6465a870198f54b0d421998d09656f7f2a7933",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-3-Experience-Edge",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 149,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 104,
+    "source_and_workflow_loc": 17349,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 17349,
+    "total_exported_symbols": 181
+  },
+  "entrypoints": [
+    "next.config.ts",
+    "src/app/layout.tsx",
+    "src/app/page.tsx",
+    "src/app/questions/[slug]/page.tsx",
+    "src/app/categories/[slug]/page.tsx",
+    "src/app/tags/[slug]/page.tsx",
+    "src/app/authors/[username]/page.tsx",
+    "src/app/activities/page.tsx",
+    "src/app/profile/page.tsx",
+    "src/app/api/auth/session/route.ts",
+    "src/app/sentry-test/page.tsx",
+    "src/contexts/AuthContext.tsx",
+    "src/services/api.ts",
+    "src/lib/serverAuth.ts",
+    "src/lib/sanitize.ts",
+    "src/lib/schema.ts",
+    "src/components/layout/AppLayout.tsx",
+    "src/components/ui/SanitizedContent.tsx",
+    "Dockerfile"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@ckeditor/ckeditor5-react": "^12.0.0",
+      "@sentry/nextjs": "^10.71.0",
+      "ckeditor5": "49.0.0",
+      "clsx": "^2.1.1",
+      "lucide-react": "^0.468.0",
+      "next": "15.5.27",
+      "react": "19.1.0",
+      "react-dom": "19.1.0",
+      "sweetalert2": "^11.23.0",
+      "swiper": "^14.2.0",
+      "typescript": "^5",
+      "xss": "^1.0.15"
+    },
+    "dev": {
+      "@eslint/eslintrc": "^3",
+      "@types/node": "^20",
+      "@types/react": "^19",
+      "@types/react-dom": "^19",
+      "autoprefixer": "^10.4.20",
+      "eslint": "^9",
+      "eslint-config-next": "15.5.27",
+      "postcss": "^8.5.29",
+      "tailwindcss": "^3.4.17"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "AboutList",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/about/components/list.tsx",
+      "line": 188
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/about/page.tsx",
+      "line": 7
+    },
+    {
+      "name": "AboutPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/about/page.tsx",
+      "line": 42
+    },
+    {
+      "name": "ActivityPageContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/activities/ActivityPageContent.tsx",
+      "line": 32
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/activities/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/activities/page.tsx",
+      "line": 15
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/activities/page.tsx",
+      "line": 17
+    },
+    {
+      "name": "ActivityPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/activities/page.tsx",
+      "line": 47
+    },
+    {
+      "name": "POST",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/auth/session/route.ts",
+      "line": 11
+    },
+    {
+      "name": "DELETE",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/auth/session/route.ts",
+      "line": 43
+    },
+    {
+      "name": "AuthorsPageContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/AuthorsPageContent.tsx",
+      "line": 21
+    },
+    {
+      "name": "AuthorDetailPageContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/[username]/AuthorDetailPageContent.tsx",
+      "line": 40
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/[username]/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "AuthorDetailPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/[username]/page.tsx",
+      "line": 95
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/page.tsx",
+      "line": 11
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/page.tsx",
+      "line": 43
+    },
+    {
+      "name": "AuthorsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/authors/page.tsx",
+      "line": 49
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/[slug]/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/[slug]/page.tsx",
+      "line": 16
+    },
+    {
+      "name": "CategoryPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/[slug]/page.tsx",
+      "line": 46
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/page.tsx",
+      "line": 11
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/page.tsx",
+      "line": 35
+    },
+    {
+      "name": "CategoriesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/categories/page.tsx",
+      "line": 42
+    },
+    {
+      "name": "ContactPageContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/contact/ContactPageContent.tsx",
+      "line": 5
+    },
+    {
+      "name": "ContactForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/contact/components/form.tsx",
+      "line": 6
+    },
+    {
+      "name": "ContactSocial",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/contact/components/social.tsx",
+      "line": 3
+    },
+    {
+      "name": "CitizensLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/contact/layout.tsx",
+      "line": 1
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/contact/page.tsx",
+      "line": 5
+    },
+    {
+      "name": "ContactPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/contact/page.tsx",
+      "line": 42
+    },
+    {
+      "name": "GlobalError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/global-error.tsx",
+      "line": 7
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/layout.tsx",
+      "line": 13
+    },
+    {
+      "name": "RootLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/layout.tsx",
+      "line": 19
+    },
+    {
+      "name": "NotFound",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/not-found.tsx",
+      "line": 6
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/page.tsx",
+      "line": 6
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/page.tsx",
+      "line": 7
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "HomePage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/page.tsx",
+      "line": 32
+    },
+    {
+      "name": "ProfilePage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/profile/page.tsx",
+      "line": 45
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/questions/[slug]/page.tsx",
+      "line": 48
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/questions/[slug]/page.tsx",
+      "line": 50
+    },
+    {
+      "name": "QuestionDetailsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/questions/[slug]/page.tsx",
+      "line": 95
+    },
+    {
+      "name": "robots",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/robots.ts",
+      "line": 4
+    },
+    {
+      "name": "SentryTestContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/sentry-test/SentryTestContent.tsx",
+      "line": 11
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/sentry-test/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "SentryTestPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/sentry-test/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/sitemap.ts",
+      "line": 5
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/sitemap.ts",
+      "line": 6
+    },
+    {
+      "name": "sitemap",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/sitemap.ts",
+      "line": 51
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/[slug]/page.tsx",
+      "line": 11
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/[slug]/page.tsx",
+      "line": 14
+    },
+    {
+      "name": "TagPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/[slug]/page.tsx",
+      "line": 56
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/page.tsx",
+      "line": 12
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/page.tsx",
+      "line": 15
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/page.tsx",
+      "line": 36
+    },
+    {
+      "name": "TagsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/tags/page.tsx",
+      "line": 125
+    },
+    {
+      "name": "ActiveUsersSlider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ActiveUsersSlider.tsx",
+      "line": 14
+    },
+    {
+      "name": "AuthDialog",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/AuthDialog.tsx",
+      "line": 12
+    },
+    {
+      "name": "AuthorStatType",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/AuthorCard.tsx",
+      "line": 8
+    },
+    {
+      "name": "AuthorCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/AuthorCard.tsx",
+      "line": 17
+    },
+    {
+      "name": "CategoryContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/CategoryContent.tsx",
+      "line": 44
+    },
+    {
+      "name": "ContentArea",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ContentArea.tsx",
+      "line": 23
+    },
+    {
+      "name": "FilterQuestion",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/FilterQuestion.tsx",
+      "line": 17
+    },
+    {
+      "name": "HomeContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/HomeContent.tsx",
+      "line": 33
+    },
+    {
+      "name": "HomeSidebar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/HomeSidebar.tsx",
+      "line": 16
+    },
+    {
+      "name": "JsonLd",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/JsonLd.tsx",
+      "line": 3
+    },
+    {
+      "name": "NavigationProgress",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/NavigationProgress.tsx",
+      "line": 6
+    },
+    {
+      "name": "OptimizedHeroImage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/OptimizedHeroImage.tsx",
+      "line": 12
+    },
+    {
+      "name": "PaginationHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/PaginationHandler.tsx",
+      "line": 12
+    },
+    {
+      "name": "PopularCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/PopularCategories.tsx",
+      "line": 16
+    },
+    {
+      "name": "QuestionCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/QuestionCard.tsx",
+      "line": 18
+    },
+    {
+      "name": "QuestionDetailsContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/QuestionDetailsContent.tsx",
+      "line": 53
+    },
+    {
+      "name": "QuestionListCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/QuestionListCard.tsx",
+      "line": 12
+    },
+    {
+      "name": "QuestionModal",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/QuestionModal.tsx",
+      "line": 33
+    },
+    {
+      "name": "SearchComponent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/SearchComponent.tsx",
+      "line": 26
+    },
+    {
+      "name": "StatsCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/StatsCard.tsx",
+      "line": 15
+    },
+    {
+      "name": "TagContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/TagContent.tsx",
+      "line": 21
+    },
+    {
+      "name": "UserCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/UserCard.tsx",
+      "line": 15
+    },
+    {
+      "name": "AppLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/AppLayout.tsx",
+      "line": 11
+    },
+    {
+      "name": "Footer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/Footer.tsx",
+      "line": 11
+    },
+    {
+      "name": "Header",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/Header.tsx",
+      "line": 16
+    },
+    {
+      "name": "Sidebar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/layout/Sidebar.tsx",
+      "line": 42
+    },
+    {
+      "name": "AnswersSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/question/AnswersSection.tsx",
+      "line": 25
+    },
+    {
+      "name": "CommentsSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/question/CommentsSection.tsx",
+      "line": 26
+    },
+    {
+      "name": "QuestionContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/question/QuestionContent.tsx",
+      "line": 25
+    },
+    {
+      "name": "AvatarSvg",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/AvatarSvg.tsx",
+      "line": 10
+    },
+    {
+      "name": "BaseAlert",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseAlert.tsx",
+      "line": 13
+    },
+    {
+      "name": "BaseAvatar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseAvatar.tsx",
+      "line": 19
+    },
+    {
+      "name": "BaseBadge",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseBadge.tsx",
+      "line": 12
+    },
+    {
+      "name": "BaseButton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseButton.tsx",
+      "line": 14
+    },
+    {
+      "name": "BaseCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseCard.tsx",
+      "line": 13
+    },
+    {
+      "name": "BaseEditor",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseEditor.tsx",
+      "line": 62
+    },
+    {
+      "name": "BaseInput",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseInput.tsx",
+      "line": 15
+    },
+    {
+      "name": "BaseModal",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseModal.tsx",
+      "line": 20
+    },
+    {
+      "name": "BasePagination",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BasePagination.tsx",
+      "line": 15
+    },
+    {
+      "name": "BaseSelect",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/BaseSelect.tsx",
+      "line": 30
+    },
+    {
+      "name": "ProgressBar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/ProgressBar.tsx",
+      "line": 10
+    },
+    {
+      "name": "SanitizedContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/SanitizedContent.tsx",
+      "line": 15
+    },
+    {
+      "name": "VoteButtons",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/VoteButtons.tsx",
+      "line": 20
+    },
+    {
+      "name": "AuthProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/contexts/AuthContext.tsx",
+      "line": 30
+    },
+    {
+      "name": "useAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "src/contexts/AuthContext.tsx",
+      "line": 445
+    },
+    {
+      "name": "ProgressProvider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/contexts/ProgressContext.tsx",
+      "line": 20
+    },
+    {
+      "name": "useProgress",
+      "kind": "export",
+      "exported": true,
+      "file": "src/contexts/ProgressContext.tsx",
+      "line": 73
+    },
+    {
+      "name": "azarMehr",
+      "kind": "export",
+      "exported": true,
+      "file": "src/fonts/localFonts.js",
+      "line": 5
+    },
+    {
+      "name": "rokh",
+      "kind": "export",
+      "exported": true,
+      "file": "src/fonts/localFonts.js",
+      "line": 20
+    },
+    {
+      "name": "useAnswers",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useAnswers.ts",
+      "line": 4
+    },
+    {
+      "name": "useCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useCategories.ts",
+      "line": 13
+    },
+    {
+      "name": "useComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useComments.ts",
+      "line": 5
+    },
+    {
+      "name": "useQuestionDetails",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useQuestionDetails.ts",
+      "line": 10
+    },
+    {
+      "name": "useQuestions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useQuestions.ts",
+      "line": 57
+    },
+    {
+      "name": "useRouterProgress",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useRouterProgress.ts",
+      "line": 12
+    },
+    {
+      "name": "useSweetAlert",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useSweetAlert.ts",
+      "line": 11
+    },
+    {
+      "name": "useTags",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useTags.ts",
+      "line": 22
+    },
+    {
+      "name": "useUsers",
+      "kind": "export",
+      "exported": true,
+      "file": "src/hooks/useUsers.ts",
+      "line": 11
+    },
+    {
+      "name": "onRouterTransitionStart",
+      "kind": "export",
+      "exported": true,
+      "file": "src/instrumentation-client.ts",
+      "line": 17
+    },
+    {
+      "name": "register",
+      "kind": "export",
+      "exported": true,
+      "file": "src/instrumentation.ts",
+      "line": 3
+    },
+    {
+      "name": "onRequestError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/instrumentation.ts",
+      "line": 13
+    },
+    {
+      "name": "userAvatarSrc",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/avatar.ts",
+      "line": 22
+    },
+    {
+      "name": "resolveAvatarSrc",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/avatar.ts",
+      "line": 36
+    },
+    {
+      "name": "sanitizeHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 172
+    },
+    {
+      "name": "sanitizeContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 184
+    },
+    {
+      "name": "escapeHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 192
+    },
+    {
+      "name": "stripHtmlTags",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 213
+    },
+    {
+      "name": "decodeHtmlEntities",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 237
+    },
+    {
+      "name": "htmlToPlainText",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 270
+    },
+    {
+      "name": "sanitizeUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sanitize.ts",
+      "line": 281
+    },
+    {
+      "name": "SITE_URL",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 5
+    },
+    {
+      "name": "SITE_NAME",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 6
+    },
+    {
+      "name": "LOGO_URL",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 7
+    },
+    {
+      "name": "JsonLdNode",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 9
+    },
+    {
+      "name": "serializeJsonLd",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 25
+    },
+    {
+      "name": "absoluteUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 29
+    },
+    {
+      "name": "toIsoDate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 41
+    },
+    {
+      "name": "nonNegativeInt",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 54
+    },
+    {
+      "name": "schemaText",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 60
+    },
+    {
+      "name": "organizationSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 113
+    },
+    {
+      "name": "websiteSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 127
+    },
+    {
+      "name": "personNode",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 140
+    },
+    {
+      "name": "buildListItems",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 162
+    },
+    {
+      "name": "buildCollectionPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 183
+    },
+    {
+      "name": "QaPageComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 289
+    },
+    {
+      "name": "buildQaPageSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 295
+    },
+    {
+      "name": "buildProfilePageSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/schema.ts",
+      "line": 380
+    },
+    {
+      "name": "getSentryDsn",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sentry.shared.ts",
+      "line": 3
+    },
+    {
+      "name": "isSentryEnabled",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sentry.shared.ts",
+      "line": 7
+    },
+    {
+      "name": "getSentryEnvironment",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sentry.shared.ts",
+      "line": 11
+    },
+    {
+      "name": "getBaseSentryOptions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/sentry.shared.ts",
+      "line": 19
+    },
+    {
+      "name": "getServerAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/serverAuth.ts",
+      "line": 17
+    },
+    {
+      "name": "API_ERROR_MESSAGES",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/api.ts",
+      "line": 32
+    },
+    {
+      "name": "isAuthError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/api.ts",
+      "line": 210
+    },
+    {
+      "name": "apiService",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/api.ts",
+      "line": 1177
+    },
+    {
+      "name": "Question",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 3
+    },
+    {
+      "name": "User",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 54
+    },
+    {
+      "name": "Category",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 75
+    },
+    {
+      "name": "Tag",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 87
+    },
+    {
+      "name": "PaginatedResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 97
+    },
+    {
+      "name": "Answer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 113
+    },
+    {
+      "name": "Comment",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 145
+    },
+    {
+      "name": "DailyActivity",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 172
+    },
+    {
+      "name": "ActivityPeriod",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 192
+    },
+    {
+      "name": "ActivityLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 199
+    },
+    {
+      "name": "ActivityPagination",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 205
+    },
+    {
+      "name": "ActivityGroupedData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 213
+    },
+    {
+      "name": "ActivityApiResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 215
+    },
+    {
+      "name": "ApiResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 220
+    },
+    {
+      "name": "VoteData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 227
+    },
+    {
+      "name": "VoteChangedData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 235
+    },
+    {
+      "name": "AnswerCorrectnessData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 245
+    },
+    {
+      "name": "CommentData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 250
+    },
+    {
+      "name": "PaginationMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 261
+    },
+    {
+      "name": "CKEditorLoader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 269
+    },
+    {
+      "name": "CKEditorInstance",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 274
+    },
+    {
+      "name": "CKEditorUploadAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 284
+    },
+    {
+      "name": "CKEditorEvent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 288
+    },
+    {
+      "name": "ApiParams",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 294
+    },
+    {
+      "name": "VoteResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 305
+    },
+    {
+      "name": "ApiError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 311
+    },
+    {
+      "name": "QuestionActionResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/services/types.ts",
+      "line": 321
+    },
+    {
+      "name": "AuthUser",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/auth.ts",
+      "line": 1
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "peer": "faqhub-api",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "sso-core",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "shared-sdk",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "i18n-engine",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ui-ux",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "direction": "bidirectional_contract_peer"
+    }
+  ]
+}

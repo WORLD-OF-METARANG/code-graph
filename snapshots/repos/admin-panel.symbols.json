@@ -1,0 +1,3735 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T07:00:00Z",
+  "repo_id": "REPO-021",
+  "operational_alias_id": "REPO-021",
+  "repo_slug": "admin-panel",
+  "full_name": "WORLD-OF-METARANG/admin-panel",
+  "baseline_commit_sha": "3392406d7161df69d310f8b34976adf549310580",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 91
+  },
+  "metrics": {
+    "total_repository_files": 881,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 631,
+    "source_and_workflow_loc": 67755,
+    "test_files": 148,
+    "test_cases": 1865,
+    "test_loc": 44786,
+    "total_code_loc": 112541,
+    "total_exported_symbols": 513
+  },
+  "entrypoints": [
+    "artisan",
+    "composer.json",
+    "package.json",
+    "vite.config.js",
+    "bootstrap/app.php",
+    "routes/api.php",
+    "routes/web.php",
+    "app/Http/Middleware/EnsureAdminSanctumAuth.php",
+    "app/Http/Middleware/SecurityHeaders.php",
+    "app/Http/Middleware/CaptureContentChanges.php",
+    "resources/views/app.blade.php",
+    "resources/js/app.js",
+    "resources/js/router/index.js",
+    "resources/js/router/menuConfig.js",
+    "resources/js/utils/api.ts",
+    "resources/js/store/authStore.js",
+    "resources/js/store/themeStore.js",
+    "docs/content-webhooks.openapi.json",
+    "docker/php/Dockerfile"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@ckeditor/ckeditor5-vue": "^7.4.2",
+      "@primeuix/themes": "^1.2.5",
+      "@tailwindcss/postcss": "^4.1.16",
+      "autoprefixer": "^10.4.21",
+      "axios": "^1.21.0",
+      "ckeditor5": "47.6.2",
+      "dompurify": "^3.4.17",
+      "flatpickr": "^4.6.13",
+      "jquery": "^3.7.1",
+      "persian-date": "^1.1.0",
+      "persian-datepicker": "^1.2.0",
+      "pinia": "^3.0.4",
+      "primevue": "^4.4.1",
+      "resumablejs": "^1.1.0",
+      "select2": "4.1.0-rc.0",
+      "simple-line-icons": "^2.5.1",
+      "sweetalert2": "^11.26.3",
+      "tailwindcss": "^4.1.16",
+      "vue": "^3.5.44",
+      "vue-flatpickr-component": "^12.0.0",
+      "vue-router": "^4.6.3",
+      "composer:php": "^8.4",
+      "composer:guzzlehttp/guzzle": "^7.8",
+      "composer:kavenegar/laravel": "^1.3",
+      "composer:laravel/framework": "^13.0",
+      "composer:laravel/sanctum": "^4.3",
+      "composer:laravel/tinker": "^3.0",
+      "composer:laravel/ui": "^4.6.3",
+      "composer:league/flysystem-ftp": "3.0",
+      "composer:maatwebsite/excel": "^3.1.70",
+      "composer:morilog/jalali": "3.*",
+      "composer:pion/laravel-chunk-upload": "^1.6",
+      "composer:predis/predis": "^2.2",
+      "composer:psr/simple-cache": "^3.0",
+      "composer:sadegh19b/laravel-persian-validation": "^2.0",
+      "composer:sentry/sentry-laravel": "^4.27",
+      "composer:spatie/laravel-activitylog": "^4.12",
+      "composer:spatie/laravel-permission": "^6.25"
+    },
+    "dev": {
+      "@popperjs/core": "^2.11.6",
+      "@vitejs/plugin-vue": "^6.0.6",
+      "baseline-browser-mapping": "^2.11.0",
+      "laravel-vite-plugin": "^3.1.0",
+      "lodash": "^4.18.1",
+      "postcss": "^8.5.26",
+      "sass": "^1.56.1",
+      "vite": "^8.3.5",
+      "composer:brianium/paratest": "^7.20",
+      "composer:fakerphp/faker": "^1.23",
+      "composer:laravel/pint": "^1.24",
+      "composer:laravel/sail": "^1.65",
+      "composer:mockery/mockery": "^1.6",
+      "composer:nunomaduro/collision": "^8.9",
+      "composer:phpunit/phpunit": "^12.0",
+      "composer:spatie/laravel-ignition": "^2.12"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "TestSentryCommand",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Console/Commands/TestSentryCommand.php",
+      "line": 18
+    },
+    {
+      "name": "PaymentsExport",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Exports/PaymentsExport.php",
+      "line": 12
+    },
+    {
+      "name": "ActivityLogController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/ActivityLogController.php",
+      "line": 16
+    },
+    {
+      "name": "AdminsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AdminsController.php",
+      "line": 20
+    },
+    {
+      "name": "BankAccountController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/BankAccountController.php",
+      "line": 12
+    },
+    {
+      "name": "BulkMessageController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/BulkMessageController.php",
+      "line": 15
+    },
+    {
+      "name": "CalendarController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CalendarController.php",
+      "line": 15
+    },
+    {
+      "name": "ChallengeQuestionsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/ChallengeQuestionsController.php",
+      "line": 17
+    },
+    {
+      "name": "ConnectedWalletController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/ConnectedWalletController.php",
+      "line": 11
+    },
+    {
+      "name": "DashboardController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 15
+    },
+    {
+      "name": "DepositController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DepositController.php",
+      "line": 12
+    },
+    {
+      "name": "DynastyMessagesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DynastyMessagesController.php",
+      "line": 11
+    },
+    {
+      "name": "DynastyPermissionsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DynastyPermissionsController.php",
+      "line": 10
+    },
+    {
+      "name": "DynastyPrizesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DynastyPrizesController.php",
+      "line": 14
+    },
+    {
+      "name": "FeatureLimitsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/FeatureLimitsController.php",
+      "line": 12
+    },
+    {
+      "name": "FeaturePricingLimitsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/FeaturePricingLimitsController.php",
+      "line": 14
+    },
+    {
+      "name": "IsicCodeController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/IsicCodeController.php",
+      "line": 19
+    },
+    {
+      "name": "KycController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/KycController.php",
+      "line": 15
+    },
+    {
+      "name": "KycVideoTextController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/KycVideoTextController.php",
+      "line": 13
+    },
+    {
+      "name": "LandsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LandsController.php",
+      "line": 15
+    },
+    {
+      "name": "LevelGemController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LevelGemController.php",
+      "line": 16
+    },
+    {
+      "name": "LevelGeneralInfoController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LevelGeneralInfoController.php",
+      "line": 16
+    },
+    {
+      "name": "LevelGiftController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LevelGiftController.php",
+      "line": 16
+    },
+    {
+      "name": "LevelLicenseController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LevelLicenseController.php",
+      "line": 13
+    },
+    {
+      "name": "LevelPrizeController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LevelPrizeController.php",
+      "line": 13
+    },
+    {
+      "name": "LevelsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/LevelsController.php",
+      "line": 17
+    },
+    {
+      "name": "MapsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/MapsController.php",
+      "line": 15
+    },
+    {
+      "name": "OptionsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/OptionsController.php",
+      "line": 12
+    },
+    {
+      "name": "PricesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/PricesController.php",
+      "line": 10
+    },
+    {
+      "name": "PricingController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/PricingController.php",
+      "line": 10
+    },
+    {
+      "name": "ProfileController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/ProfileController.php",
+      "line": 19
+    },
+    {
+      "name": "ProfileDetailsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/ProfileDetailsController.php",
+      "line": 10
+    },
+    {
+      "name": "RegistrationInfoController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/RegistrationInfoController.php",
+      "line": 11
+    },
+    {
+      "name": "ReportController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/ReportController.php",
+      "line": 13
+    },
+    {
+      "name": "SitemapController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/SitemapController.php",
+      "line": 13
+    },
+    {
+      "name": "SoldController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/SoldController.php",
+      "line": 10
+    },
+    {
+      "name": "SystemVariablesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/SystemVariablesController.php",
+      "line": 16
+    },
+    {
+      "name": "TicketsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TicketsController.php",
+      "line": 13
+    },
+    {
+      "name": "TradedController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TradedController.php",
+      "line": 10
+    },
+    {
+      "name": "UserLevelsController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserLevelsController.php",
+      "line": 14
+    },
+    {
+      "name": "AutoTranslationController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/Translations/AutoTranslationController.php",
+      "line": 14
+    },
+    {
+      "name": "FieldController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/Translations/FieldController.php",
+      "line": 18
+    },
+    {
+      "name": "ModalController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/Translations/ModalController.php",
+      "line": 15
+    },
+    {
+      "name": "TabController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/Translations/TabController.php",
+      "line": 16
+    },
+    {
+      "name": "TranslationController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/V1/Translations/TranslationController.php",
+      "line": 16
+    },
+    {
+      "name": "VariablesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VariablesController.php",
+      "line": 11
+    },
+    {
+      "name": "VerificationController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VerificationController.php",
+      "line": 13
+    },
+    {
+      "name": "VersionController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VersionController.php",
+      "line": 14
+    },
+    {
+      "name": "VideoCategoriesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VideoCategoriesController.php",
+      "line": 15
+    },
+    {
+      "name": "VideoSubCategoriesController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VideoSubCategoriesController.php",
+      "line": 15
+    },
+    {
+      "name": "VideoUploadController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VideoUploadController.php",
+      "line": 12
+    },
+    {
+      "name": "VideosController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/VideosController.php",
+      "line": 17
+    },
+    {
+      "name": "WalletController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/WalletController.php",
+      "line": 12
+    },
+    {
+      "name": "WithdrawController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/WithdrawController.php",
+      "line": 8
+    },
+    {
+      "name": "AdminTabSessionController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/AdminTabSessionController.php",
+      "line": 11
+    },
+    {
+      "name": "ConfirmPasswordController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/ConfirmPasswordController.php",
+      "line": 8
+    },
+    {
+      "name": "ForgotPasswordController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/ForgotPasswordController.php",
+      "line": 11
+    },
+    {
+      "name": "LoginController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/LoginController.php",
+      "line": 20
+    },
+    {
+      "name": "RegisterController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/RegisterController.php",
+      "line": 11
+    },
+    {
+      "name": "ResetPasswordController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/ResetPasswordController.php",
+      "line": 12
+    },
+    {
+      "name": "VerificationController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Auth/VerificationController.php",
+      "line": 8
+    },
+    {
+      "name": "Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Controller.php",
+      "line": 9
+    },
+    {
+      "name": "FileUploadController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/FileUploadController.php",
+      "line": 13
+    },
+    {
+      "name": "UploadVideoController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/UploadVideoController.php",
+      "line": 9
+    },
+    {
+      "name": "CaptureContentChanges",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/CaptureContentChanges.php",
+      "line": 10
+    },
+    {
+      "name": "EnsureActiveAdminTab",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/EnsureActiveAdminTab.php",
+      "line": 11
+    },
+    {
+      "name": "EnsureAdminSanctumAuth",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/EnsureAdminSanctumAuth.php",
+      "line": 10
+    },
+    {
+      "name": "RequirePhoneVerification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/RequirePhoneVerification.php",
+      "line": 10
+    },
+    {
+      "name": "SecurityHeaders",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/SecurityHeaders.php",
+      "line": 9
+    },
+    {
+      "name": "SendBulkMessageRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/BulkMessage/SendBulkMessageRequest.php",
+      "line": 8
+    },
+    {
+      "name": "StoreCalendarRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Calendar/StoreCalendarRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateCalendarRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Calendar/UpdateCalendarRequest.php",
+      "line": 8
+    },
+    {
+      "name": "ImportChallengeQuestionsRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Challenge/ImportChallengeQuestionsRequest.php",
+      "line": 7
+    },
+    {
+      "name": "ChangePasswordRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/ChangePasswordRequest.php",
+      "line": 8
+    },
+    {
+      "name": "StoreDynastyPrizeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Dynasty/StoreDynastyPrizeRequest.php",
+      "line": 8
+    },
+    {
+      "name": "UpdateDynastyPrizeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Dynasty/UpdateDynastyPrizeRequest.php",
+      "line": 7
+    },
+    {
+      "name": "ImportIsicCodeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/IsicCode/ImportIsicCodeRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreIsicCodeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/IsicCode/StoreIsicCodeRequest.php",
+      "line": 7
+    },
+    {
+      "name": "ValidatesLevelFbxFile",
+      "kind": "trait",
+      "exported": true,
+      "file": "app/Http/Requests/Level/Concerns/ValidatesLevelFbxFile.php",
+      "line": 7
+    },
+    {
+      "name": "LevelGemRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/LevelGemRequest.php",
+      "line": 8
+    },
+    {
+      "name": "LevelGeneralInfoRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/LevelGeneralInfoRequest.php",
+      "line": 8
+    },
+    {
+      "name": "LevelGiftRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/LevelGiftRequest.php",
+      "line": 8
+    },
+    {
+      "name": "LevelLicenseRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/LevelLicenseRequest.php",
+      "line": 7
+    },
+    {
+      "name": "LevelPrizeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/LevelPrizeRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreLevelRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/StoreLevelRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateLevelRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Level/UpdateLevelRequest.php",
+      "line": 8
+    },
+    {
+      "name": "RequestPasswordChangeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Profile/RequestPasswordChangeRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateProfileInfoRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Profile/UpdateProfileInfoRequest.php",
+      "line": 8
+    },
+    {
+      "name": "VerifyPasswordChangeRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Profile/VerifyPasswordChangeRequest.php",
+      "line": 8
+    },
+    {
+      "name": "GenerateSitemapRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Sitemaps/GenerateSitemapRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UploadSitemapRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Sitemaps/UploadSitemapRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreFeatureLimitsRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/StoreFeatureLimitsRequest.php",
+      "line": 12
+    },
+    {
+      "name": "StoreSystemVariableRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/SystemVariable/StoreSystemVariableRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateSystemVariableRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/SystemVariable/UpdateSystemVariableRequest.php",
+      "line": 8
+    },
+    {
+      "name": "AutoTranslationRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/AutoTranslationRequest.php",
+      "line": 7
+    },
+    {
+      "name": "ImportTranslationRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/ImportTranslationRequest.php",
+      "line": 8
+    },
+    {
+      "name": "StoreFieldRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/StoreFieldRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreModalRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/StoreModalRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreTabRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/StoreTabRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreTranslationRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/StoreTranslationRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateFieldRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/UpdateFieldRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateModalRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/UpdateModalRequest.php",
+      "line": 8
+    },
+    {
+      "name": "UpdateTabRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Translations/UpdateTabRequest.php",
+      "line": 8
+    },
+    {
+      "name": "StoreVersionRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Version/StoreVersionRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreVideoCategoryRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Videos/StoreVideoCategoryRequest.php",
+      "line": 7
+    },
+    {
+      "name": "StoreVideoRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Videos/StoreVideoRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreVideoSubCategoryRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Videos/StoreVideoSubCategoryRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateVideoCategoryRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Videos/UpdateVideoCategoryRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateVideoRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Videos/UpdateVideoRequest.php",
+      "line": 7
+    },
+    {
+      "name": "UpdateVideoSubCategoryRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/Videos/UpdateVideoSubCategoryRequest.php",
+      "line": 7
+    },
+    {
+      "name": "AuthenticatedUserResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AuthenticatedUserResource.php",
+      "line": 8
+    },
+    {
+      "name": "BankAccountResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/BankAccountResource.php",
+      "line": 8
+    },
+    {
+      "name": "CalendarResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Calendar/CalendarResource.php",
+      "line": 9
+    },
+    {
+      "name": "AnswerResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Challenge/AnswerResource.php",
+      "line": 12
+    },
+    {
+      "name": "QuestionResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Challenge/QuestionResource.php",
+      "line": 12
+    },
+    {
+      "name": "ConnectedWalletResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/ConnectedWalletResource.php",
+      "line": 8
+    },
+    {
+      "name": "DashboardResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/DashboardResource.php",
+      "line": 8
+    },
+    {
+      "name": "DynastyPrizeResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Dynasty/DynastyPrizeResource.php",
+      "line": 12
+    },
+    {
+      "name": "IsicCodeResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/IsicCodeResource.php",
+      "line": 12
+    },
+    {
+      "name": "KycResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/KycResource.php",
+      "line": 8
+    },
+    {
+      "name": "KycVideoTextResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/KycVideoTextResource.php",
+      "line": 8
+    },
+    {
+      "name": "LevelGemResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Level/LevelGemResource.php",
+      "line": 7
+    },
+    {
+      "name": "LevelGeneralInfoResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Level/LevelGeneralInfoResource.php",
+      "line": 7
+    },
+    {
+      "name": "LevelGiftResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Level/LevelGiftResource.php",
+      "line": 7
+    },
+    {
+      "name": "LevelLicenseResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Level/LevelLicenseResource.php",
+      "line": 7
+    },
+    {
+      "name": "LevelPrizeResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Level/LevelPrizeResource.php",
+      "line": 7
+    },
+    {
+      "name": "LevelResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Level/LevelResource.php",
+      "line": 7
+    },
+    {
+      "name": "RegistrationInfoResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/RegistrationInfoResource.php",
+      "line": 8
+    },
+    {
+      "name": "ReportResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/ReportResource.php",
+      "line": 10
+    },
+    {
+      "name": "SystemVariableChangeLogResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/SystemVariable/SystemVariableChangeLogResource.php",
+      "line": 12
+    },
+    {
+      "name": "SystemVariableResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/SystemVariable/SystemVariableResource.php",
+      "line": 12
+    },
+    {
+      "name": "TicketResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/TicketResource.php",
+      "line": 8
+    },
+    {
+      "name": "TicketResponseResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/TicketResponseResource.php",
+      "line": 8
+    },
+    {
+      "name": "AutoTranslationRunResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Translations/AutoTranslationRunResource.php",
+      "line": 8
+    },
+    {
+      "name": "FieldResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Translations/FieldResource.php",
+      "line": 10
+    },
+    {
+      "name": "ModalResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Translations/ModalResource.php",
+      "line": 10
+    },
+    {
+      "name": "TabResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Translations/TabResource.php",
+      "line": 10
+    },
+    {
+      "name": "TranslationResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Translations/TranslationResource.php",
+      "line": 10
+    },
+    {
+      "name": "UserLevelResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/UserLevelResource.php",
+      "line": 8
+    },
+    {
+      "name": "VideoCategoryResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Videos/VideoCategoryResource.php",
+      "line": 13
+    },
+    {
+      "name": "VideoResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Videos/VideoResource.php",
+      "line": 13
+    },
+    {
+      "name": "VideoSubCategoryResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/Videos/VideoSubCategoryResource.php",
+      "line": 13
+    },
+    {
+      "name": "IsicCodesImport",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Imports/IsicCodesImport.php",
+      "line": 11
+    },
+    {
+      "name": "QuestionFileImport",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Imports/QuestionFileImport.php",
+      "line": 7
+    },
+    {
+      "name": "DeliverContentWebhook",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/DeliverContentWebhook.php",
+      "line": 9
+    },
+    {
+      "name": "ImportChallengeQuestions",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/ImportChallengeQuestions.php",
+      "line": 12
+    },
+    {
+      "name": "ImportMaps",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/ImportMaps.php",
+      "line": 19
+    },
+    {
+      "name": "ProcessAutoTranslation",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/ProcessAutoTranslation.php",
+      "line": 11
+    },
+    {
+      "name": "RefreshSitemapsForTranslationStatus",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/RefreshSitemapsForTranslationStatus.php",
+      "line": 12
+    },
+    {
+      "name": "SendBulkEmailJob",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/SendBulkEmailJob.php",
+      "line": 17
+    },
+    {
+      "name": "SendBulkSmsJob",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/SendBulkSmsJob.php",
+      "line": 14
+    },
+    {
+      "name": "BulkMessageMail",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Mail/BulkMessageMail.php",
+      "line": 13
+    },
+    {
+      "name": "Admin",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Admin.php",
+      "line": 17
+    },
+    {
+      "name": "Asset",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Asset.php",
+      "line": 33
+    },
+    {
+      "name": "BankAccount",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/BankAccount.php",
+      "line": 8
+    },
+    {
+      "name": "BulkMessageLog",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/BulkMessageLog.php",
+      "line": 8
+    },
+    {
+      "name": "BuyFeatureRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/BuyFeatureRequest.php",
+      "line": 12
+    },
+    {
+      "name": "Calendar",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Calendar.php",
+      "line": 8
+    },
+    {
+      "name": "Answer",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/Answer.php",
+      "line": 9
+    },
+    {
+      "name": "ChallengePrizesList",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/ChallengePrizesList.php",
+      "line": 8
+    },
+    {
+      "name": "CorrectAnswer",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/CorrectAnswer.php",
+      "line": 9
+    },
+    {
+      "name": "Question",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/Question.php",
+      "line": 9
+    },
+    {
+      "name": "QuestionAnswer",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/QuestionAnswer.php",
+      "line": 8
+    },
+    {
+      "name": "QuestionFile",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/QuestionFile.php",
+      "line": 8
+    },
+    {
+      "name": "QuestionPrize",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/QuestionPrize.php",
+      "line": 10
+    },
+    {
+      "name": "QuestionTime",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/QuestionTime.php",
+      "line": 8
+    },
+    {
+      "name": "UserChallengePrizes",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/UserChallengePrizes.php",
+      "line": 10
+    },
+    {
+      "name": "UserQuestionAnswer",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Challenge/UserQuestionAnswer.php",
+      "line": 10
+    },
+    {
+      "name": "Comission",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Comission.php",
+      "line": 8
+    },
+    {
+      "name": "Coordinate",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Coordinate.php",
+      "line": 37
+    },
+    {
+      "name": "Crs",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Crs.php",
+      "line": 31
+    },
+    {
+      "name": "CrsProperty",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/CrsProperty.php",
+      "line": 33
+    },
+    {
+      "name": "Dislike",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dislike.php",
+      "line": 8
+    },
+    {
+      "name": "Dynasty",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dynasty/Dynasty.php",
+      "line": 8
+    },
+    {
+      "name": "DynastyMessage",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dynasty/DynastyMessage.php",
+      "line": 8
+    },
+    {
+      "name": "DynastyPermission",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dynasty/DynastyPermission.php",
+      "line": 8
+    },
+    {
+      "name": "DynastyPrize",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dynasty/DynastyPrize.php",
+      "line": 9
+    },
+    {
+      "name": "JoinRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dynasty/JoinRequest.php",
+      "line": 9
+    },
+    {
+      "name": "ReceivedPrize",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Dynasty/ReceivedPrize.php",
+      "line": 10
+    },
+    {
+      "name": "Feature",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Feature.php",
+      "line": 7
+    },
+    {
+      "name": "FeaturePricingLimit",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Feature/FeaturePricingLimit.php",
+      "line": 8
+    },
+    {
+      "name": "FeatureHourlyProfit",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/FeatureHourlyProfit.php",
+      "line": 7
+    },
+    {
+      "name": "FeatureImage",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/FeatureImage.php",
+      "line": 11
+    },
+    {
+      "name": "FeatureLimit",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/FeatureLimit.php",
+      "line": 9
+    },
+    {
+      "name": "FeatureProperties",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/FeatureProperties.php",
+      "line": 7
+    },
+    {
+      "name": "FirstOrder",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/FirstOrder.php",
+      "line": 8
+    },
+    {
+      "name": "FirstPurchase",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/FirstPurchase.php",
+      "line": 8
+    },
+    {
+      "name": "GeneralSetting",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/GeneralSetting.php",
+      "line": 8
+    },
+    {
+      "name": "Geometry",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Geometry.php",
+      "line": 34
+    },
+    {
+      "name": "Image",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Image.php",
+      "line": 9
+    },
+    {
+      "name": "Interaction",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Interaction.php",
+      "line": 8
+    },
+    {
+      "name": "IsicCode",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/IsicCode.php",
+      "line": 8
+    },
+    {
+      "name": "Kyc",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Kyc.php",
+      "line": 9
+    },
+    {
+      "name": "KycError",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/KycError.php",
+      "line": 8
+    },
+    {
+      "name": "KycVerifyText",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/KycVerifyText.php",
+      "line": 9
+    },
+    {
+      "name": "Land",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Land.php",
+      "line": 44
+    },
+    {
+      "name": "Level",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/Level.php",
+      "line": 13
+    },
+    {
+      "name": "LevelGem",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/LevelGem.php",
+      "line": 8
+    },
+    {
+      "name": "LevelGeneralInfo",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/LevelGeneralInfo.php",
+      "line": 8
+    },
+    {
+      "name": "LevelGift",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/LevelGift.php",
+      "line": 8
+    },
+    {
+      "name": "LevelLicense",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/LevelLicense.php",
+      "line": 8
+    },
+    {
+      "name": "LevelPrize",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/LevelPrize.php",
+      "line": 8
+    },
+    {
+      "name": "Prize",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/Prize.php",
+      "line": 8
+    },
+    {
+      "name": "UserLog",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Level/UserLog.php",
+      "line": 9
+    },
+    {
+      "name": "Like",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Like.php",
+      "line": 8
+    },
+    {
+      "name": "LockedAsset",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/LockedAsset.php",
+      "line": 8
+    },
+    {
+      "name": "Map",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Map.php",
+      "line": 7
+    },
+    {
+      "name": "Note",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Note.php",
+      "line": 8
+    },
+    {
+      "name": "Option",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Option.php",
+      "line": 11
+    },
+    {
+      "name": "Order",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Order.php",
+      "line": 8
+    },
+    {
+      "name": "Payment",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Payment.php",
+      "line": 8
+    },
+    {
+      "name": "Referral",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Referral.php",
+      "line": 8
+    },
+    {
+      "name": "ReferralOrderHistory",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/ReferralOrderHistory.php",
+      "line": 7
+    },
+    {
+      "name": "Report",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Report.php",
+      "line": 8
+    },
+    {
+      "name": "SellFeatureRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/SellFeatureRequest.php",
+      "line": 8
+    },
+    {
+      "name": "Setting",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Setting.php",
+      "line": 8
+    },
+    {
+      "name": "SystemVariable",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/SystemVariable.php",
+      "line": 9
+    },
+    {
+      "name": "Ticket",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Ticket.php",
+      "line": 8
+    },
+    {
+      "name": "TicketResponse",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/TicketResponse.php",
+      "line": 8
+    },
+    {
+      "name": "Trade",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Trade.php",
+      "line": 8
+    },
+    {
+      "name": "Transaction",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Transaction.php",
+      "line": 45
+    },
+    {
+      "name": "AutoTranslationRun",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Translations/AutoTranslationRun.php",
+      "line": 7
+    },
+    {
+      "name": "Field",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Translations/Field.php",
+      "line": 8
+    },
+    {
+      "name": "Modal",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Translations/Modal.php",
+      "line": 8
+    },
+    {
+      "name": "Tab",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Translations/Tab.php",
+      "line": 8
+    },
+    {
+      "name": "Translation",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Translations/Translation.php",
+      "line": 8
+    },
+    {
+      "name": "User",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 17
+    },
+    {
+      "name": "UserActivity",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/User/UserActivity.php",
+      "line": 8
+    },
+    {
+      "name": "Variable",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Variable.php",
+      "line": 9
+    },
+    {
+      "name": "VariableChangeLog",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/VariableChangeLog.php",
+      "line": 8
+    },
+    {
+      "name": "Video",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Video.php",
+      "line": 9
+    },
+    {
+      "name": "VideoCategory",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/VideoCategory.php",
+      "line": 8
+    },
+    {
+      "name": "VideoSubCategory",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/VideoSubCategory.php",
+      "line": 8
+    },
+    {
+      "name": "View",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/View.php",
+      "line": 8
+    },
+    {
+      "name": "Wallet",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Wallet.php",
+      "line": 33
+    },
+    {
+      "name": "AccountCreatedNotification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/AccountCreatedNotification.php",
+      "line": 11
+    },
+    {
+      "name": "KycDeniedNotification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/KycDeniedNotification.php",
+      "line": 9
+    },
+    {
+      "name": "SendVerificationCode",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/SendVerificationCode.php",
+      "line": 13
+    },
+    {
+      "name": "TicketResponded",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/TicketResponded.php",
+      "line": 9
+    },
+    {
+      "name": "ModelActivityObserver",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Observers/ModelActivityObserver.php",
+      "line": 11
+    },
+    {
+      "name": "FeatureLimitPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/FeatureLimitPolicy.php",
+      "line": 8
+    },
+    {
+      "name": "AppServiceProvider",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 21
+    },
+    {
+      "name": "FeatureRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Repositories/FeatureRepository.php",
+      "line": 7
+    },
+    {
+      "name": "LevelGemRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Repositories/LevelGemRepository.php",
+      "line": 9
+    },
+    {
+      "name": "LevelGeneralInfoRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Repositories/LevelGeneralInfoRepository.php",
+      "line": 9
+    },
+    {
+      "name": "LevelGiftRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Repositories/LevelGiftRepository.php",
+      "line": 9
+    },
+    {
+      "name": "OrderRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Repositories/OrderRepository.php",
+      "line": 9
+    },
+    {
+      "name": "UserRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Repositories/UserRepository.php",
+      "line": 8
+    },
+    {
+      "name": "IsValidAccessPassword",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Rules/IsValidAccessPassword.php",
+      "line": 9
+    },
+    {
+      "name": "IsValidVerifyCode",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Rules/IsValidVerifyCode.php",
+      "line": 10
+    },
+    {
+      "name": "ActivityLogCategoryResolver",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ActivityLogCategoryResolver.php",
+      "line": 60
+    },
+    {
+      "name": "ActivityLoggerService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ActivityLoggerService.php",
+      "line": 10
+    },
+    {
+      "name": "AdminTabSessionService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Auth/AdminTabSessionService.php",
+      "line": 9
+    },
+    {
+      "name": "BulkMessageUserQueryService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/BulkMessage/BulkMessageUserQueryService.php",
+      "line": 8
+    },
+    {
+      "name": "KavenegarBulkSmsService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/BulkMessage/KavenegarBulkSmsService.php",
+      "line": 11
+    },
+    {
+      "name": "MessagePlaceholderService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/BulkMessage/MessagePlaceholderService.php",
+      "line": 7
+    },
+    {
+      "name": "ChallengeQuestionImportService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Challenge/ChallengeQuestionImportService.php",
+      "line": 8
+    },
+    {
+      "name": "ChangeRecorder",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ContentWebhooks/ChangeRecorder.php",
+      "line": 15
+    },
+    {
+      "name": "DeletionContext",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ContentWebhooks/DeletionContext.php",
+      "line": 7
+    },
+    {
+      "name": "DeliveryService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ContentWebhooks/DeliveryService.php",
+      "line": 12
+    },
+    {
+      "name": "RouteMapper",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ContentWebhooks/RouteMapper.php",
+      "line": 13
+    },
+    {
+      "name": "TranslationPublisher",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ContentWebhooks/TranslationPublisher.php",
+      "line": 10
+    },
+    {
+      "name": "DynastyPrizeService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Dynasty/DynastyPrizeService.php",
+      "line": 9
+    },
+    {
+      "name": "FeatureLimitService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Lands/FeatureLimitService.php",
+      "line": 14
+    },
+    {
+      "name": "LandOwnerTransferService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Lands/LandOwnerTransferService.php",
+      "line": 15
+    },
+    {
+      "name": "HandlesLevelFbxFiles",
+      "kind": "trait",
+      "exported": true,
+      "file": "app/Services/Level/Concerns/HandlesLevelFbxFiles.php",
+      "line": 8
+    },
+    {
+      "name": "LevelGemUploadService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Level/LevelGemUploadService.php",
+      "line": 10
+    },
+    {
+      "name": "LevelGeneralInfoUploadService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Level/LevelGeneralInfoUploadService.php",
+      "line": 10
+    },
+    {
+      "name": "LevelGiftUploadService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Level/LevelGiftUploadService.php",
+      "line": 10
+    },
+    {
+      "name": "PhoneVerificationSessionService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/PhoneVerificationSessionService.php",
+      "line": 8
+    },
+    {
+      "name": "SitemapGeneratorClient",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Sitemaps/SitemapGeneratorClient.php",
+      "line": 8
+    },
+    {
+      "name": "AutoTranslationService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/AutoTranslationService.php",
+      "line": 14
+    },
+    {
+      "name": "CloudflareRequestGate",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/CloudflareRequestGate.php",
+      "line": 10
+    },
+    {
+      "name": "CloudflareTranslator",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/CloudflareTranslator.php",
+      "line": 13
+    },
+    {
+      "name": "OpenAiTranslationException",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/OpenAiTranslationException.php",
+      "line": 5
+    },
+    {
+      "name": "OpenAiTranslator",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/OpenAiTranslator.php",
+      "line": 11
+    },
+    {
+      "name": "TranslationGlossary",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/TranslationGlossary.php",
+      "line": 5
+    },
+    {
+      "name": "TranslationProvider",
+      "kind": "interface",
+      "exported": true,
+      "file": "app/Services/Translations/TranslationProvider.php",
+      "line": 7
+    },
+    {
+      "name": "TranslationProviderException",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/TranslationProviderException.php",
+      "line": 7
+    },
+    {
+      "name": "TranslationService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Translations/TranslationService.php",
+      "line": 22
+    },
+    {
+      "name": "VideoCategoryService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Videos/VideoCategoryService.php",
+      "line": 11
+    },
+    {
+      "name": "VideoService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Videos/VideoService.php",
+      "line": 13
+    },
+    {
+      "name": "VideoSubCategoryService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/Videos/VideoSubCategoryService.php",
+      "line": 11
+    },
+    {
+      "name": "SendsVerificationSms",
+      "kind": "trait",
+      "exported": true,
+      "file": "app/Traits/SendsVerificationSms.php",
+      "line": 9
+    },
+    {
+      "name": "BankAccountFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/BankAccountFactory.php",
+      "line": 12
+    },
+    {
+      "name": "CalendarFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/CalendarFactory.php",
+      "line": 11
+    },
+    {
+      "name": "AnswerFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Challenge/AnswerFactory.php",
+      "line": 12
+    },
+    {
+      "name": "ChallengePrizesListFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Challenge/ChallengePrizesListFactory.php",
+      "line": 11
+    },
+    {
+      "name": "QuestionFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Challenge/QuestionFactory.php",
+      "line": 12
+    },
+    {
+      "name": "QuestionPrizeFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Challenge/QuestionPrizeFactory.php",
+      "line": 11
+    },
+    {
+      "name": "UserChallengePrizesFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Challenge/UserChallengePrizesFactory.php",
+      "line": 11
+    },
+    {
+      "name": "FeaturePricingLimitFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Feature/FeaturePricingLimitFactory.php",
+      "line": 11
+    },
+    {
+      "name": "IsicCodeFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/IsicCodeFactory.php",
+      "line": 11
+    },
+    {
+      "name": "KycFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/KycFactory.php",
+      "line": 12
+    },
+    {
+      "name": "KycVerifyTextFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/KycVerifyTextFactory.php",
+      "line": 11
+    },
+    {
+      "name": "LevelFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Level/LevelFactory.php",
+      "line": 12
+    },
+    {
+      "name": "LevelGemFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Level/LevelGemFactory.php",
+      "line": 12
+    },
+    {
+      "name": "LevelGeneralInfoFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Level/LevelGeneralInfoFactory.php",
+      "line": 12
+    },
+    {
+      "name": "LevelGiftFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Level/LevelGiftFactory.php",
+      "line": 12
+    },
+    {
+      "name": "LevelLicenseFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Level/LevelLicenseFactory.php",
+      "line": 12
+    },
+    {
+      "name": "LevelPrizeFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/Level/LevelPrizeFactory.php",
+      "line": 12
+    },
+    {
+      "name": "ReportFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/ReportFactory.php",
+      "line": 13
+    },
+    {
+      "name": "TicketFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/TicketFactory.php",
+      "line": 12
+    },
+    {
+      "name": "TicketResponseFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/TicketResponseFactory.php",
+      "line": 12
+    },
+    {
+      "name": "UserFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 11
+    },
+    {
+      "name": "VideoCategoryFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/VideoCategoryFactory.php",
+      "line": 12
+    },
+    {
+      "name": "VideoFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/VideoFactory.php",
+      "line": 13
+    },
+    {
+      "name": "VideoSubCategoryFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/VideoSubCategoryFactory.php",
+      "line": 13
+    },
+    {
+      "name": "CreatePermissionTables",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2022_12_08_230954_create_permission_tables.php",
+      "line": 8
+    },
+    {
+      "name": "CreateActivityLogTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2026_05_15_154545_create_activity_log_table.php",
+      "line": 7
+    },
+    {
+      "name": "AddEventColumnToActivityLogTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2026_05_15_154546_add_event_column_to_activity_log_table.php",
+      "line": 7
+    },
+    {
+      "name": "AddBatchUuidColumnToActivityLogTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2026_05_15_154547_add_batch_uuid_column_to_activity_log_table.php",
+      "line": 7
+    },
+    {
+      "name": "ActivityLogPermissionSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ActivityLogPermissionSeeder.php",
+      "line": 9
+    },
+    {
+      "name": "DatabaseSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/DatabaseSeeder.php",
+      "line": 9
+    },
+    {
+      "name": "FixTranslationUniqueIdsSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/FixTranslationUniqueIdsSeeder.php",
+      "line": 8
+    },
+    {
+      "name": "GenerateUniqueIdForTranslationFields",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/GenerateUniqueIdForTranslationFields.php",
+      "line": 9
+    },
+    {
+      "name": "ModifyFeaturesIds",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ModifyFeaturesIds.php",
+      "line": 8
+    },
+    {
+      "name": "PermissionGuardSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/PermissionGuardSeeder.php",
+      "line": 9
+    },
+    {
+      "name": "ReplaceImagesUrlSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ReplaceImagesUrlSeeder.php",
+      "line": 8
+    },
+    {
+      "name": "ReplaceLegacyDomainsSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ReplaceLegacyDomainsSeeder.php",
+      "line": 8
+    },
+    {
+      "name": "ReplaceLevelFileUrlsSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ReplaceLevelFileUrlsSeeder.php",
+      "line": 7
+    },
+    {
+      "name": "ReplaceRgbIrpscDomainUrlsSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ReplaceRgbIrpscDomainUrlsSeeder.php",
+      "line": 13
+    },
+    {
+      "name": "ResetFeaturePropertiesRgb",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/ResetFeaturePropertiesRgb.php",
+      "line": 8
+    },
+    {
+      "name": "TranslationFieldSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/TranslationFieldSeeder.php",
+      "line": 10
+    },
+    {
+      "name": "sendBulkMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/api/bulkMessage.js",
+      "line": 3
+    },
+    {
+      "name": "searchBulkMessageUsers",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/api/bulkMessage.js",
+      "line": 7
+    },
+    {
+      "name": "profileApi",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/api/profile.js",
+      "line": 3
+    },
+    {
+      "name": "translationApi",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/api/translations.js",
+      "line": 17
+    },
+    {
+      "name": "AdminTabSessionGuard",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/AdminTabSessionGuard.vue",
+      "line": 1
+    },
+    {
+      "name": "App",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/App.vue",
+      "line": 1
+    },
+    {
+      "name": "ContentArea",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ContentArea.vue",
+      "line": 1
+    },
+    {
+      "name": "DashboardCard",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/DashboardCard.vue",
+      "line": 1
+    },
+    {
+      "name": "Header",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/Header.vue",
+      "line": 1
+    },
+    {
+      "name": "NavigationProgress",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/NavigationProgress.vue",
+      "line": 1
+    },
+    {
+      "name": "PhoneVerificationCountdown",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/PhoneVerificationCountdown.vue",
+      "line": 1
+    },
+    {
+      "name": "PhoneVerificationSessionModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/PhoneVerificationSessionModal.vue",
+      "line": 1
+    },
+    {
+      "name": "Root",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/Root.vue",
+      "line": 1
+    },
+    {
+      "name": "Sidebar",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/Sidebar.vue",
+      "line": 1
+    },
+    {
+      "name": "ThemeToggleButton",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ThemeToggleButton.vue",
+      "line": 1
+    },
+    {
+      "name": "VerificationForm",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/VerificationForm.vue",
+      "line": 1
+    },
+    {
+      "name": "AdminModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/access-management/AdminModal.vue",
+      "line": 1
+    },
+    {
+      "name": "BankAccountDetailsModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/citizens/BankAccountDetailsModal.vue",
+      "line": 1
+    },
+    {
+      "name": "ErrorInputField",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/citizens/ErrorInputField.vue",
+      "line": 1
+    },
+    {
+      "name": "KycDetailsModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/citizens/KycDetailsModal.vue",
+      "line": 1
+    },
+    {
+      "name": "KycVideoTextModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/citizens/KycVideoTextModal.vue",
+      "line": 1
+    },
+    {
+      "name": "NotFound",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/errors/NotFound.vue",
+      "line": 1
+    },
+    {
+      "name": "TableActionIcon",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/icons/TableActionIcon.vue",
+      "line": 1
+    },
+    {
+      "name": "FeatureCoordinatesModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/lands/FeatureCoordinatesModal.vue",
+      "line": 1
+    },
+    {
+      "name": "FeaturePropertiesModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/lands/FeaturePropertiesModal.vue",
+      "line": 1
+    },
+    {
+      "name": "TransferOwnerModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/lands/TransferOwnerModal.vue",
+      "line": 1
+    },
+    {
+      "name": "ExistingFileHint",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/levels/ExistingFileHint.vue",
+      "line": 1
+    },
+    {
+      "name": "PromoteUserLevelModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/levels/PromoteUserLevelModal.vue",
+      "line": 1
+    },
+    {
+      "name": "Alert",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Alert.vue",
+      "line": 1
+    },
+    {
+      "name": "Avatar",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Avatar.vue",
+      "line": 1
+    },
+    {
+      "name": "Badge",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Badge.vue",
+      "line": 1
+    },
+    {
+      "name": "Breadcrumb",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Breadcrumb.vue",
+      "line": 1
+    },
+    {
+      "name": "Button",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Button.vue",
+      "line": 1
+    },
+    {
+      "name": "Card",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Card.vue",
+      "line": 1
+    },
+    {
+      "name": "Checkbox",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Checkbox.vue",
+      "line": 1
+    },
+    {
+      "name": "Dropdown",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Dropdown.vue",
+      "line": 1
+    },
+    {
+      "name": "ErrorState",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/ErrorState.vue",
+      "line": 1
+    },
+    {
+      "name": "FileInput",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/FileInput.vue",
+      "line": 1
+    },
+    {
+      "name": "FileUploadModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/FileUploadModal.vue",
+      "line": 1
+    },
+    {
+      "name": "Input",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Input.vue",
+      "line": 1
+    },
+    {
+      "name": "LoadingState",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/LoadingState.vue",
+      "line": 1
+    },
+    {
+      "name": "MaskedInput",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/MaskedInput.vue",
+      "line": 1
+    },
+    {
+      "name": "MediaCellButton",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/MediaCellButton.vue",
+      "line": 1
+    },
+    {
+      "name": "Modal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Modal.vue",
+      "line": 1
+    },
+    {
+      "name": "PageHeader",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/PageHeader.vue",
+      "line": 1
+    },
+    {
+      "name": "Pagination",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Pagination.vue",
+      "line": 1
+    },
+    {
+      "name": "PersianDatePicker",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/PersianDatePicker.vue",
+      "line": 1
+    },
+    {
+      "name": "RichTextEditor",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/RichTextEditor.vue",
+      "line": 1
+    },
+    {
+      "name": "SearchBox",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/SearchBox.vue",
+      "line": 1
+    },
+    {
+      "name": "Select",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Select.vue",
+      "line": 1
+    },
+    {
+      "name": "Select2",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Select2.vue",
+      "line": 1
+    },
+    {
+      "name": "Spinner",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Spinner.vue",
+      "line": 1
+    },
+    {
+      "name": "Table",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Table.vue",
+      "line": 1
+    },
+    {
+      "name": "Textarea",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/Textarea.vue",
+      "line": 1
+    },
+    {
+      "name": "TimePicker",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/TimePicker.vue",
+      "line": 1
+    },
+    {
+      "name": "ToastContainer",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/ui/ToastContainer.vue",
+      "line": 1
+    },
+    {
+      "name": "BUTTON_ROUNDED_CONTEXT_KEY",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/components/ui/buttonRoundedContext.js",
+      "line": 1
+    },
+    {
+      "name": "ChangeHistoryModal",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/components/variables/ChangeHistoryModal.vue",
+      "line": 1
+    },
+    {
+      "name": "useAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useAuth.js",
+      "line": 4
+    },
+    {
+      "name": "useAutoTranslationDialog",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useAutoTranslationDialog.js",
+      "line": 45
+    },
+    {
+      "name": "useBreakpoint",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useBreakpoint.js",
+      "line": 29
+    },
+    {
+      "name": "useFeatureLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useFeatureLimits.js",
+      "line": 3
+    },
+    {
+      "name": "useLevelGift",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useLevelGift.js",
+      "line": 3
+    },
+    {
+      "name": "useLevels",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useLevels.js",
+      "line": 3
+    },
+    {
+      "name": "useMaps",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useMaps.js",
+      "line": 3
+    },
+    {
+      "name": "useModalForm",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useModalForm.js",
+      "line": 3
+    },
+    {
+      "name": "navigationProgress",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useNavigationProgress.js",
+      "line": 56
+    },
+    {
+      "name": "useNavigationProgress",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useNavigationProgress.js",
+      "line": 63
+    },
+    {
+      "name": "usePaginatedList",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/usePaginatedList.js",
+      "line": 11
+    },
+    {
+      "name": "usePhoneVerificationSession",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/usePhoneVerification.js",
+      "line": 4
+    },
+    {
+      "name": "useTheme",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useTheme.js",
+      "line": 4
+    },
+    {
+      "name": "useTickets",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useTickets.js",
+      "line": 5
+    },
+    {
+      "name": "useToast",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useToast.js",
+      "line": 19
+    },
+    {
+      "name": "useUserLevels",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useUserLevels.js",
+      "line": 3
+    },
+    {
+      "name": "useVideos",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/composables/useVideos.js",
+      "line": 3
+    },
+    {
+      "name": "Dashboard",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/Dashboard.vue",
+      "line": 1
+    },
+    {
+      "name": "AdminManagement",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/access-management/AdminManagement.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/activity-logs/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "ForgotPassword",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/auth/ForgotPassword.vue",
+      "line": 1
+    },
+    {
+      "name": "Login",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/auth/Login.vue",
+      "line": 1
+    },
+    {
+      "name": "ResetPassword",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/auth/ResetPassword.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/calendar/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "Versions",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/calendar/Versions.vue",
+      "line": 1
+    },
+    {
+      "name": "Questions",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/challenge/Questions.vue",
+      "line": 1
+    },
+    {
+      "name": "Assets",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/Assets.vue",
+      "line": 1
+    },
+    {
+      "name": "BankAccountList",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/BankAccountList.vue",
+      "line": 1
+    },
+    {
+      "name": "ConnectedWallets",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/ConnectedWallets.vue",
+      "line": 1
+    },
+    {
+      "name": "Deposits",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/Deposits.vue",
+      "line": 1
+    },
+    {
+      "name": "KycList",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/KycList.vue",
+      "line": 1
+    },
+    {
+      "name": "ProfileDetails",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/ProfileDetails.vue",
+      "line": 1
+    },
+    {
+      "name": "RegistrationInfo",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/RegistrationInfo.vue",
+      "line": 1
+    },
+    {
+      "name": "Withdraws",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/citizens/Withdraws.vue",
+      "line": 1
+    },
+    {
+      "name": "DynastyMessages",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/dynasty/DynastyMessages.vue",
+      "line": 1
+    },
+    {
+      "name": "DynastyPermissions",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/dynasty/DynastyPermissions.vue",
+      "line": 1
+    },
+    {
+      "name": "DynastyPrizes",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/dynasty/DynastyPrizes.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/isic-codes/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "FeatureLimits",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/FeatureLimits.vue",
+      "line": 1
+    },
+    {
+      "name": "FeaturePricingLimits",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/FeaturePricingLimits.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "Prices",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/Prices.vue",
+      "line": 1
+    },
+    {
+      "name": "Pricing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/Pricing.vue",
+      "line": 1
+    },
+    {
+      "name": "Sold",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/Sold.vue",
+      "line": 1
+    },
+    {
+      "name": "Traded",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/lands/Traded.vue",
+      "line": 1
+    },
+    {
+      "name": "Gem",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/Gem.vue",
+      "line": 1
+    },
+    {
+      "name": "GeneralInfo",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/GeneralInfo.vue",
+      "line": 1
+    },
+    {
+      "name": "Gift",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/Gift.vue",
+      "line": 1
+    },
+    {
+      "name": "Licenses",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/Licenses.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "Prize",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/Prize.vue",
+      "line": 1
+    },
+    {
+      "name": "UserLevels",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/levels/UserLevels.vue",
+      "line": 1
+    },
+    {
+      "name": "MapsListing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/maps/MapsListing.vue",
+      "line": 1
+    },
+    {
+      "name": "BulkMessages",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/messaging/BulkMessages.vue",
+      "line": 1
+    },
+    {
+      "name": "Profile",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/profile/Profile.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/reports/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/sitemaps/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "Logs",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/sitemaps/Logs.vue",
+      "line": 1
+    },
+    {
+      "name": "SupportTickets",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/support/SupportTickets.vue",
+      "line": 1
+    },
+    {
+      "name": "ModalTabs",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/translations/ModalTabs.vue",
+      "line": 1
+    },
+    {
+      "name": "TabFields",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/translations/TabFields.vue",
+      "line": 1
+    },
+    {
+      "name": "TranslationModals",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/translations/TranslationModals.vue",
+      "line": 1
+    },
+    {
+      "name": "TranslationsIndex",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/translations/TranslationsIndex.vue",
+      "line": 1
+    },
+    {
+      "name": "ColorOptions",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/variables/ColorOptions.vue",
+      "line": 1
+    },
+    {
+      "name": "ColorsPrice",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/variables/ColorsPrice.vue",
+      "line": 1
+    },
+    {
+      "name": "SystemVariables",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/variables/SystemVariables.vue",
+      "line": 1
+    },
+    {
+      "name": "Categories",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/videos/Categories.vue",
+      "line": 1
+    },
+    {
+      "name": "Listing",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/videos/Listing.vue",
+      "line": 1
+    },
+    {
+      "name": "SubCategories",
+      "kind": "vue-component",
+      "exported": true,
+      "file": "resources/js/pages/videos/SubCategories.vue",
+      "line": 1
+    },
+    {
+      "name": "requiredRolesForPath",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/router/menuConfig.js",
+      "line": 98
+    },
+    {
+      "name": "useAuthStore",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/store/authStore.js",
+      "line": 14
+    },
+    {
+      "name": "usePhoneVerificationStore",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/store/phoneVerificationStore.js",
+      "line": 10
+    },
+    {
+      "name": "useThemeStore",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/store/themeStore.js",
+      "line": 6
+    },
+    {
+      "name": "useToastStore",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/store/toastStore.js",
+      "line": 3
+    },
+    {
+      "name": "getAdminTabId",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/adminTabSession.js",
+      "line": 105
+    },
+    {
+      "name": "isAdminTabActive",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/adminTabSession.js",
+      "line": 107
+    },
+    {
+      "name": "initializeAdminTabSession",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/adminTabSession.js",
+      "line": 109
+    },
+    {
+      "name": "activateCurrentAdminTab",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/adminTabSession.js",
+      "line": 169
+    },
+    {
+      "name": "markAdminTabInactive",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/adminTabSession.js",
+      "line": 176
+    },
+    {
+      "name": "resetAdminTabSession",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/adminTabSession.js",
+      "line": 181
+    },
+    {
+      "name": "ApiResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/api.ts",
+      "line": 11
+    },
+    {
+      "name": "getSanctumStatefulHeaders",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/api.ts",
+      "line": 38
+    },
+    {
+      "name": "authApi",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/api.ts",
+      "line": 224
+    },
+    {
+      "name": "ensureAdminTabSession",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/api.ts",
+      "line": 282
+    },
+    {
+      "name": "isAuthError",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/apiErrors.js",
+      "line": 9
+    },
+    {
+      "name": "getApiErrorMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/apiErrors.js",
+      "line": 19
+    },
+    {
+      "name": "handleAuthListError",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/apiErrors.js",
+      "line": 31
+    },
+    {
+      "name": "isChunkLoadError",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/chunkLoadRecovery.js",
+      "line": 3
+    },
+    {
+      "name": "reloadForStaleChunk",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/chunkLoadRecovery.js",
+      "line": 17
+    },
+    {
+      "name": "shamsiToGregorian",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateConverter.js",
+      "line": 156
+    },
+    {
+      "name": "gregorianToShamsi",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateConverter.js",
+      "line": 182
+    },
+    {
+      "name": "shamsiToGregorianSync",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateConverter.js",
+      "line": 203
+    },
+    {
+      "name": "gregorianToShamsiSync",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateConverter.js",
+      "line": 222
+    },
+    {
+      "name": "todayInShamsi",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateConverter.js",
+      "line": 251
+    },
+    {
+      "name": "addDaysInShamsi",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateConverter.js",
+      "line": 259
+    },
+    {
+      "name": "parseDateValue",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 11
+    },
+    {
+      "name": "formatDisplayDate",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 30
+    },
+    {
+      "name": "formatGregorianSlashDate",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 49
+    },
+    {
+      "name": "formatIsoToJalaliDate",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 67
+    },
+    {
+      "name": "formatDisplayTime",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 104
+    },
+    {
+      "name": "splitJalaliDateTime",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 141
+    },
+    {
+      "name": "formatPersianDate",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 170
+    },
+    {
+      "name": "formatGregorianDate",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 199
+    },
+    {
+      "name": "formatDateTime",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 231
+    },
+    {
+      "name": "getRelativeTime",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 250
+    },
+    {
+      "name": "isToday",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 283
+    },
+    {
+      "name": "persianToEnglishNumbers",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 301
+    },
+    {
+      "name": "englishToPersianNumbers",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/dateFormatter.js",
+      "line": 318
+    },
+    {
+      "name": "getKarbariLabel",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/lands/karbariLabels.js",
+      "line": 20
+    },
+    {
+      "name": "notifySuccess",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/notifications.js",
+      "line": 38
+    },
+    {
+      "name": "notifyError",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/notifications.js",
+      "line": 51
+    },
+    {
+      "name": "notifyWarning",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/notifications.js",
+      "line": 64
+    },
+    {
+      "name": "notifyInfo",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/notifications.js",
+      "line": 78
+    },
+    {
+      "name": "confirm",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/notifications.js",
+      "line": 95
+    },
+    {
+      "name": "formatPersianNumber",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/numberFormatter.js",
+      "line": 12
+    },
+    {
+      "name": "formatLatinNumber",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/numberFormatter.js",
+      "line": 34
+    },
+    {
+      "name": "normalizePagination",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/pagination.js",
+      "line": 6
+    },
+    {
+      "name": "createPinia",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/pinia-lite.js",
+      "line": 5
+    },
+    {
+      "name": "defineStore",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/pinia-lite.js",
+      "line": 9
+    },
+    {
+      "name": "storeToRefs",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/pinia-lite.js",
+      "line": 50
+    },
+    {
+      "name": "sanitizeHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/sanitize.js",
+      "line": 3
+    },
+    {
+      "name": "stripHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/sanitize.js",
+      "line": 8
+    },
+    {
+      "name": "stripRichText",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/sanitize.js",
+      "line": 13
+    },
+    {
+      "name": "hasRichTextContent",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/sanitize.js",
+      "line": 17
+    },
+    {
+      "name": "truncateWithEllipsis",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/text.js",
+      "line": 7
+    },
+    {
+      "name": "truncateMiddle",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/text.js",
+      "line": 27
+    },
+    {
+      "name": "systemVariableHistoryColumns",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/variables/changeHistoryColumns.js",
+      "line": 3
+    },
+    {
+      "name": "priceChangeHistoryColumns",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/variables/changeHistoryColumns.js",
+      "line": 12
+    },
+    {
+      "name": "optionChangeHistoryColumns",
+      "kind": "export",
+      "exported": true,
+      "file": "resources/js/utils/variables/changeHistoryColumns.js",
+      "line": 29
+    },
+    {
+      "name": "TestResultsSummarizer",
+      "kind": "class",
+      "exported": true,
+      "file": "scripts/TestResultsSummarizer.php",
+      "line": 8
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "peer": "core-microservices",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "web-nextjs",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "app-reactjs",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "sso-core",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "shared-contracts",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "i18n-engine",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ui-ux",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "direction": "bidirectional_contract_peer"
+    }
+  ]
+}
