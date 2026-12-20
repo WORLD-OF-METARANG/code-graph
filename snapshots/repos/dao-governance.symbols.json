@@ -1,0 +1,165 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T13:20:00Z",
+  "repo_id": "REPO-037",
+  "operational_alias_id": "REPO-037",
+  "repo_slug": "dao-governance",
+  "full_name": "WORLD-OF-METARANG/dao-governance",
+  "baseline_commit_sha": "6030b4f82649c7750b546b26472b195223c7fbce",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 76
+  },
+  "metrics": {
+    "total_repository_files": 9,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 4,
+    "source_and_workflow_loc": 902,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 902,
+    "total_exported_symbols": 14
+  },
+  "entrypoints": [
+    "workers/index.ts",
+    "wrangler.toml",
+    "package.json",
+    "docs/DELEGATION_CHARTER.md",
+    ".github/DISCUSSION_TEMPLATE/public-decisions.yml",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161)",
+    "primary_stack": "TypeScript 5.7.2 + Cloudflare Workers (`wrangler@^3.109.0`) + Durable Objects SQLite (`ImpactEngineDO`) + Cloudflare Workers AI (`@cf/meta/llama-3.1-8b-instruct`) + GitHub Discussions / `repository_dispatch` bridge"
+  },
+  "symbols": [
+    {
+      "name": "Env",
+      "kind": "interface",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 9
+    },
+    {
+      "name": "RoleTierConfig",
+      "kind": "interface",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 23
+    },
+    {
+      "name": "GOVERNANCE_TIERS",
+      "kind": "constant",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 33
+    },
+    {
+      "name": "CitizenState",
+      "kind": "interface",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 52
+    },
+    {
+      "name": "VoteRecord",
+      "kind": "interface",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 68
+    },
+    {
+      "name": "DecisionState",
+      "kind": "interface",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 79
+    },
+    {
+      "name": "synchronizeCitizenRecharge",
+      "kind": "function",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 110
+    },
+    {
+      "name": "computeProgressiveVoteImpact",
+      "kind": "function",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 162
+    },
+    {
+      "name": "evaluateCollusionRiskScore",
+      "kind": "function",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 186
+    },
+    {
+      "name": "ImpactEngineDO",
+      "kind": "class",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 226
+    },
+    {
+      "name": "ImpactEngineDO.fetch",
+      "kind": "method",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 235
+    },
+    {
+      "name": "ImpactEngineDO.alarm",
+      "kind": "method",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 534
+    },
+    {
+      "name": "default.fetch",
+      "kind": "handler",
+      "exported": true,
+      "file": "workers/index.ts",
+      "line": 632
+    },
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    }
+  ],
+  "cross_repo_edges": [
+    {
+      "peer": "contracts-citizen-levels",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "token-psc",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "token-psd",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "sso-core",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "github-bale-router",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

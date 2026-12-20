@@ -1,0 +1,291 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T13:20:00Z",
+  "repo_id": "REPO-034",
+  "operational_alias_id": "REPO-034",
+  "repo_slug": "contracts-sovereign-assets",
+  "full_name": "WORLD-OF-METARANG/contracts-sovereign-assets",
+  "baseline_commit_sha": "409bdce0c0269b638b48a78f3b227bca1479dc94",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 78
+  },
+  "metrics": {
+    "total_repository_files": 1879,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 15,
+    "source_and_workflow_loc": 1471,
+    "test_files": 3,
+    "test_cases": 10,
+    "test_loc": 220,
+    "total_code_loc": 1691,
+    "total_exported_symbols": 31
+  },
+  "entrypoints": [
+    "The Aryana Island/src/AryanaIsland.sol",
+    "The Middle Tower/src/MiddleTower.sol",
+    "The Earth NFT/src/TheEarth.sol",
+    "Ariyana tower/AriyanaTower.sol",
+    "Ariyana F1/AriyanaF1.sol",
+    "Ariyana F1-U1/Ariyana-floor1-u1.sol",
+    "greate tunb/great Tunb.sol",
+    "the Earth/The Earth.sol",
+    "The Middle Tower/test/MiddleTower.t.sol",
+    "The Aryana Island/foundry.toml",
+    "The Middle Tower/foundry.toml",
+    "The Earth NFT/foundry.toml",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161)",
+    "primary_stack": "Solidity ^0.8.20 & ^0.8.27 (OpenZeppelin v5 ERC721, ERC721URIStorage, ERC721Pausable, ERC721Burnable, ERC721Royalty, Ownable) + 3 Foundry workspaces (`The Aryana Island`, `The Middle Tower`, `The Earth NFT`) + 5 Remix/standalone ERC-721 collections (`AriyanaF1`, `AriyanaF1U1`, `AriyanaTower`, `greateTunb`, `the Earth/TheEarth`)"
+  },
+  "symbols": [
+    {
+      "name": "AryanaIsland",
+      "kind": "contract",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 12
+    },
+    {
+      "name": "AryanaIsland.initializeIsland",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 62
+    },
+    {
+      "name": "AryanaIsland.connectToEarth",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 71
+    },
+    {
+      "name": "AryanaIsland.registerTower",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 81
+    },
+    {
+      "name": "AryanaIsland.rentIsland",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 100
+    },
+    {
+      "name": "AryanaIsland.getTowerStatusForTenant",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 112
+    },
+    {
+      "name": "AryanaIsland.getTotalTowers",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 120
+    },
+    {
+      "name": "AryanaIsland.isIslandRented",
+      "kind": "function",
+      "exported": true,
+      "file": "The Aryana Island/src/AryanaIsland.sol",
+      "line": 124
+    },
+    {
+      "name": "MiddleTower",
+      "kind": "contract",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 12
+    },
+    {
+      "name": "MiddleTower.setContractURI",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 46
+    },
+    {
+      "name": "MiddleTower.contractURI",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 50
+    },
+    {
+      "name": "MiddleTower.mintFloor",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 60
+    },
+    {
+      "name": "MiddleTower.updateRentalPrice",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 79
+    },
+    {
+      "name": "MiddleTower.rentFloor",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 90
+    },
+    {
+      "name": "MiddleTower.isAvailable",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 104
+    },
+    {
+      "name": "MiddleTower.withdraw",
+      "kind": "function",
+      "exported": true,
+      "file": "The Middle Tower/src/MiddleTower.sol",
+      "line": 111
+    },
+    {
+      "name": "TheEarth (Foundry)",
+      "kind": "contract",
+      "exported": true,
+      "file": "The Earth NFT/src/TheEarth.sol",
+      "line": 12
+    },
+    {
+      "name": "TheEarth.mintRegion",
+      "kind": "function",
+      "exported": true,
+      "file": "The Earth NFT/src/TheEarth.sol",
+      "line": 26
+    },
+    {
+      "name": "TheEarth.getRegionDetails",
+      "kind": "function",
+      "exported": true,
+      "file": "The Earth NFT/src/TheEarth.sol",
+      "line": 41
+    },
+    {
+      "name": "AriyanaTower",
+      "kind": "contract",
+      "exported": true,
+      "file": "Ariyana tower/AriyanaTower.sol",
+      "line": 11
+    },
+    {
+      "name": "AriyanaF1",
+      "kind": "contract",
+      "exported": true,
+      "file": "Ariyana F1/AriyanaF1.sol",
+      "line": 11
+    },
+    {
+      "name": "AriyanaF1.addCollection",
+      "kind": "function",
+      "exported": true,
+      "file": "Ariyana F1/AriyanaF1.sol",
+      "line": 58
+    },
+    {
+      "name": "AriyanaF1.safeMint",
+      "kind": "function",
+      "exported": true,
+      "file": "Ariyana F1/AriyanaF1.sol",
+      "line": 126
+    },
+    {
+      "name": "AriyanaF1.updateTokenURI",
+      "kind": "function",
+      "exported": true,
+      "file": "Ariyana F1/AriyanaF1.sol",
+      "line": 161
+    },
+    {
+      "name": "AriyanaF1U1",
+      "kind": "contract",
+      "exported": true,
+      "file": "Ariyana F1-U1/Ariyana-floor1-u1.sol",
+      "line": 11
+    },
+    {
+      "name": "greateTunb",
+      "kind": "contract",
+      "exported": true,
+      "file": "greate tunb/great Tunb.sol",
+      "line": 11
+    },
+    {
+      "name": "TheEarth (Royalty)",
+      "kind": "contract",
+      "exported": true,
+      "file": "the Earth/The Earth.sol",
+      "line": 11
+    },
+    {
+      "name": "MiddleTowerTest",
+      "kind": "test_contract",
+      "exported": true,
+      "file": "The Middle Tower/test/MiddleTower.t.sol",
+      "line": 7
+    },
+    {
+      "name": "DeployAryana",
+      "kind": "script_contract",
+      "exported": true,
+      "file": "The Aryana Island/script/DeployAryana.s.sol",
+      "line": 7
+    },
+    {
+      "name": "DeployEarth",
+      "kind": "script_contract",
+      "exported": true,
+      "file": "The Earth NFT/script/DeployEarth.s.sol",
+      "line": 7
+    },
+    {
+      "name": "DeployMiddleTower",
+      "kind": "script_contract",
+      "exported": true,
+      "file": "The Middle Tower/script/DeployMiddleTower.s.sol",
+      "line": 11
+    }
+  ],
+  "cross_repo_edges": [
+    {
+      "peer": "blockchain-abi",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "contracts-citizen-levels",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "geo-maps",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "shared-contracts",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "shared-sdk",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T13:20:00Z",
+  "repo_id": "REPO-033",
+  "operational_alias_id": "REPO-033",
+  "repo_slug": "contracts-citizen-levels",
+  "full_name": "WORLD-OF-METARANG/contracts-citizen-levels",
+  "baseline_commit_sha": "7be5e8525612dd4a166a6a148ada5d25a2b5ebb1",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 84
+  },
+  "metrics": {
+    "total_repository_files": 34,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 23,
+    "source_and_workflow_loc": 4063,
+    "test_files": 6,
+    "test_cases": 32,
+    "test_loc": 775,
+    "total_code_loc": 4838,
+    "total_exported_symbols": 42
+  },
+  "entrypoints": [
+    "HadETasarEngine.sol",
+    "LevelAssets1155.sol",
+    "LevelKeyNFT.sol",
+    "LevelRewardNFT.sol",
+    "UserStorage.sol",
+    "BatchUserStorage.sol",
+    "WhitelistWithLevelsAdvanced.sol",
+    "ThirteenLevelAccess.sol",
+    "ThirteenLevelAccessKey_Deployable.sol",
+    "ProductionLevelSystem.sol",
+    "tokens/PSDToken.sol",
+    "interfaces/IHadETasarPlugins.sol",
+    "hardhat/hardhat.config.js",
+    "scripts/deploy-core.js",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161)",
+    "primary_stack": "Solidity ^0.8.24 (Standalone OpenZeppelin v5-compatible AccessControl/Pausable/ReentrancyGuard/Ownable2Step/ERC721/ERC1155) + Hardhat (`hardhat/hardhat.config.js` Arbitrum One `42161` / Arbitrum Sepolia `421614`) + Ethers v6 deployment scripts"
+  },
+  "symbols": [
+    {
+      "name": "HadETasarEngine",
+      "kind": "contract",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 274
+    },
+    {
+      "name": "HadETasarEngine.setLevelProvider",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 493
+    },
+    {
+      "name": "HadETasarEngine.setProposalRuleHook",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 500
+    },
+    {
+      "name": "HadETasarEngine.setQuorumCalculator",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 506
+    },
+    {
+      "name": "HadETasarEngine.setMarketModule",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 512
+    },
+    {
+      "name": "HadETasarEngine.setJudicialModule",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 524
+    },
+    {
+      "name": "HadETasarEngine.setGovernanceDelays",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 536
+    },
+    {
+      "name": "HadETasarEngine.marketLeaseCapacity",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 585
+    },
+    {
+      "name": "HadETasarEngine.marketRevokeLease",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 637
+    },
+    {
+      "name": "HadETasarEngine.createProposal",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 648
+    },
+    {
+      "name": "HadETasarEngine.createSettlementLiberationProposal",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 665
+    },
+    {
+      "name": "HadETasarEngine.castVote",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 682
+    },
+    {
+      "name": "HadETasarEngine.executeProposal",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 714
+    },
+    {
+      "name": "HadETasarEngine.getCurrentHadETasar",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 1126
+    },
+    {
+      "name": "HadETasarEngine.calculateQuadraticWeight",
+      "kind": "function",
+      "exported": true,
+      "file": "HadETasarEngine.sol",
+      "line": 1143
+    },
+    {
+      "name": "BatchUserStorage",
+      "kind": "contract",
+      "exported": true,
+      "file": "BatchUserStorage.sol",
+      "line": 6
+    },
+    {
+      "name": "BatchUserStorage.addUsersBatch",
+      "kind": "function",
+      "exported": true,
+      "file": "BatchUserStorage.sol",
+      "line": 34
+    },
+    {
+      "name": "UserStorage",
+      "kind": "contract",
+      "exported": true,
+      "file": "UserStorage.sol",
+      "line": 6
+    },
+    {
+      "name": "UserStorage.addUser",
+      "kind": "function",
+      "exported": true,
+      "file": "UserStorage.sol",
+      "line": 48
+    },
+    {
+      "name": "UserStorage.addLevel",
+      "kind": "function",
+      "exported": true,
+      "file": "UserStorage.sol",
+      "line": 74
+    },
+    {
+      "name": "LevelKeyNFT",
+      "kind": "contract",
+      "exported": true,
+      "file": "LevelKeyNFT.sol",
+      "line": 7
+    },
+    {
+      "name": "LevelKeyNFT.mintLevelKey",
+      "kind": "function",
+      "exported": true,
+      "file": "LevelKeyNFT.sol",
+      "line": 47
+    },
+    {
+      "name": "LevelRewardNFT",
+      "kind": "contract",
+      "exported": true,
+      "file": "LevelRewardNFT.sol",
+      "line": 7
+    },
+    {
+      "name": "LevelRewardNFT.mintLevelReward",
+      "kind": "function",
+      "exported": true,
+      "file": "LevelRewardNFT.sol",
+      "line": 46
+    },
+    {
+      "name": "LevelAssets1155",
+      "kind": "contract",
+      "exported": true,
+      "file": "LevelAssets1155.sol",
+      "line": 7
+    },
+    {
+      "name": "LevelAssets1155.configureAsset",
+      "kind": "function",
+      "exported": true,
+      "file": "LevelAssets1155.sol",
+      "line": 81
+    },
+    {
+      "name": "LevelAssets1155.configureDefaultAssets",
+      "kind": "function",
+      "exported": true,
+      "file": "LevelAssets1155.sol",
+      "line": 110
+    },
+    {
+      "name": "LevelAssets1155.mintAsset",
+      "kind": "function",
+      "exported": true,
+      "file": "LevelAssets1155.sol",
+      "line": 139
+    },
+    {
+      "name": "WhitelistWithLevelsAdvanced",
+      "kind": "contract",
+      "exported": true,
+      "file": "WhitelistWithLevelsAdvanced.sol",
+      "line": 6
+    },
+    {
+      "name": "WhitelistWithLevelsAdvanced.assignWallet",
+      "kind": "function",
+      "exported": true,
+      "file": "WhitelistWithLevelsAdvanced.sol",
+      "line": 66
+    },
+    {
+      "name": "WhitelistWithLevels",
+      "kind": "contract",
+      "exported": true,
+      "file": "WhitelistWithLevelsP.sol",
+      "line": 12
+    },
+    {
+      "name": "ThirteenLevelAccessWithWhitelist",
+      "kind": "contract",
+      "exported": true,
+      "file": "WhitelistWithLevelsP.sol",
+      "line": 74
+    },
+    {
+      "name": "MerkleWhitelist",
+      "kind": "contract",
+      "exported": true,
+      "file": "MerkleWhitelist.sol",
+      "line": 7
+    },
+    {
+      "name": "ProductionLevelSystem",
+      "kind": "contract",
+      "exported": true,
+      "file": "ProductionLevelSystem.sol",
+      "line": 10
+    },
+    {
+      "name": "ThirteenLevelAccess",
+      "kind": "contract",
+      "exported": true,
+      "file": "ThirteenLevelAccess.sol",
+      "line": 14
+    },
+    {
+      "name": "ThirteenLevelAccessKeyDeployable",
+      "kind": "contract",
+      "exported": true,
+      "file": "ThirteenLevelAccessKey_Deployable.sol",
+      "line": 13
+    },
+    {
+      "name": "PSDToken",
+      "kind": "contract",
+      "exported": true,
+      "file": "tokens/PSDToken.sol",
+      "line": 11
+    },
+    {
+      "name": "ICitizenshipLevelProvider",
+      "kind": "interface",
+      "exported": true,
+      "file": "interfaces/IHadETasarPlugins.sol",
+      "line": 4
+    },
+    {
+      "name": "IProposalRuleHook",
+      "kind": "interface",
+      "exported": true,
+      "file": "interfaces/IHadETasarPlugins.sol",
+      "line": 8
+    },
+    {
+      "name": "IQuorumCalculator",
+      "kind": "interface",
+      "exported": true,
+      "file": "interfaces/IHadETasarPlugins.sol",
+      "line": 45
+    },
+    {
+      "name": "IHadETasarMarket",
+      "kind": "interface",
+      "exported": true,
+      "file": "interfaces/IHadETasarPlugins.sol",
+      "line": 54
+    },
+    {
+      "name": "IJudicialModule",
+      "kind": "interface",
+      "exported": true,
+      "file": "interfaces/IHadETasarPlugins.sol",
+      "line": 63
+    }
+  ],
+  "cross_repo_edges": [
+    {
+      "peer": "blockchain-abi",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "dao-governance",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "token-psd",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "shared-contracts",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "shared-sdk",
+      "relation": "atomic_lock_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "relation": "atomic_lock_peer"
+    }
+  ]
+}

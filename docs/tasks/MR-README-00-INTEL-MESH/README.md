@@ -20,3 +20,10 @@
 
 ### خلاصه فارسی (`۳۷ از ۴۰`)
 بایگانی نمادهای سالیدیتی، اسکریپت‌های Uniswap V3 و رجیستری ABI برای ۴ مخزن مرحله `stage8a-web3` (`token-psc`، `token-psd`، `defi-uniswap-liquidity` و `blockchain-abi`) بدون دستکاری ۳۳ مخزن قبلی افزوده شد.
+
+## Stage `stage8b-web3` Final Snapshot (`40/40 COMPLETE`)
+- Preserved `snapshots/org-40-symbols-index.json` and all 37 prior per-repo snapshots.
+- Added `snapshots/repos/contracts-citizen-levels.symbols.json` (`42` symbols), `snapshots/repos/contracts-sovereign-assets.symbols.json` (`31` symbols), and `snapshots/repos/dao-governance.symbols.json` (`14` symbols) — achieving **40/40** complete AST symbol snapshot coverage.
+
+### خلاصه فارسی (`۴۰ از ۴۰ تکمیل`)
+بایگانی نمادهای AST برای ۳ مخزن پایانی مرحله `stage8b-web3` (`contracts-citizen-levels`، `contracts-sovereign-assets` و `dao-governance`) بدون دستکاری ۳۷ مخزن قبلی تکمیل و پوشش ۴۰ از ۴۰ مخزن سازمان نهایی شد.
