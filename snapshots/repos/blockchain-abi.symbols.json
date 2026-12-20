@@ -1,0 +1,199 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T12:40:00Z",
+  "repo_id": "REPO-036",
+  "operational_alias_id": "REPO-036",
+  "repo_slug": "blockchain-abi",
+  "full_name": "WORLD-OF-METARANG/blockchain-abi",
+  "baseline_commit_sha": "b0b6cb5dbc642be5fe6e8b746068f88ffb883533",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 89
+  },
+  "metrics": {
+    "total_repository_files": 38,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 3,
+    "source_and_workflow_loc": 288,
+    "test_files": 1,
+    "test_cases": 2,
+    "test_loc": 36,
+    "total_code_loc": 324,
+    "total_exported_symbols": 21
+  },
+  "entrypoints": [
+    "scripts/build-abi-registry.mjs",
+    "dist/index.json",
+    "dist/index.mjs",
+    "dist/index.d.ts",
+    "tests/abi-pipeline.test.mjs",
+    "package.json",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161)",
+    "primary_stack": "Node.js >=22 ESM (`scripts/build-abi-registry.mjs`, `dist/index.{json,mjs,d.ts}`, `node:test`) + 11 Arbitrum One (`chainId: 42161`) Contract ABIs"
+  },
+  "symbols": [
+    {
+      "name": "CONTRACT_SOURCES",
+      "kind": "constant",
+      "exported": true,
+      "file": "scripts/build-abi-registry.mjs",
+      "line": 10
+    },
+    {
+      "name": "sha256Hex",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/build-abi-registry.mjs",
+      "line": 24
+    },
+    {
+      "name": "parseRawAbi",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/build-abi-registry.mjs",
+      "line": 28
+    },
+    {
+      "name": "compileRegistry",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/build-abi-registry.mjs",
+      "line": 38
+    },
+    {
+      "name": "ABI_MANIFEST",
+      "kind": "constant",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 2
+    },
+    {
+      "name": "CONTRACT_NAMES",
+      "kind": "constant",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 122
+    },
+    {
+      "name": "getContractManifestEntry",
+      "kind": "function",
+      "exported": true,
+      "file": "dist/index.mjs",
+      "line": 123
+    },
+    {
+      "name": "AbiManifestEntry",
+      "kind": "interface",
+      "exported": true,
+      "file": "dist/index.d.ts",
+      "line": 1
+    },
+    {
+      "name": "AbiRegistryManifest",
+      "kind": "interface",
+      "exported": true,
+      "file": "dist/index.d.ts",
+      "line": 10
+    },
+    {
+      "name": "ABI::BatchUserStorage (7f/3e/5err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/BatchUserStorage.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::CitizenLevelCore (1f/0e/0err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/CitizenLevelCore.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::CitizenLevelsPele (1f/0e/0err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/CitizenLevelsPele.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::LevelAssets1155 (23f/9e/15err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/LevelAssets1155.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::LevelKeyNFT (24f/7e/14err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/LevelKeyNFT.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::LevelRewardNFT (24f/7e/13err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/LevelRewardNFT.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::LevelRewardNFTLegacy (22f/6e/12err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/LevelRewardNFTLegacy.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::PSCToken [DRIFT: StepVestingWallet] (11f/2e/3err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/PSCToken.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::UniswapV3Liquidity [DRIFT: UniswapV2Factory] (2f/0e/0err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/UniswapV3Liquidity.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::UserStorage (8f/4e/5err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/UserStorage.abi.json",
+      "line": 1
+    },
+    {
+      "name": "ABI::WhitelistWithLevelsAdvanced (13f/4e/8err)",
+      "kind": "abi_contract",
+      "exported": true,
+      "file": "dist/abis/WhitelistWithLevelsAdvanced.abi.json",
+      "line": 1
+    },
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    }
+  ],
+  "atomic_lock_peers": [
+    "shared-contracts",
+    "shared-sdk",
+    "token-psc",
+    "token-psd",
+    "defi-uniswap-liquidity",
+    "contracts-citizen-levels",
+    "contracts-sovereign-assets",
+    "ci-actions"
+  ]
+}

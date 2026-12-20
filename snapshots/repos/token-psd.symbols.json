@@ -1,0 +1,213 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T12:40:00Z",
+  "repo_id": "REPO-032",
+  "operational_alias_id": "REPO-032",
+  "repo_slug": "token-psd",
+  "full_name": "WORLD-OF-METARANG/token-psd",
+  "baseline_commit_sha": "fcaa2d76257dcd3ef244aad5ebcc7a37c1324963",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 92
+  },
+  "metrics": {
+    "total_repository_files": 4,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 1,
+    "source_and_workflow_loc": 343,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 343,
+    "total_exported_symbols": 24
+  },
+  "entrypoints": [
+    "PSD.sol",
+    "README.md",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161)",
+    "primary_stack": "Solidity ^0.8.20 (OpenZeppelin ERC20, ERC20Burnable, Ownable, ReentrancyGuard, SafeERC20, MerkleProof) — zero build/test framework committed"
+  },
+  "symbols": [
+    {
+      "name": "ParadiasToken",
+      "kind": "contract",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 14
+    },
+    {
+      "name": "ParadiasToken.MAX_SUPPLY",
+      "kind": "constant",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 15
+    },
+    {
+      "name": "ParadiasToken.mint",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 25
+    },
+    {
+      "name": "LinearVesting",
+      "kind": "contract",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 32
+    },
+    {
+      "name": "LinearVesting.releasableAmount",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 66
+    },
+    {
+      "name": "LinearVesting.release",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 77
+    },
+    {
+      "name": "LinearVesting.getVestingInfo",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 86
+    },
+    {
+      "name": "Treasury",
+      "kind": "contract",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 99
+    },
+    {
+      "name": "Treasury.deposit",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 119
+    },
+    {
+      "name": "Treasury.withdraw",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 125
+    },
+    {
+      "name": "Treasury.setWhitelist",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 133
+    },
+    {
+      "name": "Treasury.getBalance",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 138
+    },
+    {
+      "name": "SimpleDAO",
+      "kind": "contract",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 145
+    },
+    {
+      "name": "SimpleDAO.createProposal",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 171
+    },
+    {
+      "name": "SimpleDAO.vote",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 181
+    },
+    {
+      "name": "SimpleDAO.executeProposal",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 197
+    },
+    {
+      "name": "SimpleDAO.getProposal",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 206
+    },
+    {
+      "name": "MerkleAirdrop",
+      "kind": "contract",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 220
+    },
+    {
+      "name": "MerkleAirdrop.updateMerkleRoot",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 235
+    },
+    {
+      "name": "MerkleAirdrop.claim",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 241
+    },
+    {
+      "name": "MerkleAirdrop.getClaimableAmount",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 254
+    },
+    {
+      "name": "ParadiasSupplyChain",
+      "kind": "contract",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 265
+    },
+    {
+      "name": "ParadiasSupplyChain.getSystemInfo",
+      "kind": "function",
+      "exported": true,
+      "file": "PSD.sol",
+      "line": 328
+    },
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    }
+  ],
+  "atomic_lock_peers": [
+    "blockchain-abi",
+    "dao-governance",
+    "shared-contracts",
+    "shared-sdk",
+    "ci-actions"
+  ]
+}

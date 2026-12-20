@@ -13,3 +13,10 @@
 
 ### خلاصه فارسی (`۳۳ از ۴۰`)
 بایگانی نمادهای AST و لایه‌های مکانی برای ۳ مخزن GIS مرحله `stage7b-gis` (`map-web`، `map-api` و `geo-maps`) بدون دستکاری ۳۰ مخزن قبلی افزوده شد.
+
+## Stage `stage8a-web3` Incremental Snapshot (`37/40`)
+- Preserved `snapshots/org-40-symbols-index.json` and all 33 prior per-repo snapshots.
+- Added `snapshots/repos/token-psc.symbols.json` (`30` symbols), `snapshots/repos/token-psd.symbols.json` (`24` symbols), `snapshots/repos/defi-uniswap-liquidity.symbols.json` (`15` symbols), and `snapshots/repos/blockchain-abi.symbols.json` (`21` symbols).
+
+### خلاصه فارسی (`۳۷ از ۴۰`)
+بایگانی نمادهای سالیدیتی، اسکریپت‌های Uniswap V3 و رجیستری ABI برای ۴ مخزن مرحله `stage8a-web3` (`token-psc`، `token-psd`، `defi-uniswap-liquidity` و `blockchain-abi`) بدون دستکاری ۳۳ مخزن قبلی افزوده شد.

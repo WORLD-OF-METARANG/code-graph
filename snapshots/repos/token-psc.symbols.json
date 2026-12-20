@@ -1,0 +1,259 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T12:40:00Z",
+  "repo_id": "REPO-031",
+  "operational_alias_id": "REPO-031",
+  "repo_slug": "token-psc",
+  "full_name": "WORLD-OF-METARANG/token-psc",
+  "baseline_commit_sha": "60164d31087a9c49d3248d5874251ced2559107b",
+  "taxonomy": {
+    "science_branch": "blockchain-cryptography",
+    "execution_plane": "OnChain-Web3-Arbitrum",
+    "criticality_tier": "Tier-0-Constitutional",
+    "audit_readiness_pct": 83
+  },
+  "metrics": {
+    "total_repository_files": 22,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 4,
+    "source_and_workflow_loc": 652,
+    "test_files": 1,
+    "test_cases": 10,
+    "test_loc": 335,
+    "total_code_loc": 987,
+    "total_exported_symbols": 30
+  },
+  "entrypoints": [
+    "src/ParadiseSupplyChain.sol",
+    "src/PSCTreasury.sol",
+    "src/SupplyChainModule.sol",
+    "src/MerkleAirdrop.sol",
+    "src/testPSC.t.sol",
+    "foundry.toml",
+    ".github/workflows/metarang-core.yml"
+  ],
+  "external_dependencies": {
+    "blockchain_network": "Arbitrum One (chainId: 42161)",
+    "primary_stack": "Solidity ^0.8.20 (OpenZeppelin v5 ERC20, ERC20Burnable, ERC20Permit, AccessControl, ReentrancyGuard, SafeERC20, MerkleProof) + Foundry (`foundry.toml`)"
+  },
+  "symbols": [
+    {
+      "name": "PSCToken",
+      "kind": "contract",
+      "exported": true,
+      "file": "src/ParadiseSupplyChain.sol",
+      "line": 14
+    },
+    {
+      "name": "PSCToken.TOTAL_SUPPLY",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/ParadiseSupplyChain.sol",
+      "line": 20
+    },
+    {
+      "name": "PSCToken.setTreasury",
+      "kind": "function",
+      "exported": true,
+      "file": "src/ParadiseSupplyChain.sol",
+      "line": 39
+    },
+    {
+      "name": "PSCToken.treasurySet",
+      "kind": "function",
+      "exported": true,
+      "file": "src/ParadiseSupplyChain.sol",
+      "line": 57
+    },
+    {
+      "name": "PSCTreasury",
+      "kind": "contract",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 13
+    },
+    {
+      "name": "PSCTreasury.EXECUTOR_ROLE",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 26
+    },
+    {
+      "name": "PSCTreasury.TIMELOCK_ROLE",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 27
+    },
+    {
+      "name": "PSCTreasury.ANNUAL_RELEASE_BPS",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 31
+    },
+    {
+      "name": "PSCTreasury.INITIAL_RELEASE_DATE",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 39
+    },
+    {
+      "name": "PSCTreasury.initialize",
+      "kind": "function",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 127
+    },
+    {
+      "name": "PSCTreasury.updateWallets",
+      "kind": "function",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 180
+    },
+    {
+      "name": "PSCTreasury.releaseAnnual",
+      "kind": "function",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 210
+    },
+    {
+      "name": "PSCTreasury.rescueTokens",
+      "kind": "function",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 255
+    },
+    {
+      "name": "PSCTreasury.getRemainingSupply",
+      "kind": "function",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 266
+    },
+    {
+      "name": "PSCTreasury.getTimeUntilNextRelease",
+      "kind": "function",
+      "exported": true,
+      "file": "src/PSCTreasury.sol",
+      "line": 270
+    },
+    {
+      "name": "SupplyChainModule",
+      "kind": "contract",
+      "exported": true,
+      "file": "src/SupplyChainModule.sol",
+      "line": 15
+    },
+    {
+      "name": "SupplyChainModule.OPERATOR_ROLE",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/SupplyChainModule.sol",
+      "line": 24
+    },
+    {
+      "name": "SupplyChainModule.BURN_BPS",
+      "kind": "constant",
+      "exported": true,
+      "file": "src/SupplyChainModule.sol",
+      "line": 27
+    },
+    {
+      "name": "SupplyChainModule.processFee",
+      "kind": "function",
+      "exported": true,
+      "file": "src/SupplyChainModule.sol",
+      "line": 62
+    },
+    {
+      "name": "SupplyChainModule.processFeeWithPermit",
+      "kind": "function",
+      "exported": true,
+      "file": "src/SupplyChainModule.sol",
+      "line": 69
+    },
+    {
+      "name": "SupplyChainModule.rescueTokens",
+      "kind": "function",
+      "exported": true,
+      "file": "src/SupplyChainModule.sol",
+      "line": 90
+    },
+    {
+      "name": "MerkleAirdrop",
+      "kind": "contract",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 15
+    },
+    {
+      "name": "MerkleAirdrop.initializeAirdrop",
+      "kind": "function",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 72
+    },
+    {
+      "name": "MerkleAirdrop.claimAirdrop",
+      "kind": "function",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 93
+    },
+    {
+      "name": "MerkleAirdrop.releaseVested",
+      "kind": "function",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 116
+    },
+    {
+      "name": "MerkleAirdrop.executeClawback",
+      "kind": "function",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 134
+    },
+    {
+      "name": "MerkleAirdrop.rescueTokens",
+      "kind": "function",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 156
+    },
+    {
+      "name": "MerkleAirdrop.getClaimableAmount",
+      "kind": "function",
+      "exported": true,
+      "file": "src/MerkleAirdrop.sol",
+      "line": 193
+    },
+    {
+      "name": "PSCTest",
+      "kind": "test_contract",
+      "exported": true,
+      "file": "src/testPSC.t.sol",
+      "line": 17
+    },
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    }
+  ],
+  "atomic_lock_peers": [
+    "blockchain-abi",
+    "defi-uniswap-liquidity",
+    "shared-contracts",
+    "shared-sdk",
+    "ci-actions"
+  ]
+}
