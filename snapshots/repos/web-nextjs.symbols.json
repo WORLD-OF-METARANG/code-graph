@@ -1,0 +1,5111 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T05:50:00Z",
+  "repo_id": "REPO-012",
+  "operational_alias_id": "REPO-012",
+  "repo_slug": "web-nextjs",
+  "full_name": "WORLD-OF-METARANG/web-nextjs",
+  "baseline_commit_sha": "2131b66eb100ab13ec20d700cb9f4d6a18d58bd3",
+  "taxonomy": {
+    "science_branch": "frontend-engineering",
+    "execution_plane": "Web-Portal-SSR-SPA",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 85
+  },
+  "metrics": {
+    "total_repository_files": 871,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 452,
+    "source_and_workflow_loc": 67774,
+    "test_files": 25,
+    "test_cases": 179,
+    "test_loc": 5960,
+    "total_code_loc": 73734,
+    "total_exported_symbols": 707
+  },
+  "entrypoints": [
+    "next.config.js",
+    "src/middleware.ts",
+    "src/app/[lang]/layout.tsx",
+    "src/app/[lang]/page.tsx",
+    "src/app/[lang]/api/webhook/route.ts",
+    "src/app/api/webhook/route.ts",
+    "src/app/api/dev/webhook-inspector/route.ts",
+    "src/app/[lang]/api/model/route.ts",
+    "src/app/[lang]/api/citizen/[id]/route.ts",
+    "src/app/[lang]/api/firstpage-video/[filename]/route.ts",
+    "src/app/[lang]/api/sendEmail/route.ts",
+    "src/schemas/json-ld/registry.ts",
+    "Dockerfile"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@emotion/react": "^11.13.3",
+      "@emotion/styled": "^11.13.0",
+      "@mui/material": "^6.0.2",
+      "@next/bundle-analyzer": "^14.1.0",
+      "@next/font": "^13.4.19",
+      "@supabase/supabase-js": "^2.81.1",
+      "@tailwindcss/typography": "^0.5.16",
+      "atropos": "^2.0.2",
+      "axios": "^1.5.0",
+      "chart.js": "^4.4.7",
+      "clsx": "^2.1.1",
+      "date-fns": "^4.1.0",
+      "embla-carousel-react": "^8.6.0",
+      "formik": "^2.4.3",
+      "gltf-loader": "^1.0.0",
+      "gsap": "^3.15.0",
+      "html-truncate": "^1.2.2",
+      "jalaali-js": "^1.2.8",
+      "js-cookie": "^3.0.5",
+      "keen-slider": "^6.8.6",
+      "lottie-react": "^2.4.0",
+      "maplibre-gl": "6.4.1",
+      "moment-jalaali": "^0.10.4",
+      "motion": "^12.43.0",
+      "next": "16.4.3",
+      "next-seo": "^6.4.0",
+      "next-themes": "^0.2.1",
+      "nodemailer": "^10.0.16",
+      "persianjs": "^0.4.0",
+      "randomcolor": "^0.6.2",
+      "react": "19.2.8",
+      "react-cookie": "^7.2.0",
+      "react-dom": "19.2.8",
+      "react-google-recaptcha": "^3.1.0",
+      "react-map-gl": "8.1.3",
+      "react-masonry-css": "^1.0.16",
+      "react-modal": "^3.16.1",
+      "react-player": "^2.15.1",
+      "react-quill-new": "^3.7.0",
+      "react-select": "^5.10.2",
+      "react-slick": "^0.31.0",
+      "react-spinners": "^0.17.0",
+      "react-toastify": "^10.0.6",
+      "react-tooltip": "^5.23.0",
+      "sharp": "^0.35.5",
+      "slick-carousel": "^1.8.1",
+      "swiper": "12.1.2",
+      "tailwind-merge": "^3.6.0",
+      "three": "^0.185.0",
+      "webpack": "^5.82.0",
+      "yup": "^1.2.0"
+    },
+    "dev": {
+      "@fortawesome/fontawesome-svg-core": "^6.4.0",
+      "@fortawesome/free-solid-svg-icons": "^6.4.0",
+      "@fortawesome/react-fontawesome": "^0.2.0",
+      "@playwright/test": "1.56.1",
+      "@svgr/webpack": "^8.1.0",
+      "@tailwindcss/postcss": "^4.3.3",
+      "@testing-library/dom": "^10.4.2",
+      "@testing-library/jest-dom": "6.9.1",
+      "@testing-library/react": "^16.3.3",
+      "@testing-library/user-event": "14.6.1",
+      "@types/js-cookie": "^3.0.6",
+      "@types/node": "20.19.25",
+      "@types/nodemailer": "^6.4.17",
+      "@types/randomcolor": "^0.5.9",
+      "@types/react": "^19.2.18",
+      "@types/react-dom": "^19.2.4",
+      "@types/react-google-recaptcha": "^2.1.5",
+      "@types/react-modal": "^3.16.0",
+      "@types/three": "^0.185.0",
+      "@vitejs/plugin-react": "4.7.0",
+      "eslint": "^9.39.5",
+      "eslint-config-next": "^16.3.8",
+      "jsdom": "26.1.0",
+      "msw": "2.11.5",
+      "tailwindcss": "^4.3.3",
+      "typescript": "^5.9.3",
+      "vite": "6.4.5",
+      "vitest": "4.1.12",
+      "webpack-bundle-analyzer": "^4.10.2",
+      "@schemaorg-rs/wasm": "0.3.0",
+      "axe-core": "4.14.0"
+    }
+  },
+  "symbols": [
+    {
+      "name": "Google Search Console Rich Results Inspection",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/google-rich-results-inspection.yml",
+      "line": 1
+    },
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 1
+    },
+    {
+      "name": "Next.js Quality, Isolated & Lighthouse Suites",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/nextjs-suites.yml",
+      "line": 1
+    },
+    {
+      "name": "register",
+      "kind": "export",
+      "exported": true,
+      "file": "instrumentation.ts",
+      "line": 10
+    },
+    {
+      "name": "ChecklistReporter",
+      "kind": "export",
+      "exported": true,
+      "file": "scripts/vitest-checklist-reporter.mjs",
+      "line": 29
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/about/layout.tsx",
+      "line": 6
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/about/layout.tsx",
+      "line": 7
+    },
+    {
+      "name": "AboutLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/about/layout.tsx",
+      "line": 12
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/about/page.tsx",
+      "line": 20
+    },
+    {
+      "name": "AboutPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/about/page.tsx",
+      "line": 59
+    },
+    {
+      "name": "AdminArticles",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/admin/AdminArticles.tsx",
+      "line": 62
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/admin/layout.tsx",
+      "line": 2
+    },
+    {
+      "name": "AdminLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/admin/layout.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminArticlesWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/admin/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "WebhookInspectorPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/admin/webhook-inspector/page.tsx",
+      "line": 19
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/citizen/[id]/route.ts",
+      "line": 3
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/firstpage-video/[filename]/route.ts",
+      "line": 9
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/flag/[filename]/route.ts",
+      "line": 20
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/model/route.ts",
+      "line": 81
+    },
+    {
+      "name": "OPTIONS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/model/route.ts",
+      "line": 453
+    },
+    {
+      "name": "runtime",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/sendEmail/route.ts",
+      "line": 3
+    },
+    {
+      "name": "POST",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/sendEmail/route.ts",
+      "line": 29
+    },
+    {
+      "name": "runtime",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/webhook/route.ts",
+      "line": 3
+    },
+    {
+      "name": "POST",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/api/webhook/route.ts",
+      "line": 5
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/[category]/[slug]/page.tsx",
+      "line": 1
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/[category]/[slug]/page.tsx",
+      "line": 76
+    },
+    {
+      "name": "dynamicParams",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/[category]/[slug]/page.tsx",
+      "line": 163
+    },
+    {
+      "name": "ArticlePage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/[category]/[slug]/page.tsx",
+      "line": 172
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/[category]/page.tsx",
+      "line": 22
+    },
+    {
+      "name": "CategoryPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/[category]/page.tsx",
+      "line": 87
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/page.tsx",
+      "line": 16
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/page.tsx",
+      "line": 62
+    },
+    {
+      "name": "CategoriesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/categories/page.tsx",
+      "line": 64
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/page.tsx",
+      "line": 23
+    },
+    {
+      "name": "ArticlesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/articles/page.tsx",
+      "line": 72
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/calendar/[id]/page.tsx",
+      "line": 78
+    },
+    {
+      "name": "EventPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/calendar/[id]/page.tsx",
+      "line": 133
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/calendar/page.tsx",
+      "line": 114
+    },
+    {
+      "name": "CalendarPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/calendar/page.tsx",
+      "line": 190
+    },
+    {
+      "name": "BuildingIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/BuildingIcon.tsx",
+      "line": 6
+    },
+    {
+      "name": "BuildingsChart",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/BuildingsChart.tsx",
+      "line": 59
+    },
+    {
+      "name": "BuildingsList",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/BuildingsList.tsx",
+      "line": 541
+    },
+    {
+      "name": "BuildingsSummary",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/BuildingsSummary.tsx",
+      "line": 91
+    },
+    {
+      "name": "Period",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 4
+    },
+    {
+      "name": "PERIOD_OPTIONS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 6
+    },
+    {
+      "name": "BuildingKarbariCode",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 17
+    },
+    {
+      "name": "IconKey",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 18
+    },
+    {
+      "name": "BUILDING_KARBARI_STYLE",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 41
+    },
+    {
+      "name": "styleForKarbari",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 52
+    },
+    {
+      "name": "KarbariOption",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/buildingsShared.ts",
+      "line": 64
+    },
+    {
+      "name": "CitizenBuildings",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/page.tsx",
+      "line": 36
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/buildings/page.tsx",
+      "line": 158
+    },
+    {
+      "name": "CitizenSinglePage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/page.tsx",
+      "line": 43
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/page.tsx",
+      "line": 194
+    },
+    {
+      "name": "CitizenReferral",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/referral/page.tsx",
+      "line": 44
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/referral/page.tsx",
+      "line": 189
+    },
+    {
+      "name": "FeatureSummaryItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/FeatureCard.tsx",
+      "line": 9
+    },
+    {
+      "name": "FeatureCardSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/FeatureCard.tsx",
+      "line": 103
+    },
+    {
+      "name": "FeaturesChart",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/FeaturesChart.tsx",
+      "line": 19
+    },
+    {
+      "name": "FeaturesMap",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/FeaturesMap.tsx",
+      "line": 402
+    },
+    {
+      "name": "FeaturesSummary",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/FeaturesSummary.tsx",
+      "line": 28
+    },
+    {
+      "name": "MapMarkerItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/Map.tsx",
+      "line": 40
+    },
+    {
+      "name": "MapComponent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/Map.tsx",
+      "line": 378
+    },
+    {
+      "name": "Period",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 6
+    },
+    {
+      "name": "PERIOD_OPTIONS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 8
+    },
+    {
+      "name": "PERIOD_LABEL_FA",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 15
+    },
+    {
+      "name": "IconKey",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 31
+    },
+    {
+      "name": "resolveIconKey",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 41
+    },
+    {
+      "name": "ICON_COLORS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 54
+    },
+    {
+      "name": "getKarbariLabel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 107
+    },
+    {
+      "name": "getKarbariDescription",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 155
+    },
+    {
+      "name": "colorForLabel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 160
+    },
+    {
+      "name": "KarbariOption",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 164
+    },
+    {
+      "name": "buildFeatureLink",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/featuresShared.tsx",
+      "line": 173
+    },
+    {
+      "name": "CitizenFeaturesSummary",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/page.tsx",
+      "line": 37
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/summary/page.tsx",
+      "line": 171
+    },
+    {
+      "name": "AssetIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/AssetIcon.tsx",
+      "line": 28
+    },
+    {
+      "name": "WalletHistory",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/WalletHistory.tsx",
+      "line": 24
+    },
+    {
+      "name": "WalletHistoryLoader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/WalletHistoryLoader.tsx",
+      "line": 13
+    },
+    {
+      "name": "WalletSummaryCardSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/WalletSkeletons.tsx",
+      "line": 6
+    },
+    {
+      "name": "WalletSummaryGridSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/WalletSkeletons.tsx",
+      "line": 39
+    },
+    {
+      "name": "WalletChartSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/WalletSkeletons.tsx",
+      "line": 51
+    },
+    {
+      "name": "WalletSummaryCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/WalletSummaryCard.tsx",
+      "line": 26
+    },
+    {
+      "name": "CitizenWalletHistory",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/page.tsx",
+      "line": 37
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/page.tsx",
+      "line": 170
+    },
+    {
+      "name": "Period",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 2
+    },
+    {
+      "name": "SummaryItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 4
+    },
+    {
+      "name": "ChartPoint",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 14
+    },
+    {
+      "name": "ChartAssetData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 19
+    },
+    {
+      "name": "AssetIconType",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 24
+    },
+    {
+      "name": "ASSET_CONFIG",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 38
+    },
+    {
+      "name": "ASSET_ORDER",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 102
+    },
+    {
+      "name": "getAssetLabel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 108
+    },
+    {
+      "name": "PERIOD_OPTIONS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 130
+    },
+    {
+      "name": "PERIOD_EARNED_UNIQUE_IDS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 161
+    },
+    {
+      "name": "PERIOD_EARNED_FALLBACKS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 168
+    },
+    {
+      "name": "getPeriodEarnedLabel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 175
+    },
+    {
+      "name": "getPeriodEarnedLabels",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 192
+    },
+    {
+      "name": "CARD_HEIGHT",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.types.ts",
+      "line": 207
+    },
+    {
+      "name": "buildWalletQuery",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/[id]/wallet/walletHistory.utils.ts",
+      "line": 12
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/page.tsx",
+      "line": 16
+    },
+    {
+      "name": "CitizensPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/citizens/page.tsx",
+      "line": 63
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/contact/layout.tsx",
+      "line": 7
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/contact/layout.tsx",
+      "line": 8
+    },
+    {
+      "name": "ContactLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/contact/layout.tsx",
+      "line": 13
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/contact/page.tsx",
+      "line": 18
+    },
+    {
+      "name": "AboutPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/contact/page.tsx",
+      "line": 57
+    },
+    {
+      "name": "Loading",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/[subcategory]/[videoId]/loading.tsx",
+      "line": 2
+    },
+    {
+      "name": "EducationVideo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/[subcategory]/[videoId]/page.tsx",
+      "line": 31
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/[subcategory]/[videoId]/page.tsx",
+      "line": 197
+    },
+    {
+      "name": "EducationSubcategory",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/[subcategory]/page.tsx",
+      "line": 42
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/[subcategory]/page.tsx",
+      "line": 180
+    },
+    {
+      "name": "EducationCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/page.tsx",
+      "line": 34
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/[category]/page.tsx",
+      "line": 131
+    },
+    {
+      "name": "EducationCategoryAll",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/page.tsx",
+      "line": 22
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/category/page.tsx",
+      "line": 97
+    },
+    {
+      "name": "CitizensPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/page.tsx",
+      "line": 22
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/education/page.tsx",
+      "line": 106
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/enamad/page.tsx",
+      "line": 12
+    },
+    {
+      "name": "EnamadPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/enamad/page.tsx",
+      "line": 53
+    },
+    {
+      "name": "dynamicParams",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/layout.tsx",
+      "line": 32
+    },
+    {
+      "name": "LangLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/layout.tsx",
+      "line": 33
+    },
+    {
+      "name": "LevelHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/[levelName]/LevelHeader.tsx",
+      "line": 4
+    },
+    {
+      "name": "Error",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/[levelName]/[tabs]/error.tsx",
+      "line": 4
+    },
+    {
+      "name": "Loading",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/[levelName]/[tabs]/loading.tsx",
+      "line": 17
+    },
+    {
+      "name": "LevelTabPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/[levelName]/[tabs]/page.tsx",
+      "line": 45
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/[levelName]/[tabs]/page.tsx",
+      "line": 91
+    },
+    {
+      "name": "LevelLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/[levelName]/layout.tsx",
+      "line": 36
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/page.tsx",
+      "line": 27
+    },
+    {
+      "name": "LevelsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/levels/citizen/page.tsx",
+      "line": 81
+    },
+    {
+      "name": "Loading",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/loading-disable.tsx",
+      "line": 1
+    },
+    {
+      "name": "AdminNews",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/admin/AdminNews.tsx",
+      "line": 63
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/admin/layout.tsx",
+      "line": 2
+    },
+    {
+      "name": "AdminLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/admin/layout.tsx",
+      "line": 9
+    },
+    {
+      "name": "AdminNewsWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/admin/page.tsx",
+      "line": 9
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/[category]/[slug]/page.tsx",
+      "line": 1
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/[category]/[slug]/page.tsx",
+      "line": 190
+    },
+    {
+      "name": "dynamicParams",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/[category]/[slug]/page.tsx",
+      "line": 285
+    },
+    {
+      "name": "NewsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/[category]/[slug]/page.tsx",
+      "line": 291
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/[category]/page.tsx",
+      "line": 110
+    },
+    {
+      "name": "NewsCategoryPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/[category]/page.tsx",
+      "line": 193
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/page.tsx",
+      "line": 17
+    },
+    {
+      "name": "revalidate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/page.tsx",
+      "line": 75
+    },
+    {
+      "name": "NewsCategoriesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/categories/page.tsx",
+      "line": 77
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/page.tsx",
+      "line": 118
+    },
+    {
+      "name": "NewsPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/news/page.tsx",
+      "line": 183
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/page.tsx",
+      "line": 54
+    },
+    {
+      "name": "LangPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/page.tsx",
+      "line": 125
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/rand-id/hm/page.tsx",
+      "line": 27
+    },
+    {
+      "name": "RounPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/rand-id/hm/page.tsx",
+      "line": 91
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/versions/[[...versions]]/page.tsx",
+      "line": 1
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/versions/[[...versions]]/page.tsx",
+      "line": 143
+    },
+    {
+      "name": "VersionPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/versions/[[...versions]]/page.tsx",
+      "line": 245
+    },
+    {
+      "name": "Loading",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/versions/loading.tsx",
+      "line": 5
+    },
+    {
+      "name": "generateMetadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/whitepaper/page.tsx",
+      "line": 44
+    },
+    {
+      "name": "ArticlesPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/[lang]/whitepaper/page.tsx",
+      "line": 101
+    },
+    {
+      "name": "runtime",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/dev/webhook-inspector/route.ts",
+      "line": 3
+    },
+    {
+      "name": "dynamic",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/dev/webhook-inspector/route.ts",
+      "line": 5
+    },
+    {
+      "name": "GET",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/dev/webhook-inspector/route.ts",
+      "line": 13
+    },
+    {
+      "name": "DELETE",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/dev/webhook-inspector/route.ts",
+      "line": 23
+    },
+    {
+      "name": "runtime",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/webhook/route.ts",
+      "line": 3
+    },
+    {
+      "name": "POST",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/api/webhook/route.ts",
+      "line": 5
+    },
+    {
+      "name": "GlobalError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/global-error.tsx",
+      "line": 4
+    },
+    {
+      "name": "metadata",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/layout.jsx",
+      "line": 8
+    },
+    {
+      "name": "RootLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/layout.jsx",
+      "line": 21
+    },
+    {
+      "name": "NotFound",
+      "kind": "export",
+      "exported": true,
+      "file": "src/app/not-found.tsx",
+      "line": 9
+    },
+    {
+      "name": "ActiveSearchModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Search/ActiveSearchModule.tsx",
+      "line": 2
+    },
+    {
+      "name": "ItemsSearch",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Search/ItemsSearch.tsx",
+      "line": 10
+    },
+    {
+      "name": "SearchComponent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/Search/SearchComponent.tsx",
+      "line": 14
+    },
+    {
+      "name": "AvalancheBanner",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/banner/MetarangBanner.tsx",
+      "line": 8
+    },
+    {
+      "name": "ArticleCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/card/ArticleCard.tsx",
+      "line": 20
+    },
+    {
+      "name": "ListData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/card/EducationCategoriesCard.tsx",
+      "line": 48
+    },
+    {
+      "name": "LevelCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/card/LevelCard.tsx",
+      "line": 9
+    },
+    {
+      "name": "ArticleCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/card/MainNewsCard.tsx",
+      "line": 18
+    },
+    {
+      "name": "VideoCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/card/VideoCard.tsx",
+      "line": 10
+    },
+    {
+      "name": "CustomErrorPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/error/CustomErrorPage.tsx",
+      "line": 20
+    },
+    {
+      "name": "NotFoundPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/error/NotFoundPage.tsx",
+      "line": 16
+    },
+    {
+      "name": "ArticleCategoriesContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategoriesContent.tsx",
+      "line": 18
+    },
+    {
+      "name": "CategoriesGrid",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategoriesGrid.tsx",
+      "line": 13
+    },
+    {
+      "name": "CategoriesGridClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategoriesList.tsx",
+      "line": 16
+    },
+    {
+      "name": "Author",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategorySorted.tsx",
+      "line": 6
+    },
+    {
+      "name": "Tag",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategorySorted.tsx",
+      "line": 18
+    },
+    {
+      "name": "Stats",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategorySorted.tsx",
+      "line": 23
+    },
+    {
+      "name": "Article",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategorySorted.tsx",
+      "line": 30
+    },
+    {
+      "name": "CategoryClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/ArticleCategorySorted.tsx",
+      "line": 57
+    },
+    {
+      "name": "BreakingNewsSliderClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/BreakingNewsSlider/BreakingNewsSlider.client.tsx",
+      "line": 16
+    },
+    {
+      "name": "BreakingNewsSlider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/BreakingNewsSlider/BreakingNewsSlider.server.tsx",
+      "line": 8
+    },
+    {
+      "name": "BreakingNewsSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/BreakingNewsSlider/Skeleton.tsx",
+      "line": 2
+    },
+    {
+      "name": "CategoriesGridClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategoriesList.tsx",
+      "line": 17
+    },
+    {
+      "name": "Author",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategoryItemsGrid.tsx",
+      "line": 6
+    },
+    {
+      "name": "Tag",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategoryItemsGrid.tsx",
+      "line": 12
+    },
+    {
+      "name": "Stats",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategoryItemsGrid.tsx",
+      "line": 17
+    },
+    {
+      "name": "Article",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategoryItemsGrid.tsx",
+      "line": 24
+    },
+    {
+      "name": "CategoryClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategoryItemsGrid.tsx",
+      "line": 48
+    },
+    {
+      "name": "CategorySortedContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/CategorySortedContent.tsx",
+      "line": 24
+    },
+    {
+      "name": "News",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/LatestNews.tsx",
+      "line": 18
+    },
+    {
+      "name": "NewsMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/MetaNews.tsx",
+      "line": 71
+    },
+    {
+      "name": "NewsCategoriesContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsCategoriesContent.tsx",
+      "line": 85
+    },
+    {
+      "name": "NewsByCategorySection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsCategoriesSection.tsx",
+      "line": 31
+    },
+    {
+      "name": "NewsContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsContent.tsx",
+      "line": 173
+    },
+    {
+      "name": "NewsGallerySimple",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsGallery.tsx",
+      "line": 11
+    },
+    {
+      "name": "NewsStats",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsStats.tsx",
+      "line": 21
+    },
+    {
+      "name": "NewsCategoryContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsSubCategoryContent.tsx",
+      "line": 112
+    },
+    {
+      "name": "ArticleTagsSimple",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/NewsTags.tsx",
+      "line": 16
+    },
+    {
+      "name": "getTopWritersUsers",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/TopWritersArticles.tsx",
+      "line": 22
+    },
+    {
+      "name": "TopWritersArticles",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/TopWritersArticles.tsx",
+      "line": 64
+    },
+    {
+      "name": "TopWritersClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/TopWritersClient.tsx",
+      "line": 7
+    },
+    {
+      "name": "VideoNewsInlinePlayer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/VideoNewsList.tsx",
+      "line": 33
+    },
+    {
+      "name": "DashboardHeaderModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/categories/DashboardHeaderModule.tsx",
+      "line": 43
+    },
+    {
+      "name": "SlugsModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/categories/SlugsModule.tsx",
+      "line": 2
+    },
+    {
+      "name": "handlerLikeComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 2
+    },
+    {
+      "name": "handlerDisLikeComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 34
+    },
+    {
+      "name": "handlerDeleteComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 65
+    },
+    {
+      "name": "handlerReportComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 102
+    },
+    {
+      "name": "handleClick",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 149
+    },
+    {
+      "name": "handleChange",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 159
+    },
+    {
+      "name": "handleSubmit",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/comments/utils/helper.tsx",
+      "line": 163
+    },
+    {
+      "name": "Features",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/Features.tsx",
+      "line": 12
+    },
+    {
+      "name": "GeneralInfo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/GeneralInfo.tsx",
+      "line": 6
+    },
+    {
+      "name": "ImageBox",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/ImageBox.tsx",
+      "line": 120
+    },
+    {
+      "name": "InteractiveGemImage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/InteractiveGemImage.tsx",
+      "line": 72
+    },
+    {
+      "name": "LevelsClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/LevelsClient.tsx",
+      "line": 5
+    },
+    {
+      "name": "LevelsContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/LevelsContent.tsx",
+      "line": 38
+    },
+    {
+      "name": "Permissions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/Permissions.tsx",
+      "line": 3
+    },
+    {
+      "name": "Prize",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/Prize.tsx",
+      "line": 3
+    },
+    {
+      "name": "Sample3D",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/Sample3D.tsx",
+      "line": 25
+    },
+    {
+      "name": "TabSelector",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/levels/TabSelector.tsx",
+      "line": 15
+    },
+    {
+      "name": "Codebase",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/Codebase.tsx",
+      "line": 27
+    },
+    {
+      "name": "EcosystemFeatures",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/EcosystemFeatures.tsx",
+      "line": 19
+    },
+    {
+      "name": "EcosystemIntro",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/EcosystemIntro.tsx",
+      "line": 9
+    },
+    {
+      "name": "FoundationGrants",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/FoundationGrants.tsx",
+      "line": 9
+    },
+    {
+      "name": "MetaFeatures",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/MetaFeatures.tsx",
+      "line": 19
+    },
+    {
+      "name": "AvalancheNetwork",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/MetarangNetwork.tsx",
+      "line": 71
+    },
+    {
+      "name": "AvalancheSolutions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/MetarangSolutions.tsx",
+      "line": 201
+    },
+    {
+      "name": "AvalancheStories",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/MetarangStories.tsx",
+      "line": 174
+    },
+    {
+      "name": "PoweredBy",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/PoweredBy.tsx",
+      "line": 20
+    },
+    {
+      "name": "TrustedBy",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/onepager/TrustedBy.tsx",
+      "line": 14
+    },
+    {
+      "name": "ProfileAbout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileAbout.tsx",
+      "line": 148
+    },
+    {
+      "name": "ProfileContentClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileClientSection.tsx",
+      "line": 22
+    },
+    {
+      "name": "ProfileData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileContent.tsx",
+      "line": 15
+    },
+    {
+      "name": "ProfileDetails",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileDatails.tsx",
+      "line": 7
+    },
+    {
+      "name": "ProfileHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileHeader.tsx",
+      "line": 6
+    },
+    {
+      "name": "ProfileImages",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileImages.tsx",
+      "line": 7
+    },
+    {
+      "name": "ProfileTopMobile",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/ProfileTopMobile.tsx",
+      "line": 27
+    },
+    {
+      "name": "ProfileDetailsInteresting",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/detailsInterest.tsx",
+      "line": 1
+    },
+    {
+      "name": "ProfileDetailsDetails",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/profile/secondDetails.tsx",
+      "line": 2
+    },
+    {
+      "name": "LoginButtonModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/video/LoginButtonModule.tsx",
+      "line": 7
+    },
+    {
+      "name": "SharedPageVideos",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/video/SharedPageVideos.tsx",
+      "line": 12
+    },
+    {
+      "name": "SingleVideoSlugModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/features/video/SingleVideoSlugModule.tsx",
+      "line": 5
+    },
+    {
+      "name": "CitizenListLoader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/CitizenListLoader.tsx",
+      "line": 19
+    },
+    {
+      "name": "EducationCategoriesContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/EducationCategoriesContent.tsx",
+      "line": 14
+    },
+    {
+      "name": "EducationCategoryAllContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/EducationCategoryAllContent.tsx",
+      "line": 19
+    },
+    {
+      "name": "EducationList",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/EducationList.tsx",
+      "line": 18
+    },
+    {
+      "name": "EducationListContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/EducationListContent.tsx",
+      "line": 26
+    },
+    {
+      "name": "EducationCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/EducationPagePreviewCategories.tsx",
+      "line": 5
+    },
+    {
+      "name": "ListDataEducation",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/ListDataEducation.tsx",
+      "line": 8
+    },
+    {
+      "name": "EducationSubcategoriesClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/ListSubCategoriesEducation.tsx",
+      "line": 27
+    },
+    {
+      "name": "ListVideos",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/ListVideosSubCategories.tsx",
+      "line": 15
+    },
+    {
+      "name": "List",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/TeamStaticList.tsx",
+      "line": 175
+    },
+    {
+      "name": "CitizenList",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/list/citizenList.jsx",
+      "line": 15
+    },
+    {
+      "name": "ModalCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/modal/ModalCard.tsx",
+      "line": 47
+    },
+    {
+      "name": "MenuItemPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/modal/modal.tsx",
+      "line": 11
+    },
+    {
+      "name": "BreadCrumb",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/BreadCrumb.tsx",
+      "line": 24
+    },
+    {
+      "name": "ClipButton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/ClipButton.tsx",
+      "line": 11
+    },
+    {
+      "name": "ClipSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/ClipContainer.tsx",
+      "line": 94
+    },
+    {
+      "name": "ContactSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/ContactSection.tsx",
+      "line": 10
+    },
+    {
+      "name": "LevelBadge",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/LevelBadge.tsx",
+      "line": 15
+    },
+    {
+      "name": "AvalancheCTA",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/MetarangCTA.tsx",
+      "line": 153
+    },
+    {
+      "name": "SectionInputSearch",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/SectionInputSearch.tsx",
+      "line": 20
+    },
+    {
+      "name": "ShowSocialWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/ShowSocialWrapper.tsx",
+      "line": 27
+    },
+    {
+      "name": "ShredPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/ShredPage.tsx",
+      "line": 10
+    },
+    {
+      "name": "ShareArticlePage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/ShredpageArticle.tsx",
+      "line": 19
+    },
+    {
+      "name": "DynamicFooter",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/footer/DynamicFooter.tsx",
+      "line": 16
+    },
+    {
+      "name": "Footer2",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/footer/Footer.tsx",
+      "line": 23
+    },
+    {
+      "name": "getLevelNumber",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/gemColors.ts",
+      "line": 33
+    },
+    {
+      "name": "getGemGlowColor",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/gemColors.ts",
+      "line": 41
+    },
+    {
+      "name": "getGemPrimaryColor",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/gemColors.ts",
+      "line": 46
+    },
+    {
+      "name": "getGemRouteName",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/gemColors.ts",
+      "line": 51
+    },
+    {
+      "name": "getGemUniqueId",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/gemColors.ts",
+      "line": 55
+    },
+    {
+      "name": "GemImage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/gemImage.tsx",
+      "line": 32
+    },
+    {
+      "name": "getGemGlowColor",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/shared/gemImage.tsx",
+      "line": 15
+    },
+    {
+      "name": "getGemPrimaryColor",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/shared/gemImage.tsx",
+      "line": 15
+    },
+    {
+      "name": "SideBarContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/AllSideTab.jsx",
+      "line": 37
+    },
+    {
+      "name": "ConditionalSidebar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/ConditionalSidebar.tsx",
+      "line": 18
+    },
+    {
+      "name": "ConditionalSidebarServer",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/ConditionalSidebarServer.tsx",
+      "line": 14
+    },
+    {
+      "name": "ProfileHeaderMobile",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/HeaderMobile.tsx",
+      "line": 44
+    },
+    {
+      "name": "SideBarContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/LevelSideTab.jsx",
+      "line": 12
+    },
+    {
+      "name": "LoginMenuModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/LoginMenuModule.tsx",
+      "line": 9
+    },
+    {
+      "name": "MenuProfileModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/MenuProfileModule.tsx",
+      "line": 2
+    },
+    {
+      "name": "SideBar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/SideBar.jsx",
+      "line": 19
+    },
+    {
+      "name": "SidebarTooltip",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/SidebarTooltip.tsx",
+      "line": 16
+    },
+    {
+      "name": "SvgIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/SvgIcon.tsx",
+      "line": 44
+    },
+    {
+      "name": "ListMenuSvgModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/sidebar/list/ListMenuSvgModule.tsx",
+      "line": 2
+    },
+    {
+      "name": "InfiniteTrustedSlider",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/slider/InfiniteTrustedSlider.tsx",
+      "line": 15
+    },
+    {
+      "name": "Article",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/slider/LatestArticlesSlider.tsx",
+      "line": 29
+    },
+    {
+      "name": "NewsStories",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/slider/NewsStories.tsx",
+      "line": 26
+    },
+    {
+      "name": "AvalancheTrustedProps",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/slider/TrustedBySimple.tsx",
+      "line": 63
+    },
+    {
+      "name": "WhyMetarang",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/shared/slider/WhyMetarang.tsx",
+      "line": 25
+    },
+    {
+      "name": "AccordionSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/AccordionSkeleton.tsx",
+      "line": 7
+    },
+    {
+      "name": "ArticleCategoriesListSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/ArticleCategoriesListSkeleton.tsx",
+      "line": 12
+    },
+    {
+      "name": "ArticlesSliderSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/ArticlesSliderSkeleton.tsx",
+      "line": 15
+    },
+    {
+      "name": "CalendarSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/CalendarSkeleton.tsx",
+      "line": 5
+    },
+    {
+      "name": "CardsSectionSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/CardsSectionSkeleton.tsx",
+      "line": 8
+    },
+    {
+      "name": "CitizenListSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/CitizenListSkeleton.tsx",
+      "line": 14
+    },
+    {
+      "name": "CitizenReferralSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/CitizenReferralSkeleton.tsx",
+      "line": 8
+    },
+    {
+      "name": "DetailItemSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/DetailItemSkeleton.tsx",
+      "line": 9
+    },
+    {
+      "name": "EducationCategorySkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/EducationCategorySkeleton.tsx",
+      "line": 22
+    },
+    {
+      "name": "GemSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/GemGiftSkeleton.tsx",
+      "line": 10
+    },
+    {
+      "name": "GiftSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/GemGiftSkeleton.tsx",
+      "line": 30
+    },
+    {
+      "name": "GeneralInfoSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/GeneralInfoSkeleton.tsx",
+      "line": 5
+    },
+    {
+      "name": "ImageBoxSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/ImageBoxSkeleton.tsx",
+      "line": 1
+    },
+    {
+      "name": "InviteChartSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/InviteChartSkeleton.tsx",
+      "line": 4
+    },
+    {
+      "name": "InviteListSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/InviteListSkeleton.tsx",
+      "line": 4
+    },
+    {
+      "name": "LevelsClientSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/LevelsClientSkeleton.tsx",
+      "line": 12
+    },
+    {
+      "name": "PermissionsSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/PermissionsSkeleton.tsx",
+      "line": 9
+    },
+    {
+      "name": "PrizeSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/PrizeSkeleton.tsx",
+      "line": 4
+    },
+    {
+      "name": "ProfileSectionSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/ProfileSectionSkeleton.tsx",
+      "line": 4
+    },
+    {
+      "name": "SectionTeamSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/SectionTeamSkeleton.tsx",
+      "line": 68
+    },
+    {
+      "name": "SectionTimerSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/SectionTimerSkeleton.tsx",
+      "line": 83
+    },
+    {
+      "name": "ShowAllCategoriesEducationListSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/ShowAllCategoriesEducationListSkeleton.tsx",
+      "line": 10
+    },
+    {
+      "name": "SingleEventSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/SingleEventSkeleton.tsx",
+      "line": 4
+    },
+    {
+      "name": "TopTrainersSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/TopTrainersSkeleton.tsx",
+      "line": 15
+    },
+    {
+      "name": "TopWritersSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/TopWritersSkeleton.tsx",
+      "line": 9
+    },
+    {
+      "name": "UserCardSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/UserCardSkeleton.tsx",
+      "line": 65
+    },
+    {
+      "name": "VersionListSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/VersionListSkeleton.tsx",
+      "line": 9
+    },
+    {
+      "name": "VideoCardSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/skeleton/VideoCardSkeleton.tsx",
+      "line": 60
+    },
+    {
+      "name": "CloseAuth",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgAuth.tsx",
+      "line": 1
+    },
+    {
+      "name": "EyeShow",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgAuth.tsx",
+      "line": 2
+    },
+    {
+      "name": "EyeHidden",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgAuth.tsx",
+      "line": 3
+    },
+    {
+      "name": "ProfileIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgAuth.tsx",
+      "line": 4
+    },
+    {
+      "name": "ProfileAddIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgAuth.tsx",
+      "line": 5
+    },
+    {
+      "name": "Filter",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgCategories.tsx",
+      "line": 1
+    },
+    {
+      "name": "Folder",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgCategories.tsx",
+      "line": 2
+    },
+    {
+      "name": "Success",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgCategories.tsx",
+      "line": 3
+    },
+    {
+      "name": "CopyIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgCategories.tsx",
+      "line": 5
+    },
+    {
+      "name": "Search",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 1
+    },
+    {
+      "name": "Arrow",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 2
+    },
+    {
+      "name": "Like",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 3
+    },
+    {
+      "name": "Dislike",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 4
+    },
+    {
+      "name": "View",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 5
+    },
+    {
+      "name": "Comment",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 6
+    },
+    {
+      "name": "Text",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 7
+    },
+    {
+      "name": "PropertyStatus",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 8
+    },
+    {
+      "name": "Xxx",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 9
+    },
+    {
+      "name": "ShowAll",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 10
+    },
+    {
+      "name": "News",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 11
+    },
+    {
+      "name": "Articles",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 12
+    },
+    {
+      "name": "Trainings",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 13
+    },
+    {
+      "name": "Competitions",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 14
+    },
+    {
+      "name": "About",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 15
+    },
+    {
+      "name": "Contact",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 16
+    },
+    {
+      "name": "Version",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 17
+    },
+    {
+      "name": "Overview",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 18
+    },
+    {
+      "name": "Calender",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 19
+    },
+    {
+      "name": "Timer",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 20
+    },
+    {
+      "name": "Video",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 21
+    },
+    {
+      "name": "Videos",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 22
+    },
+    {
+      "name": "Categories",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 23
+    },
+    {
+      "name": "Trainers",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 24
+    },
+    {
+      "name": "SendIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 25
+    },
+    {
+      "name": "Repeat",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 26
+    },
+    {
+      "name": "MessageRepeat",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 27
+    },
+    {
+      "name": "Trash",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 28
+    },
+    {
+      "name": "Folder",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 29
+    },
+    {
+      "name": "ArrowLeftEdu",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 30
+    },
+    {
+      "name": "ArrowRightEdu",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 32
+    },
+    {
+      "name": "PlayIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 33
+    },
+    {
+      "name": "PauseIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 35
+    },
+    {
+      "name": "VolumeIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 36
+    },
+    {
+      "name": "VolumeMuteIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 38
+    },
+    {
+      "name": "MenuCommentIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 39
+    },
+    {
+      "name": "EditIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 41
+    },
+    {
+      "name": "FullScreenIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 43
+    },
+    {
+      "name": "RandId",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgEducation.tsx",
+      "line": 44
+    },
+    {
+      "name": "LevelIncome",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgLevels.tsx",
+      "line": 1
+    },
+    {
+      "name": "LevelOrders",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgLevels.tsx",
+      "line": 2
+    },
+    {
+      "name": "LevelDevelopment",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgLevels.tsx",
+      "line": 3
+    },
+    {
+      "name": "LevelUpdate",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgLevels.tsx",
+      "line": 4
+    },
+    {
+      "name": "Wings",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgWhitepaper.tsx",
+      "line": 1
+    },
+    {
+      "name": "Hex",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgWhitepaper.tsx",
+      "line": 2
+    },
+    {
+      "name": "DropBox",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgWhitepaper.tsx",
+      "line": 3
+    },
+    {
+      "name": "Framer",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/SvgWhitepaper.tsx",
+      "line": 4
+    },
+    {
+      "name": "HomeIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 1
+    },
+    {
+      "name": "SingleCitizenMenu",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 2
+    },
+    {
+      "name": "Citizens",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 3
+    },
+    {
+      "name": "LevelIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 4
+    },
+    {
+      "name": "Belongings",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 5
+    },
+    {
+      "name": "Connections",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 6
+    },
+    {
+      "name": "Dynasty",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 7
+    },
+    {
+      "name": "Infractions",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 8
+    },
+    {
+      "name": "Invitations",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 9
+    },
+    {
+      "name": "Permissions",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 10
+    },
+    {
+      "name": "Property",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 11
+    },
+    {
+      "name": "RealEstate",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 12
+    },
+    {
+      "name": "Reward",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 13
+    },
+    {
+      "name": "Structures",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 14
+    },
+    {
+      "name": "Transaction",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 15
+    },
+    {
+      "name": "CLoseIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 16
+    },
+    {
+      "name": "MenuIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 17
+    },
+    {
+      "name": "LoginIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 18
+    },
+    {
+      "name": "ActiveMenuIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 19
+    },
+    {
+      "name": "Language",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 20
+    },
+    {
+      "name": "LoginMenu",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 21
+    },
+    {
+      "name": "ArrowMenu",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 22
+    },
+    {
+      "name": "Dark",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 23
+    },
+    {
+      "name": "Light",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 24
+    },
+    {
+      "name": "Dashet",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 25
+    },
+    {
+      "name": "Tick",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 26
+    },
+    {
+      "name": "HbtnDark",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 27
+    },
+    {
+      "name": "Hbtn",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 28
+    },
+    {
+      "name": "Docs",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 29
+    },
+    {
+      "name": "WhitePaper",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 30
+    },
+    {
+      "name": "Shahrvand",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 31
+    },
+    {
+      "name": "Vector",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 34
+    },
+    {
+      "name": "Arrow",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 36
+    },
+    {
+      "name": "Frame1",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 37
+    },
+    {
+      "name": "Frame2",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 38
+    },
+    {
+      "name": "ArrowRight",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 39
+    },
+    {
+      "name": "ButtonClick",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 40
+    },
+    {
+      "name": "Discord",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 41
+    },
+    {
+      "name": "FlagSatar",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 42
+    },
+    {
+      "name": "StairsUp",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 43
+    },
+    {
+      "name": "Check",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 44
+    },
+    {
+      "name": "ChevronUp",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 45
+    },
+    {
+      "name": "ChevronDown",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 46
+    },
+    {
+      "name": "Businessman",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 47
+    },
+    {
+      "name": "Citizen",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 48
+    },
+    {
+      "name": "CityCouncil",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 49
+    },
+    {
+      "name": "Developer",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 50
+    },
+    {
+      "name": "Governor",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 51
+    },
+    {
+      "name": "Inspector",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 52
+    },
+    {
+      "name": "Lawyer",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 53
+    },
+    {
+      "name": "Participation",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 54
+    },
+    {
+      "name": "Reporter",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 55
+    },
+    {
+      "name": "Mayor",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 56
+    },
+    {
+      "name": "Minister",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 57
+    },
+    {
+      "name": "Legislator",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 58
+    },
+    {
+      "name": "Judge",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 59
+    },
+    {
+      "name": "WhatsAppIcon",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 60
+    },
+    {
+      "name": "ContactDownArrow",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 61
+    },
+    {
+      "name": "ErrorImg",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 62
+    },
+    {
+      "name": "ErrorImgDark",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 63
+    },
+    {
+      "name": "Buildings",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 64
+    },
+    {
+      "name": "Wallet",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 65
+    },
+    {
+      "name": "PropertyS",
+      "kind": "named_export",
+      "exported": true,
+      "file": "src/components/svgs/index.tsx",
+      "line": 66
+    },
+    {
+      "name": "CleanAutoRetryParam",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/system/CleanAutoRetryParam.tsx",
+      "line": 6
+    },
+    {
+      "name": "ReferralHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/system/ReferralHandler.tsx",
+      "line": 4
+    },
+    {
+      "name": "SubcategoryPageSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/PageTemplate/SubcategoryPageSection.tsx",
+      "line": 17
+    },
+    {
+      "name": "Profile",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/Profile.tsx",
+      "line": 9
+    },
+    {
+      "name": "TeamListLoader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/about/TeamListLoader.tsx",
+      "line": 25
+    },
+    {
+      "name": "Calendar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/envent/Calendar.tsx",
+      "line": 74
+    },
+    {
+      "name": "EventsCalendarClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/envent/EventCalendarClient.tsx",
+      "line": 15
+    },
+    {
+      "name": "EventsCalendar",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/envent/EventsCalendar.tsx",
+      "line": 10
+    },
+    {
+      "name": "FixLinks",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/envent/FixLinks.tsx",
+      "line": 4
+    },
+    {
+      "name": "AvalancheEventsCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/envent/MetarangEventsCard.tsx",
+      "line": 11
+    },
+    {
+      "name": "EventCalendarClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/envent/SingleEventCalendarClient.tsx",
+      "line": 20
+    },
+    {
+      "name": "EducationLink",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/EducationLink.tsx",
+      "line": 10
+    },
+    {
+      "name": "EducationVideosClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/EducationVideosClient.tsx",
+      "line": 15
+    },
+    {
+      "name": "HeaderFirstPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/HeaderFirstPage.tsx",
+      "line": 5
+    },
+    {
+      "name": "HeroVideo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/HeroVideo.tsx",
+      "line": 17
+    },
+    {
+      "name": "LastContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LastContent.tsx",
+      "line": 17
+    },
+    {
+      "name": "LastContentClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LastContentClient.tsx",
+      "line": 20
+    },
+    {
+      "name": "News",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LastNews.tsx",
+      "line": 16
+    },
+    {
+      "name": "FeaturedNewsSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LastNews.tsx",
+      "line": 45
+    },
+    {
+      "name": "SideNewsItemSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LastNews.tsx",
+      "line": 74
+    },
+    {
+      "name": "LatestNewsSkeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LastNews.tsx",
+      "line": 101
+    },
+    {
+      "name": "LatestNewsClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/LatestNewsClient.tsx",
+      "line": 29
+    },
+    {
+      "name": "MarqueeBoundary",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/MarqueeBoundary.tsx",
+      "line": 18
+    },
+    {
+      "name": "TopTrainersClient",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/TopTrainersClient.tsx",
+      "line": 6
+    },
+    {
+      "name": "getTopTrainerUsers",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/TopTrainersFirstPage.tsx",
+      "line": 24
+    },
+    {
+      "name": "TopTrainersFirstPage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/TopTrainersFirstPage.tsx",
+      "line": 89
+    },
+    {
+      "name": "LandingTopVideo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/TopVideo.tsx",
+      "line": 4
+    },
+    {
+      "name": "TopCitizen",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/Topcitizen.tsx",
+      "line": 15
+    },
+    {
+      "name": "TopCitizenCards",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/Topcitizencards.tsx",
+      "line": 12
+    },
+    {
+      "name": "WorkGroupCardProps",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupCard.tsx",
+      "line": 23
+    },
+    {
+      "name": "WorkGroupCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupCard.tsx",
+      "line": 120
+    },
+    {
+      "name": "WorkGroupIconSprite",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 144
+    },
+    {
+      "name": "GlobeIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 176
+    },
+    {
+      "name": "BroadcastIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 178
+    },
+    {
+      "name": "ChainIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 179
+    },
+    {
+      "name": "ChevronIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 180
+    },
+    {
+      "name": "UsersIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 181
+    },
+    {
+      "name": "ShieldCheckIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 182
+    },
+    {
+      "name": "ExternalIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 183
+    },
+    {
+      "name": "DocIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 184
+    },
+    {
+      "name": "CastIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 185
+    },
+    {
+      "name": "GridIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 186
+    },
+    {
+      "name": "GitHubIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 187
+    },
+    {
+      "name": "WorkGroupLinkIcon",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupIcons.tsx",
+      "line": 188
+    },
+    {
+      "name": "WorkGroupsSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/WorkGroupsSection.tsx",
+      "line": 43
+    },
+    {
+      "name": "HomeVersionItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 7
+    },
+    {
+      "name": "HomeArticle",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 20
+    },
+    {
+      "name": "getHomeCitizens",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 88
+    },
+    {
+      "name": "getHomeTutorials",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 97
+    },
+    {
+      "name": "getHomeVersions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 121
+    },
+    {
+      "name": "getHomeNews",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 183
+    },
+    {
+      "name": "getHomeArticles",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/homeData.ts",
+      "line": 229
+    },
+    {
+      "name": "VersionContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/versionContent.tsx",
+      "line": 1
+    },
+    {
+      "name": "Lang",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 12
+    },
+    {
+      "name": "WorkGroupIconKey",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 13
+    },
+    {
+      "name": "WorkGroupRepo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 22
+    },
+    {
+      "name": "WorkGroupLink",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 28
+    },
+    {
+      "name": "WorkGroup",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 35
+    },
+    {
+      "name": "WG_IDS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 61
+    },
+    {
+      "name": "WORK_GROUPS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 80
+    },
+    {
+      "name": "WORK_GROUP_FALLBACK_TEXTS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 250
+    },
+    {
+      "name": "WORK_GROUPS_SECTION_TITLE",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/firstpage/workGroupsData.ts",
+      "line": 347
+    },
+    {
+      "name": "InviteChartLoader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/InviteChartLoader.tsx",
+      "line": 3
+    },
+    {
+      "name": "InviteChartLoaderWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/InviteChartLoaderWrapper.tsx",
+      "line": 13
+    },
+    {
+      "name": "InviteListLoader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/InviteListLoader.tsx",
+      "line": 4
+    },
+    {
+      "name": "InviteBox",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/invite-box.tsx",
+      "line": 6
+    },
+    {
+      "name": "InviteChart",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/invite-chart.js",
+      "line": 7
+    },
+    {
+      "name": "InviteListCard",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/invite-list-card.tsx",
+      "line": 4
+    },
+    {
+      "name": "InviteList",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/templates/referral/invite-list.tsx",
+      "line": 15
+    },
+    {
+      "name": "Accordion",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/Accordion/Accordion.tsx",
+      "line": 4
+    },
+    {
+      "name": "DetailItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/DetailItem.tsx",
+      "line": 5
+    },
+    {
+      "name": "Gem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/Gem.tsx",
+      "line": 4
+    },
+    {
+      "name": "Gift",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/Gift.tsx",
+      "line": 4
+    },
+    {
+      "name": "AnimatedReveal",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/animations/AnimatedReveal.tsx",
+      "line": 13
+    },
+    {
+      "name": "DesktopPressure",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/animations/DesktopPressure.tsx",
+      "line": 12
+    },
+    {
+      "name": "MobilePressure",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/animations/MobilePressure.tsx",
+      "line": 16
+    },
+    {
+      "name": "PressureCenter",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/animations/Pressure.tsx",
+      "line": 13
+    },
+    {
+      "name": "PressureLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/animations/PressureLayout.tsx",
+      "line": 11
+    },
+    {
+      "name": "ContactForm",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/form/form.tsx",
+      "line": 17
+    },
+    {
+      "name": "CategoryHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/header/ArticleCategoryHeader.tsx",
+      "line": 36
+    },
+    {
+      "name": "ArticleHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/header/ArticleHeader.tsx",
+      "line": 19
+    },
+    {
+      "name": "NewsHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/header/NewsHeader.tsx",
+      "line": 13
+    },
+    {
+      "name": "Skeleton",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/skeleton.tsx",
+      "line": 59
+    },
+    {
+      "name": "Description",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/typography/DescriptionCategory.tsx",
+      "line": 8
+    },
+    {
+      "name": "ArticleContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/weblog/ArticleContent.tsx",
+      "line": 22
+    },
+    {
+      "name": "ArticleMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/ui/weblog/AuthorSection.tsx",
+      "line": 23
+    },
+    {
+      "name": "switchDigits",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/DigitSwitch.tsx",
+      "line": 2
+    },
+    {
+      "name": "getApiBaseUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 31
+    },
+    {
+      "name": "getAdminApiBaseUrl",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 110
+    },
+    {
+      "name": "getCurrentApiEnvironment",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 130
+    },
+    {
+      "name": "getTranslation",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 175
+    },
+    {
+      "name": "getLangArray",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 282
+    },
+    {
+      "name": "getMainFile",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 347
+    },
+    {
+      "name": "getAllCitizen",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 426
+    },
+    {
+      "name": "getFooterData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 468
+    },
+    {
+      "name": "getAllLevels",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 510
+    },
+    {
+      "name": "getLevelTabs",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 542
+    },
+    {
+      "name": "getAllVersions",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 589
+    },
+    {
+      "name": "getSingleLevel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 632
+    },
+    {
+      "name": "getUserData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 672
+    },
+    {
+      "name": "getAllReferral",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 739
+    },
+    {
+      "name": "getChartReferral",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 800
+    },
+    {
+      "name": "getAllCategories",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 867
+    },
+    {
+      "name": "getAllCategoryVideos",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 907
+    },
+    {
+      "name": "getEducationSingleCategory",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 954
+    },
+    {
+      "name": "getSubcategoryData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 1009
+    },
+    {
+      "name": "getSingleVideoData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 1073
+    },
+    {
+      "name": "getVideoComments",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/actions.js",
+      "line": 1132
+    },
+    {
+      "name": "articles",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/articles.js",
+      "line": 1
+    },
+    {
+      "name": "redirectToSSOLogin",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/authRedirect.ts",
+      "line": 2
+    },
+    {
+      "name": "FooterLink",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 3
+    },
+    {
+      "name": "FooterSection",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 10
+    },
+    {
+      "name": "SidebarLabels",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 15
+    },
+    {
+      "name": "SIDEBAR_LABEL_IDS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 51
+    },
+    {
+      "name": "buildFooterSections",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 103
+    },
+    {
+      "name": "buildFooterBrand",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 179
+    },
+    {
+      "name": "buildSidebarLabels",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildShellTranslations.ts",
+      "line": 185
+    },
+    {
+      "name": "SIDEBAR_DROPDOWN_UNIQUE_IDS",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildTabsMenu.ts",
+      "line": 3
+    },
+    {
+      "name": "TabsMenuItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildTabsMenu.ts",
+      "line": 5
+    },
+    {
+      "name": "buildTabsMenu",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildTabsMenu.ts",
+      "line": 26
+    },
+    {
+      "name": "buildLevelTabsMenu",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/buildTabsMenu.ts",
+      "line": 64
+    },
+    {
+      "name": "getStaticMenu",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/constants.js",
+      "line": 1
+    },
+    {
+      "name": "formatNumber",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/education.tsx",
+      "line": 2
+    },
+    {
+      "name": "translateFooter",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/education.tsx",
+      "line": 26
+    },
+    {
+      "name": "findByUniqueId",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/findByUniqueId.ts",
+      "line": 17
+    },
+    {
+      "name": "azarMehr",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/fonts.tsx",
+      "line": 2
+    },
+    {
+      "name": "rokh",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/fonts.tsx",
+      "line": 51
+    },
+    {
+      "name": "formatDate",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/formatDate.js",
+      "line": 5
+    },
+    {
+      "name": "formatNumber",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/formatNumber.js",
+      "line": 1
+    },
+    {
+      "name": "getAuthData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/getAuthData.tsx",
+      "line": 3
+    },
+    {
+      "name": "getAllEvents",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/getEvent.ts",
+      "line": 7
+    },
+    {
+      "name": "getEventById",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/getEvent.ts",
+      "line": 23
+    },
+    {
+      "name": "ItemsENG",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/items-eng.tsx",
+      "line": 1
+    },
+    {
+      "name": "Items",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/items.tsx",
+      "line": 2
+    },
+    {
+      "name": "ItemsENG",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/items.tsx",
+      "line": 421
+    },
+    {
+      "name": "imageSources",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/items.tsx",
+      "line": 839
+    },
+    {
+      "name": "STATIC_ROUTE_NAMES",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 8
+    },
+    {
+      "name": "TAB_TITLE_MAP",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 24
+    },
+    {
+      "name": "getLevelMeta",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 32
+    },
+    {
+      "name": "getLangData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 37
+    },
+    {
+      "name": "getMainData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 38
+    },
+    {
+      "name": "getLevelData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 42
+    },
+    {
+      "name": "getTabData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/levelData.ts",
+      "line": 46
+    },
+    {
+      "name": "supabase",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/lib/supabaseClient.js",
+      "line": 3
+    },
+    {
+      "name": "loadNewsFallback",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/loadNewsFallback.ts",
+      "line": 8
+    },
+    {
+      "name": "EventItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/mapEvents.ts",
+      "line": 4
+    },
+    {
+      "name": "MappedEventItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/mapEvents.ts",
+      "line": 22
+    },
+    {
+      "name": "mapEvents",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/mapEvents.ts",
+      "line": 68
+    },
+    {
+      "name": "CalendarProps",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/mapEvents.ts",
+      "line": 88
+    },
+    {
+      "name": "CalendarFilterProps",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/mapEvents.ts",
+      "line": 95
+    },
+    {
+      "name": "Modals_fa",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/modals-content.js",
+      "line": 1
+    },
+    {
+      "name": "Modals_en",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/modals-content.js",
+      "line": 421
+    },
+    {
+      "name": "imageSources",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/modals-content.js",
+      "line": 839
+    },
+    {
+      "name": "getNewsCategoryPath",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/newsUrl.ts",
+      "line": 37
+    },
+    {
+      "name": "getNewsArticlePath",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/newsUrl.ts",
+      "line": 48
+    },
+    {
+      "name": "addToActiveDropdown",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 75
+    },
+    {
+      "name": "removeFromActiveDropdown",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 85
+    },
+    {
+      "name": "setActiveItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 95
+    },
+    {
+      "name": "setShowMenuItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 107
+    },
+    {
+      "name": "setDataHeader",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 113
+    },
+    {
+      "name": "setDataItems",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 150
+    },
+    {
+      "name": "setDataTheme",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 200
+    },
+    {
+      "name": "setDataLogin",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 234
+    },
+    {
+      "name": "setSubItemsMenuData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/reducerHelpers.tsx",
+      "line": 274
+    },
+    {
+      "name": "sanitizeHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/sanitizeHtml.ts",
+      "line": 26
+    },
+    {
+      "name": "stripHtml",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/stripHtml.ts",
+      "line": 12
+    },
+    {
+      "name": "cssAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/taiwindAuth.tsx",
+      "line": 1
+    },
+    {
+      "name": "abilitySolveProblem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 2
+    },
+    {
+      "name": "forecast",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 5
+    },
+    {
+      "name": "favorites",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 6
+    },
+    {
+      "name": "aboutMe",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 7
+    },
+    {
+      "name": "targetData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 8
+    },
+    {
+      "name": "checkData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 12
+    },
+    {
+      "name": "translateFavorites",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/targetDataName.tsx",
+      "line": 14
+    },
+    {
+      "name": "textMailBeFa",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 1
+    },
+    {
+      "name": "textMailAfFa",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 3
+    },
+    {
+      "name": "textActiveMailFa",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 4
+    },
+    {
+      "name": "textResendFa",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 5
+    },
+    {
+      "name": "textMailBeEn",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 6
+    },
+    {
+      "name": "textMailAfEn",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 8
+    },
+    {
+      "name": "textActiveMailEn",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 9
+    },
+    {
+      "name": "textResendEn",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 10
+    },
+    {
+      "name": "textButtonFa",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 11
+    },
+    {
+      "name": "textButtonEn",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 13
+    },
+    {
+      "name": "selectLanguageAuthModule",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/textsLanguage.tsx",
+      "line": 14
+    },
+    {
+      "name": "uploadImage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/uploadImage.ts",
+      "line": 2
+    },
+    {
+      "name": "LoginSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/validationAuth.tsx",
+      "line": 2
+    },
+    {
+      "name": "RegisterSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/validationAuth.tsx",
+      "line": 15
+    },
+    {
+      "name": "ForgetPasswordSchema",
+      "kind": "export",
+      "exported": true,
+      "file": "src/components/utils/validationAuth.tsx",
+      "line": 32
+    },
+    {
+      "name": "azarMehr",
+      "kind": "export",
+      "exported": true,
+      "file": "src/fonts/localFonts.js",
+      "line": 6
+    },
+    {
+      "name": "rokh",
+      "kind": "export",
+      "exported": true,
+      "file": "src/fonts/localFonts.js",
+      "line": 22
+    },
+    {
+      "name": "isWebhookInspectorAdmin",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/auth.ts",
+      "line": 4
+    },
+    {
+      "name": "recordWebhookObservation",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/observer.ts",
+      "line": 12
+    },
+    {
+      "name": "WebhookLogEntry",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/store.ts",
+      "line": 2
+    },
+    {
+      "name": "sanitizeWebhookPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/store.ts",
+      "line": 44
+    },
+    {
+      "name": "safeWebhookHeaders",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/store.ts",
+      "line": 57
+    },
+    {
+      "name": "addWebhookLog",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/store.ts",
+      "line": 67
+    },
+    {
+      "name": "getWebhookLogs",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/store.ts",
+      "line": 73
+    },
+    {
+      "name": "clearWebhookLogs",
+      "kind": "export",
+      "exported": true,
+      "file": "src/lib/webhook-inspector/store.ts",
+      "line": 77
+    },
+    {
+      "name": "middleware",
+      "kind": "export",
+      "exported": true,
+      "file": "src/middleware.ts",
+      "line": 2
+    },
+    {
+      "name": "config",
+      "kind": "export",
+      "exported": true,
+      "file": "src/middleware.ts",
+      "line": 27
+    },
+    {
+      "name": "JsonLdScript",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/JsonLdScript.tsx",
+      "line": 8
+    },
+    {
+      "name": "BreadcrumbLabelKey",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/breadcrumb-labels.ts",
+      "line": 1
+    },
+    {
+      "name": "getBreadcrumbLabel",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/breadcrumb-labels.ts",
+      "line": 53
+    },
+    {
+      "name": "getSchemaLanguage",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/breadcrumb-labels.ts",
+      "line": 66
+    },
+    {
+      "name": "getOpenGraphLocale",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/breadcrumb-labels.ts",
+      "line": 79
+    },
+    {
+      "name": "GOOGLE_STRUCTURED_DATA_GALLERY_URL",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 8
+    },
+    {
+      "name": "GOOGLE_RICH_RESULTS_TEST_URL",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 10
+    },
+    {
+      "name": "SCHEMA_ORG_VALIDATOR_URL",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 12
+    },
+    {
+      "name": "GOOGLE_STRUCTURED_DATA_POLICY_REVIEWED_AT",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 13
+    },
+    {
+      "name": "GOOGLE_RICH_RESULT_FEATURES",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 14
+    },
+    {
+      "name": "GoogleRichResultFeatureId",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 73
+    },
+    {
+      "name": "GOOGLE_RETIRED_RICH_RESULT_TYPES",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 76
+    },
+    {
+      "name": "getJsonLdSchemaTypes",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 91
+    },
+    {
+      "name": "getGoogleRichResultFeatures",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/google-rich-results.ts",
+      "line": 132
+    },
+    {
+      "name": "JsonLdValue",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 23
+    },
+    {
+      "name": "JsonLdSchemaDefinition",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 31
+    },
+    {
+      "name": "JsonLdSchemaId",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 65
+    },
+    {
+      "name": "JsonLdValues",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 67
+    },
+    {
+      "name": "JsonLdRouteConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 68
+    },
+    {
+      "name": "getJsonLdRouteConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 107
+    },
+    {
+      "name": "getJsonLdSchemaDefinition",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 305
+    },
+    {
+      "name": "validateJsonLdRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 314
+    },
+    {
+      "name": "validateJsonLdData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 461
+    },
+    {
+      "name": "generateJsonLd",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 634
+    },
+    {
+      "name": "serializeJsonLd",
+      "kind": "export",
+      "exported": true,
+      "file": "src/schemas/json-ld/registry.ts",
+      "line": 643
+    },
+    {
+      "name": "readLocalEnvContent",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/handlers.ts",
+      "line": 8
+    },
+    {
+      "name": "discoverDictionaryFileCodes",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/handlers.ts",
+      "line": 15
+    },
+    {
+      "name": "resolveConfiguredLanguageCodes",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/handlers.ts",
+      "line": 29
+    },
+    {
+      "name": "resolveLanguageName",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/handlers.ts",
+      "line": 39
+    },
+    {
+      "name": "resolveDictionary",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/handlers.ts",
+      "line": 43
+    },
+    {
+      "name": "handlers",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/handlers.ts",
+      "line": 113
+    },
+    {
+      "name": "server",
+      "kind": "export",
+      "exported": true,
+      "file": "src/test/mocks/server.ts",
+      "line": 3
+    },
+    {
+      "name": "API",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api-routes/index.ts",
+      "line": 1
+    },
+    {
+      "name": "Video",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 1
+    },
+    {
+      "name": "SingleVideo",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 19
+    },
+    {
+      "name": "VideoData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 23
+    },
+    {
+      "name": "SingleComment",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 40
+    },
+    {
+      "name": "CommentData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 53
+    },
+    {
+      "name": "SearchApiResponseData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 70
+    },
+    {
+      "name": "SearchApiResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 87
+    },
+    {
+      "name": "Category",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 104
+    },
+    {
+      "name": "CategoryData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 110
+    },
+    {
+      "name": "LoginError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 114
+    },
+    {
+      "name": "RegisterError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 118
+    },
+    {
+      "name": "ForgotError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 123
+    },
+    {
+      "name": "SendCommentError",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 128
+    },
+    {
+      "name": "ProfilePhoto",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 131
+    },
+    {
+      "name": "Kyc",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 140
+    },
+    {
+      "name": "LevelsImages",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 150
+    },
+    {
+      "name": "Level",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 154
+    },
+    {
+      "name": "CitizenData",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 160
+    },
+    {
+      "name": "CitizenResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 173
+    },
+    {
+      "name": "Language",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 176
+    },
+    {
+      "name": "LanguageResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/api/index.ts",
+      "line": 186
+    },
+    {
+      "name": "MenuDataItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/listMenu.ts",
+      "line": 4
+    },
+    {
+      "name": "LanguageDataItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/listMenu.ts",
+      "line": 19
+    },
+    {
+      "name": "ListMenuModuleProps",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/listMenu.ts",
+      "line": 28
+    },
+    {
+      "name": "DropdownItem",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/reducerTypes.tsx",
+      "line": 1
+    },
+    {
+      "name": "State",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/reducerTypes.tsx",
+      "line": 5
+    },
+    {
+      "name": "Action",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/reducerTypes.tsx",
+      "line": 21
+    },
+    {
+      "name": "Translations",
+      "kind": "export",
+      "exported": true,
+      "file": "src/types/translations.ts",
+      "line": 7
+    }
+  ],
+  "blast_radius_edges": [
+    {
+      "peer": "shared-sdk",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "i18n-engine",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ui-ux",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "core-microservices",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "admin-panel",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "sso-web",
+      "direction": "bidirectional_contract_peer"
+    },
+    {
+      "peer": "ci-actions",
+      "direction": "bidirectional_contract_peer"
+    }
+  ]
+}
