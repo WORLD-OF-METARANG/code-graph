@@ -1,0 +1,5561 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T11:05:00Z",
+  "repo_id": "REPO-029",
+  "operational_alias_id": "REPO-029",
+  "repo_slug": "world-3d-server",
+  "full_name": "WORLD-OF-METARANG/world-3d-server",
+  "baseline_commit_sha": "d9c507b86296a2f5469cfc8c12427370d3596cd1",
+  "taxonomy": {
+    "science_branch": "3d-spatial-unity",
+    "execution_plane": "Spatial-Unity-GIS",
+    "criticality_tier": "Tier-1-Mission-Critical",
+    "audit_readiness_pct": 95
+  },
+  "metrics": {
+    "total_repository_files": 300,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 211,
+    "source_and_workflow_loc": 53392,
+    "test_files": 24,
+    "test_cases": 9,
+    "test_loc": 3884,
+    "total_code_loc": 57276,
+    "total_exported_symbols": 785
+  },
+  "entrypoints": [
+    "server/src/index.js",
+    "server/src/transport/grpc/server.js",
+    "server/src/realTime/index.js",
+    "server/src/gameServerControl/attachGameServerControl.js",
+    "server/src/gameServerControl/tools/warmPoolKeepAlive.js",
+    "server/src/http/jwks.js",
+    "server/src/voice/bootstrap/createVoiceRuntimeServices.js",
+    "server/src/voice/directional/voiceDirectionalRoutingExtension.js",
+    "server/src/voice/npc/voiceNpcPublisher.proto",
+    "infrastructure/envoy/envoy.vps.yaml",
+    "infrastructure/nginx/sites-available/metaverse-server",
+    "infrastructure/pm2/ecosystem.config.cjs",
+    "infrastructure/systemd/pm2-world3d.service",
+    "infrastructure/systemd/envoy-metaverse.service"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "@grpc/grpc-js": "^1.12.0",
+      "@grpc/proto-loader": "^0.7.13",
+      "bcryptjs": "^2.4.3",
+      "dotenv": "^16.4.5",
+      "jsonwebtoken": "^9.0.2",
+      "mongoose": "^9.1.5",
+      "uuid": "^9.0.1",
+      "ws": "^8.19.0"
+    },
+    "dev": {
+      "nodemon": "^3.1.11"
+    },
+    "infrastructure": {
+      "envoy": "1.32.2 (BoringSSL gRPC-Web proxy on 127.0.0.1:8081)",
+      "nginx": "1.18.0 (TLS + Brotli WebGL serving /game/*.wasm.br)",
+      "mongodb": "8.0.23",
+      "pm2": "7.0.1 (metaverse-server + metaverse-warm-pool)"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "AuthService",
+      "kind": "proto_service",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 8
+    },
+    {
+      "name": "RegisterRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 26
+    },
+    {
+      "name": "LoginRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 32
+    },
+    {
+      "name": "RefreshRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 37
+    },
+    {
+      "name": "GetUserDataRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 41
+    },
+    {
+      "name": "LogoutRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 46
+    },
+    {
+      "name": "LogoutAllDevicesRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 50
+    },
+    {
+      "name": "RegisterResponse",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 59
+    },
+    {
+      "name": "LoginResponse",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 68
+    },
+    {
+      "name": "RefreshResponse",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 77
+    },
+    {
+      "name": "GetUserDataResponse",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 86
+    },
+    {
+      "name": "LogoutResponse",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 92
+    },
+    {
+      "name": "GetMicroserviceUserDataRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 97
+    },
+    {
+      "name": "MicroserviceUserProfile",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 100
+    },
+    {
+      "name": "GetMicroserviceUserDataResponse",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/auth/auth.proto",
+      "line": 109
+    },
+    {
+      "name": "Empty",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/common/common.proto",
+      "line": 7
+    },
+    {
+      "name": "Error",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/common/common.proto",
+      "line": 9
+    },
+    {
+      "name": "User",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/common/user.proto",
+      "line": 7
+    },
+    {
+      "name": "HealthService",
+      "kind": "proto_service",
+      "exported": true,
+      "file": "server/protos/health.proto",
+      "line": 9
+    },
+    {
+      "name": "HealthReply",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/health.proto",
+      "line": 13
+    },
+    {
+      "name": "RealtimeEnvelope",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/realtime/realtime.proto",
+      "line": 5
+    },
+    {
+      "name": "RealtimeService",
+      "kind": "proto_service",
+      "exported": true,
+      "file": "server/protos/realtime/realtime.proto",
+      "line": 14
+    },
+    {
+      "name": "RealtimeStreamService",
+      "kind": "proto_service",
+      "exported": true,
+      "file": "server/protos/realtime/realtime_stream.proto",
+      "line": 9
+    },
+    {
+      "name": "RealtimeRawJson",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/protos/realtime/realtime_stream.proto",
+      "line": 15
+    },
+    {
+      "name": "VoiceNpcPublisher",
+      "kind": "proto_service",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 4
+    },
+    {
+      "name": "VoiceNpcListener",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 11
+    },
+    {
+      "name": "VoiceNpcSessionRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 16
+    },
+    {
+      "name": "VoiceNpcSessionResult",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 26
+    },
+    {
+      "name": "VoiceNpcFrame",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 32
+    },
+    {
+      "name": "VoiceNpcPublishResult",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 41
+    },
+    {
+      "name": "VoiceNpcRecordingConsentRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 48
+    },
+    {
+      "name": "VoiceNpcSessionCloseRequest",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 55
+    },
+    {
+      "name": "VoiceNpcOperationResult",
+      "kind": "proto_message",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisher.proto",
+      "line": 61
+    },
+    {
+      "name": "readTlsFiles",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/config/tls.js",
+      "line": 11
+    },
+    {
+      "name": "validateConfig",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/config/validation.js",
+      "line": 35
+    },
+    {
+      "name": "AuthService",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/core/auth/auth.service.js",
+      "line": 123
+    },
+    {
+      "name": "createAuthServiceHandlers",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/core/auth/auth.service.js",
+      "line": 373
+    },
+    {
+      "name": "TokenService",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/core/auth/token.service.js",
+      "line": 13
+    },
+    {
+      "name": "AuthError",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/domain/auth/authErrors.js",
+      "line": 9
+    },
+    {
+      "name": "AuthErrors",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/domain/auth/authErrors.js",
+      "line": 26
+    },
+    {
+      "name": "register",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/domain/auth/authUseCases.js",
+      "line": 9
+    },
+    {
+      "name": "login",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/domain/auth/authUseCases.js",
+      "line": 20
+    },
+    {
+      "name": "refresh",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/domain/auth/authUseCases.js",
+      "line": 32
+    },
+    {
+      "name": "getUserDataFromUser",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/domain/auth/authUseCases.js",
+      "line": 44
+    },
+    {
+      "name": "MicroserviceAuthUseCase",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/domain/auth/microserviceAuth.usecase.js",
+      "line": 38
+    },
+    {
+      "name": "hashPassword",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/domain/auth/passwordService.js",
+      "line": 9
+    },
+    {
+      "name": "verifyPassword",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/domain/auth/passwordService.js",
+      "line": 19
+    },
+    {
+      "name": "buildJwksResponse",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/http/jwks.js",
+      "line": 36
+    },
+    {
+      "name": "handleJwksRequest",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/http/jwks.js",
+      "line": 46
+    },
+    {
+      "name": "connectDatabase",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/infra/mongo/connection.js",
+      "line": 5
+    },
+    {
+      "name": "MicroserviceProfileModel",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/microserviceProfile.model.js",
+      "line": 75
+    },
+    {
+      "name": "MicroserviceTokenModel",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/microserviceToken.model.js",
+      "line": 82
+    },
+    {
+      "name": "RefreshTokenModel",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/refreshToken.model.js",
+      "line": 60
+    },
+    {
+      "name": "MicroserviceProfileRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/repositories/microserviceProfile.repository.js",
+      "line": 53
+    },
+    {
+      "name": "MicroserviceTokenRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/repositories/microserviceToken.repository.js",
+      "line": 57
+    },
+    {
+      "name": "RefreshTokenRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/repositories/refreshToken.repository.js",
+      "line": 50
+    },
+    {
+      "name": "RoomRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/repositories/room.repository.js",
+      "line": 116
+    },
+    {
+      "name": "UserRepository",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/repositories/user.repository.js",
+      "line": 78
+    },
+    {
+      "name": "RoomModel",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/room.model.js",
+      "line": 116
+    },
+    {
+      "name": "UserModel",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/infra/mongo/models/user.model.js",
+      "line": 64
+    },
+    {
+      "name": "MicroserviceApiError",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceApi.client.js",
+      "line": 4
+    },
+    {
+      "name": "getMicroserviceMe",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceApi.client.js",
+      "line": 131
+    },
+    {
+      "name": "getMicroserviceCompletedBuildFeatures",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceApi.client.js",
+      "line": 189
+    },
+    {
+      "name": "MicroserviceTokenError",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceToken.client.js",
+      "line": 4
+    },
+    {
+      "name": "loginWithPassword",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceToken.client.js",
+      "line": 273
+    },
+    {
+      "name": "refreshAccessToken",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceToken.client.js",
+      "line": 301
+    },
+    {
+      "name": "encryptText",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceToken.crypto.js",
+      "line": 32
+    },
+    {
+      "name": "decryptText",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceToken.crypto.js",
+      "line": 60
+    },
+    {
+      "name": "maskToken",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microserviceToken.crypto.js",
+      "line": 89
+    },
+    {
+      "name": "attachRealtime",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/realTime/index.js",
+      "line": 168
+    },
+    {
+      "name": "RoomDirectoryService",
+      "kind": "class",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 207
+    },
+    {
+      "name": "setupGracefulShutdown",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/shutdown.js",
+      "line": 48
+    },
+    {
+      "name": "chainInterceptors",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/chainInterceptors.js",
+      "line": 8
+    },
+    {
+      "name": "readClientInfo",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/clientInfoInterceptor.js",
+      "line": 2
+    },
+    {
+      "name": "authHandlers",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/transport/grpc/handlers/auth.handler.js",
+      "line": 78
+    },
+    {
+      "name": "healthHandlers",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/transport/grpc/handlers/health.handler.js",
+      "line": 7
+    },
+    {
+      "name": "authInterceptor",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/interceptors/auth.interceptor.js",
+      "line": 50
+    },
+    {
+      "name": "logCall",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/loggingInterceptor.js",
+      "line": 148
+    },
+    {
+      "name": "wrapUnaryHandler",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/loggingInterceptor.js",
+      "line": 156
+    },
+    {
+      "name": "wrapGrpcHandlers",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/loggingInterceptor.js",
+      "line": 196
+    },
+    {
+      "name": "mapAuthError",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/mappers/auth.error.mapper.js",
+      "line": 137
+    },
+    {
+      "name": "mapErrorToGrpc",
+      "kind": "const",
+      "exported": true,
+      "file": "server/src/transport/grpc/mappers/auth.error.mapper.js",
+      "line": 178
+    },
+    {
+      "name": "startGrpcServer",
+      "kind": "function",
+      "exported": true,
+      "file": "server/src/transport/grpc/server.js",
+      "line": 88
+    },
+    {
+      "name": "cfg",
+      "kind": "default_export",
+      "exported": true,
+      "file": "server/src/config/env.js",
+      "line": 146
+    },
+    {
+      "name": "userRepository",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/auth.instance.js",
+      "line": 32
+    },
+    {
+      "name": "refreshTokenRepository",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/auth.instance.js",
+      "line": 32
+    },
+    {
+      "name": "tokenService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/auth.instance.js",
+      "line": 32
+    },
+    {
+      "name": "authService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/auth.instance.js",
+      "line": 32
+    },
+    {
+      "name": "microserviceTokenRepository",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/microserviceAuth.instance.js",
+      "line": 17
+    },
+    {
+      "name": "microserviceProfileRepository",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/microserviceAuth.instance.js",
+      "line": 17
+    },
+    {
+      "name": "microserviceAuthUseCase",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/core/auth/microserviceAuth.instance.js",
+      "line": 17
+    },
+    {
+      "name": "GameServerAllocator",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/allocation/gameServerAllocator.js",
+      "line": 395
+    },
+    {
+      "name": "createGameServerAllocator",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/allocation/gameServerAllocator.js",
+      "line": 395
+    },
+    {
+      "name": "GAME_SERVER_CONTROL_LOCALS_KEY",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/attachGameServerControl.js",
+      "line": 269
+    },
+    {
+      "name": "attachGameServerControl",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/attachGameServerControl.js",
+      "line": 269
+    },
+    {
+      "name": "detachGameServerControl",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/attachGameServerControl.js",
+      "line": 269
+    },
+    {
+      "name": "getAttachedGameServerControl",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/attachGameServerControl.js",
+      "line": 269
+    },
+    {
+      "name": "getAttachedGameServerControlStatus",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/attachGameServerControl.js",
+      "line": 269
+    },
+    {
+      "name": "createGameServerControlAuthResolver",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/auth/gameServerControlAuthResolver.js",
+      "line": 60
+    },
+    {
+      "name": "normalizeGameServerControlUser",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/auth/gameServerControlAuthResolver.js",
+      "line": 60
+    },
+    {
+      "name": "readBearerAccessToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/auth/gameServerControlAuthResolver.js",
+      "line": 60
+    },
+    {
+      "name": "loadGameServerControlConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/gameServerControlConfig.js",
+      "line": 168
+    },
+    {
+      "name": "validateGameServerControlConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/gameServerControlConfig.js",
+      "line": 168
+    },
+    {
+      "name": "toSafeGameServerControlConfigLog",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/gameServerControlConfig.js",
+      "line": 168
+    },
+    {
+      "name": "attachGameServerControlHttpApi",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/gameServerControlHttpApi.js",
+      "line": 184
+    },
+    {
+      "name": "detachGameServerControlHttpApi",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/gameServerControlHttpApi.js",
+      "line": 184
+    },
+    {
+      "name": "getGameServerControlHttpApiStatus",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/gameServerControlHttpApi.js",
+      "line": 184
+    },
+    {
+      "name": "ClientGameServerHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/handlers/clientGameServerHandler.js",
+      "line": 1139
+    },
+    {
+      "name": "createClientGameServerHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/handlers/clientGameServerHandler.js",
+      "line": 1139
+    },
+    {
+      "name": "DedicatedServerHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/handlers/dedicatedServerHandler.js",
+      "line": 765
+    },
+    {
+      "name": "createDedicatedServerHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/handlers/dedicatedServerHandler.js",
+      "line": 765
+    },
+    {
+      "name": "DEFAULT_BASE_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/http/gameServerControlRawHttpAdapter.js",
+      "line": 493
+    },
+    {
+      "name": "createGameServerControlRawHttpAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/http/gameServerControlRawHttpAdapter.js",
+      "line": 493
+    },
+    {
+      "name": "getGameServerControlRawHttpRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/http/gameServerControlRawHttpAdapter.js",
+      "line": 493
+    },
+    {
+      "name": "handleGameServerControlRawHttpRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/http/gameServerControlRawHttpAdapter.js",
+      "line": 493
+    },
+    {
+      "name": "GameServerControl",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameServerControl",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "resolveGameServerControlConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameTicketStore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameTicketService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameServerRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameServerHealthStore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameServerAllocator",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameSessionRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createGameServerServiceToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createClientGameServerHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "createDedicatedServerHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/index.js",
+      "line": 1369
+    },
+    {
+      "name": "GAME_SERVER_HEALTH_STATUS",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/registry/gameServerHealthStore.js",
+      "line": 403
+    },
+    {
+      "name": "GameServerHealthStore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/registry/gameServerHealthStore.js",
+      "line": 403
+    },
+    {
+      "name": "createGameServerHealthStore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/registry/gameServerHealthStore.js",
+      "line": 403
+    },
+    {
+      "name": "GAME_SERVER_STATUS",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/registry/gameServerRegistry.js",
+      "line": 1089
+    },
+    {
+      "name": "GameServerRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/registry/gameServerRegistry.js",
+      "line": 1089
+    },
+    {
+      "name": "createGameServerRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/registry/gameServerRegistry.js",
+      "line": 1089
+    },
+    {
+      "name": "DEFAULT_BASE_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/routes/gameServerControlRoutes.js",
+      "line": 365
+    },
+    {
+      "name": "attachGameServerControlRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/routes/gameServerControlRoutes.js",
+      "line": 365
+    },
+    {
+      "name": "SERVICE_TOKEN_VERSION",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/security/gameServerServiceToken.js",
+      "line": 453
+    },
+    {
+      "name": "GameServerServiceToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/security/gameServerServiceToken.js",
+      "line": 453
+    },
+    {
+      "name": "createGameServerServiceToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/security/gameServerServiceToken.js",
+      "line": 453
+    },
+    {
+      "name": "extractServiceTokenFromHeaders",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/security/gameServerServiceToken.js",
+      "line": 453
+    },
+    {
+      "name": "parseServiceToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/security/gameServerServiceToken.js",
+      "line": 453
+    },
+    {
+      "name": "GAME_SESSION_STATUS",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/sessions/gameSessionRegistry.js",
+      "line": 829
+    },
+    {
+      "name": "GameSessionRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/sessions/gameSessionRegistry.js",
+      "line": 829
+    },
+    {
+      "name": "createGameSessionRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/sessions/gameSessionRegistry.js",
+      "line": 829
+    },
+    {
+      "name": "GameTicketService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/tickets/gameTicketService.js",
+      "line": 278
+    },
+    {
+      "name": "createGameTicketService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/tickets/gameTicketService.js",
+      "line": 278
+    },
+    {
+      "name": "signTicket",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/tickets/gameTicketService.js",
+      "line": 278
+    },
+    {
+      "name": "GameTicketStore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/tickets/gameTicketStore.js",
+      "line": 245
+    },
+    {
+      "name": "createGameTicketStore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/gameServerControl/tickets/gameTicketStore.js",
+      "line": 245
+    },
+    {
+      "name": "registerPublicHealthClientsRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/health/publicHealthWrapper.js",
+      "line": 3075
+    },
+    {
+      "name": "registerPublicHealthRoomManager",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/health/publicHealthWrapper.js",
+      "line": 3075
+    },
+    {
+      "name": "tryHandlePublicHealthRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/health/publicHealthWrapper.js",
+      "line": 3075
+    },
+    {
+      "name": "microserviceConfig",
+      "kind": "default_export",
+      "exported": true,
+      "file": "server/src/integrations/microservice/microservice.config.js",
+      "line": 52
+    },
+    {
+      "name": "isRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "readAccessTokenFromAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "normalizeRealtimeAuthUser",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "normalizeRealtimeAuthError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "verifyRealtimeAccessToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "makeRealtimeAuthOkEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "makeRealtimeAuthFailedEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "handleRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "requireRealtimeAuthenticated",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/auth/realtimeAuth.js",
+      "line": 178
+    },
+    {
+      "name": "ClientsRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/clientsRegistry.js",
+      "line": 289
+    },
+    {
+      "name": "createRegistryConnectionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/clientsRegistry.js",
+      "line": 289
+    },
+    {
+      "name": "readRegistryConnectionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/clientsRegistry.js",
+      "line": 289
+    },
+    {
+      "name": "readRegistryUserId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/clientsRegistry.js",
+      "line": 289
+    },
+    {
+      "name": "isRegistryConnectionOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/clientsRegistry.js",
+      "line": 289
+    },
+    {
+      "name": "RealtimeServer",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 2
+    },
+    {
+      "name": "createRealtimeServer",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 2
+    },
+    {
+      "name": "RealtimeConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 4
+    },
+    {
+      "name": "createRealtimeConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 4
+    },
+    {
+      "name": "RealtimeContextState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "createConnectionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "createRealtimeContext",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "isRealtimeContextOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "isRealtimeContextAuthenticated",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "markRealtimeContextAuthenticated",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "setRealtimeContextRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "touchRealtimeContextMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "touchRealtimeContextError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "markRealtimeContextClosing",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "markRealtimeContextClosed",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "getRealtimeContextSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/index.js",
+      "line": 5
+    },
+    {
+      "name": "RealtimeConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeConnection.js",
+      "line": 72
+    },
+    {
+      "name": "createRealtimeConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeConnection.js",
+      "line": 72
+    },
+    {
+      "name": "RealtimeContextState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "createConnectionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "createRealtimeContext",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "isRealtimeContextOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "isRealtimeContextAuthenticated",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "markRealtimeContextAuthenticated",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "setRealtimeContextRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "touchRealtimeContextMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "touchRealtimeContextError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "markRealtimeContextClosing",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "markRealtimeContextClosed",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "getRealtimeContextSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeContext.js",
+      "line": 115
+    },
+    {
+      "name": "RealtimeServer",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeServer.js",
+      "line": 244
+    },
+    {
+      "name": "createRealtimeServer",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/core/realtimeServer.js",
+      "line": 244
+    },
+    {
+      "name": "PublicLobbyDedicatedReconciler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/publicLobbyDedicatedReconciler.js",
+      "line": 699
+    },
+    {
+      "name": "createPublicLobbyDedicatedReconciler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/publicLobbyDedicatedReconciler.js",
+      "line": 699
+    },
+    {
+      "name": "normalizePublicLobbyRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/publicLobbyDedicatedReconciler.js",
+      "line": 699
+    },
+    {
+      "name": "PUBLIC_LOBBY_ROOM_CONFIG",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/publicLobbyStartupService.js",
+      "line": 125
+    },
+    {
+      "name": "ensurePublicLobbyRoomReady",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/publicLobbyStartupService.js",
+      "line": 125
+    },
+    {
+      "name": "validatePublicLobbyRoomConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/publicLobbyStartupService.js",
+      "line": 125
+    },
+    {
+      "name": "RoomDirectoryErrorCodes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 355
+    },
+    {
+      "name": "RoomStatus",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 355
+    },
+    {
+      "name": "RoomVisibility",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 355
+    },
+    {
+      "name": "createRoomDirectoryError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 355
+    },
+    {
+      "name": "isRoomJoinable",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 355
+    },
+    {
+      "name": "mapRoomForClient",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomDirectoryService.js",
+      "line": 355
+    },
+    {
+      "name": "normalizeRoomUpdatePayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomUpdateBroadcastService.js",
+      "line": 90
+    },
+    {
+      "name": "makeRoomUpdatedEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomUpdateBroadcastService.js",
+      "line": 90
+    },
+    {
+      "name": "broadcastRoomUpdatedToRealtimeRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/lobby/roomUpdateBroadcastService.js",
+      "line": 90
+    },
+    {
+      "name": "GamePresenceService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gamePresenceService.js",
+      "line": 288
+    },
+    {
+      "name": "createGamePresenceService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gamePresenceService.js",
+      "line": 288
+    },
+    {
+      "name": "GameRoomService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameRoomService.js",
+      "line": 139
+    },
+    {
+      "name": "createGameRoomService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameRoomService.js",
+      "line": 139
+    },
+    {
+      "name": "readGameRoomIdFromEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameRoomService.js",
+      "line": 139
+    },
+    {
+      "name": "readGameUserIdFromContext",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameRoomService.js",
+      "line": 139
+    },
+    {
+      "name": "requireGameRoomManager",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameRoomService.js",
+      "line": 139
+    },
+    {
+      "name": "GameStateService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameStateService.js",
+      "line": 113
+    },
+    {
+      "name": "createGameStateService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameStateService.js",
+      "line": 113
+    },
+    {
+      "name": "createEmptyGameRoomState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/gameStateService.js",
+      "line": 113
+    },
+    {
+      "name": "GameRoomService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "GamePresenceService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "GameStateService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "createGameRoomService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "createGamePresenceService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "createGameStateService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "createGameServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/modules/game/index.js",
+      "line": 23
+    },
+    {
+      "name": "AckStatus",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/ack.js",
+      "line": 30
+    },
+    {
+      "name": "makeAckPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/ack.js",
+      "line": 30
+    },
+    {
+      "name": "isAckEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/ack.js",
+      "line": 30
+    },
+    {
+      "name": "Channels",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/channels.js",
+      "line": 19
+    },
+    {
+      "name": "ChannelValues",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/channels.js",
+      "line": 19
+    },
+    {
+      "name": "isValidChannel",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/channels.js",
+      "line": 19
+    },
+    {
+      "name": "RealtimeProtocolVersion",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "MaxEnvelopeBytes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "createMessageId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "parseEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "makeEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "serializeEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "validateEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "normalizeEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "makeSystemEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "makeAckEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "makeErrorEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "makeRealtimeError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "RealtimeErrorCodes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/envelope.js",
+      "line": 105
+    },
+    {
+      "name": "RealtimeErrorCodes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/errors.js",
+      "line": 41
+    },
+    {
+      "name": "makeRealtimeError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/errors.js",
+      "line": 41
+    },
+    {
+      "name": "normalizeError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/errors.js",
+      "line": 41
+    },
+    {
+      "name": "MessageTypes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/messageTypes.js",
+      "line": 66
+    },
+    {
+      "name": "isValidMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/protocol/messageTypes.js",
+      "line": 66
+    },
+    {
+      "name": "RoomManager",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/roomManager.js",
+      "line": 458
+    },
+    {
+      "name": "readRoomConnectionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/roomManager.js",
+      "line": 458
+    },
+    {
+      "name": "readRoomConnectionUserId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/roomManager.js",
+      "line": 458
+    },
+    {
+      "name": "isRoomConnectionOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/roomManager.js",
+      "line": 458
+    },
+    {
+      "name": "sendRoomMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/roomManager.js",
+      "line": 458
+    },
+    {
+      "name": "chatRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/chatRoutes.js",
+      "line": 69
+    },
+    {
+      "name": "registerChatRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/chatRoutes.js",
+      "line": 69
+    },
+    {
+      "name": "readChatRoomId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/chatRoutes.js",
+      "line": 69
+    },
+    {
+      "name": "handleChatMessage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/chatRoutes.js",
+      "line": 69
+    },
+    {
+      "name": "handleChatTyping",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/chatRoutes.js",
+      "line": 69
+    },
+    {
+      "name": "handleChatRead",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/chatRoutes.js",
+      "line": 69
+    },
+    {
+      "name": "gameRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "registerGameRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "readRoomIdFromEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "resolveGameServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "resolveRoomDirectoryService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "handleGameJoinRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "handleGameLeaveRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "handleGamePlayerAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "handleGameWorldEvent",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/gameRoutes.js",
+      "line": 171
+    },
+    {
+      "name": "RealtimeRouteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 2
+    },
+    {
+      "name": "createRealtimeRouteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 2
+    },
+    {
+      "name": "dispatch",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 4
+    },
+    {
+      "name": "dispatchByChannel",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 4
+    },
+    {
+      "name": "createRealtimeRouter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 4
+    },
+    {
+      "name": "registerDefaultRealtimeRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 4
+    },
+    {
+      "name": "defaultRouteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 4
+    },
+    {
+      "name": "systemRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 5
+    },
+    {
+      "name": "registerSystemRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 5
+    },
+    {
+      "name": "presenceRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 6
+    },
+    {
+      "name": "registerPresenceRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 6
+    },
+    {
+      "name": "worldRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 7
+    },
+    {
+      "name": "registerWorldRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 7
+    },
+    {
+      "name": "gameRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 8
+    },
+    {
+      "name": "registerGameRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 8
+    },
+    {
+      "name": "chatRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 9
+    },
+    {
+      "name": "registerChatRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 9
+    },
+    {
+      "name": "npcRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 10
+    },
+    {
+      "name": "registerNpcRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 10
+    },
+    {
+      "name": "lobbyRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 11
+    },
+    {
+      "name": "registerLobbyRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/index.js",
+      "line": 11
+    },
+    {
+      "name": "lobbyRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/lobbyRoutes.js",
+      "line": 87
+    },
+    {
+      "name": "registerLobbyRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/lobbyRoutes.js",
+      "line": 87
+    },
+    {
+      "name": "resolveRoomDirectoryService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/lobbyRoutes.js",
+      "line": 87
+    },
+    {
+      "name": "handleLobbyCreateRoom",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/lobbyRoutes.js",
+      "line": 87
+    },
+    {
+      "name": "handleLobbyListRooms",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/lobbyRoutes.js",
+      "line": 87
+    },
+    {
+      "name": "npcRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/npcRoutes.js",
+      "line": 61
+    },
+    {
+      "name": "registerNpcRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/npcRoutes.js",
+      "line": 61
+    },
+    {
+      "name": "readNpcRoomId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/npcRoutes.js",
+      "line": 61
+    },
+    {
+      "name": "broadcastNpcEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/npcRoutes.js",
+      "line": 61
+    },
+    {
+      "name": "handleNpcDialogue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/npcRoutes.js",
+      "line": 61
+    },
+    {
+      "name": "handleNpcAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/npcRoutes.js",
+      "line": 61
+    },
+    {
+      "name": "presenceRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "registerPresenceRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "readPresenceRoomId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "resolveGamePresenceService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "handlePresencePlayerState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "handlePresencePlayerJoined",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "handlePresencePlayerLeft",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "handlePresenceRoomMembersRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/presenceRoutes.js",
+      "line": 105
+    },
+    {
+      "name": "dispatch",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/realtimeRouter.js",
+      "line": 66
+    },
+    {
+      "name": "dispatchByChannel",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/realtimeRouter.js",
+      "line": 66
+    },
+    {
+      "name": "createRealtimeRouter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/realtimeRouter.js",
+      "line": 66
+    },
+    {
+      "name": "registerDefaultRealtimeRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/realtimeRouter.js",
+      "line": 66
+    },
+    {
+      "name": "defaultRouteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/realtimeRouter.js",
+      "line": 66
+    },
+    {
+      "name": "RealtimeRouteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/routeRegistry.js",
+      "line": 91
+    },
+    {
+      "name": "createRealtimeRouteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/routeRegistry.js",
+      "line": 91
+    },
+    {
+      "name": "systemRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/systemRoutes.js",
+      "line": 58
+    },
+    {
+      "name": "registerSystemRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/systemRoutes.js",
+      "line": 58
+    },
+    {
+      "name": "handleSystemAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/systemRoutes.js",
+      "line": 58
+    },
+    {
+      "name": "handleSystemPing",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/systemRoutes.js",
+      "line": 58
+    },
+    {
+      "name": "handleSystemAck",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/systemRoutes.js",
+      "line": 58
+    },
+    {
+      "name": "handleSystemError",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/systemRoutes.js",
+      "line": 58
+    },
+    {
+      "name": "worldRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "registerWorldRoutes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "readWorldRoomId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "broadcastWorldEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "handleWorldObjectSpawn",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "handleWorldObjectUpdate",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "handleWorldObjectDespawn",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/router/worldRoutes.js",
+      "line": 68
+    },
+    {
+      "name": "DefaultAckTrackerConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/ackTracker.js",
+      "line": 113
+    },
+    {
+      "name": "readAckOriginalMessageId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/ackTracker.js",
+      "line": 113
+    },
+    {
+      "name": "createPendingAckRecord",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/ackTracker.js",
+      "line": 113
+    },
+    {
+      "name": "createAckTracker",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/ackTracker.js",
+      "line": 113
+    },
+    {
+      "name": "safeAckCallback",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/ackTracker.js",
+      "line": 113
+    },
+    {
+      "name": "safeCleanupCall",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/disconnectCleanup.js",
+      "line": 67
+    },
+    {
+      "name": "cleanupRealtimeConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/disconnectCleanup.js",
+      "line": 67
+    },
+    {
+      "name": "attachDisconnectCleanup",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/disconnectCleanup.js",
+      "line": 67
+    },
+    {
+      "name": "createDisconnectCleanup",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/disconnectCleanup.js",
+      "line": 67
+    },
+    {
+      "name": "DefaultFloodProtectionConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/floodProtection.js",
+      "line": 102
+    },
+    {
+      "name": "readFloodKey",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/floodProtection.js",
+      "line": 102
+    },
+    {
+      "name": "createFloodBucket",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/floodProtection.js",
+      "line": 102
+    },
+    {
+      "name": "makeFloodSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/floodProtection.js",
+      "line": 102
+    },
+    {
+      "name": "makeFloodProtection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/floodProtection.js",
+      "line": 102
+    },
+    {
+      "name": "DefaultHeartbeatConfig",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/heartbeat.js",
+      "line": 136
+    },
+    {
+      "name": "isHeartbeatSocketOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/heartbeat.js",
+      "line": 136
+    },
+    {
+      "name": "makeHeartbeatSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/heartbeat.js",
+      "line": 136
+    },
+    {
+      "name": "startHeartbeat",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/heartbeat.js",
+      "line": 136
+    },
+    {
+      "name": "createHeartbeatController",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/stability/heartbeat.js",
+      "line": 136
+    },
+    {
+      "name": "attachGrpcStreamingRealtime",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/attachGrpcStreamingRealtime.js",
+      "line": 42
+    },
+    {
+      "name": "attachGrpcStreamingRealtimeCore",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/attachGrpcStreamingRealtimeCore.js",
+      "line": 306
+    },
+    {
+      "name": "createGrpcRealtimeCoreDependencies",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/attachGrpcStreamingRealtimeCore.js",
+      "line": 306
+    },
+    {
+      "name": "cleanupGrpcRealtimeContext",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/attachGrpcStreamingRealtimeCore.js",
+      "line": 306
+    },
+    {
+      "name": "runGrpcRealtimeFloodProtection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/attachGrpcStreamingRealtimeCore.js",
+      "line": 306
+    },
+    {
+      "name": "resolveGrpcRealtimeAckEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/attachGrpcStreamingRealtimeCore.js",
+      "line": 306
+    },
+    {
+      "name": "GrpcStreamingRealtimeTransport",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/grpcStreamingTransport.js",
+      "line": 212
+    },
+    {
+      "name": "inspectGrpcRealtimeCoreExports",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/inspectGrpcRealtimeCoreExports.js",
+      "line": 143
+    },
+    {
+      "name": "readModuleExports",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/inspectGrpcRealtimeCoreExports.js",
+      "line": 143
+    },
+    {
+      "name": "resolveProjectFilePath",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/inspectGrpcRealtimeCoreExports.js",
+      "line": 143
+    },
+    {
+      "name": "fileExists",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/inspectGrpcRealtimeCoreExports.js",
+      "line": 143
+    },
+    {
+      "name": "registerGrpcRealtimeOnMainServer",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/registerGrpcRealtimeOnMainServer.js",
+      "line": 23
+    },
+    {
+      "name": "runGrpcStreamingCoreSmokeSuite",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/runGrpcStreamingCoreSmokeSuite.js",
+      "line": 227
+    },
+    {
+      "name": "runSmokeTest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/runGrpcStreamingCoreSmokeSuite.js",
+      "line": 227
+    },
+    {
+      "name": "runGrpcStreamingMainServerSmokeSuite",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/runGrpcStreamingMainServerSmokeSuite.js",
+      "line": 206
+    },
+    {
+      "name": "runSmokeTest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/runGrpcStreamingMainServerSmokeSuite.js",
+      "line": 206
+    },
+    {
+      "name": "runGrpcStreamingSmokeSuite",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/runGrpcStreamingSmokeSuite.js",
+      "line": 228
+    },
+    {
+      "name": "runSmokeTest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/runGrpcStreamingSmokeSuite.js",
+      "line": 228
+    },
+    {
+      "name": "setupGrpcStreamingRealtime",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/setupGrpcStreamingRealtime.js",
+      "line": 93
+    },
+    {
+      "name": "loadRealtimeStreamProto",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/setupGrpcStreamingRealtime.js",
+      "line": 93
+    },
+    {
+      "name": "resolveProtoPath",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/setupGrpcStreamingRealtime.js",
+      "line": 93
+    },
+    {
+      "name": "resolveProtoIncludeDirs",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/setupGrpcStreamingRealtime.js",
+      "line": 93
+    },
+    {
+      "name": "runGrpcStreamingRealtimeSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtime.js",
+      "line": 192
+    },
+    {
+      "name": "createSmokeRealtimeCallbacks",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtime.js",
+      "line": 192
+    },
+    {
+      "name": "createSmokeRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtime.js",
+      "line": 192
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCancelSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCancel.js",
+      "line": 287
+    },
+    {
+      "name": "createSmokeRealtimeCallbacks",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCancel.js",
+      "line": 287
+    },
+    {
+      "name": "createCancelSmokeRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCancel.js",
+      "line": 287
+    },
+    {
+      "name": "assertCancelCleanup",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCancel.js",
+      "line": 287
+    },
+    {
+      "name": "runGrpcStreamingRealtimeConcurrentSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeConcurrent.js",
+      "line": 320
+    },
+    {
+      "name": "createSmokeRealtimeCallbacks",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeConcurrent.js",
+      "line": 320
+    },
+    {
+      "name": "createConcurrentSmokeRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeConcurrent.js",
+      "line": 320
+    },
+    {
+      "name": "createClientSmokeMessages",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeConcurrent.js",
+      "line": 320
+    },
+    {
+      "name": "assertConcurrentCleanup",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeConcurrent.js",
+      "line": 320
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCoreAuthSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreAuth.js",
+      "line": 232
+    },
+    {
+      "name": "createSmokeUser",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreAuth.js",
+      "line": 232
+    },
+    {
+      "name": "createSmokeAccessToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreAuth.js",
+      "line": 232
+    },
+    {
+      "name": "createCoreAuthRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreAuth.js",
+      "line": 232
+    },
+    {
+      "name": "assertCoreAuthOkResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreAuth.js",
+      "line": 232
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCorePingSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCorePing.js",
+      "line": 194
+    },
+    {
+      "name": "createCorePingRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCorePing.js",
+      "line": 194
+    },
+    {
+      "name": "assertCorePongResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCorePing.js",
+      "line": 194
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCoreRegisterAuthSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterAuth.js",
+      "line": 366
+    },
+    {
+      "name": "createRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterAuth.js",
+      "line": 366
+    },
+    {
+      "name": "createRealtimeAuthRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterAuth.js",
+      "line": 366
+    },
+    {
+      "name": "assertRegisterRealtimeAuthOkResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterAuth.js",
+      "line": 366
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCoreRegisterCreateJoinSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "createRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "assertAuthOkFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "assertCreateRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "assertJoinRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreRegisterCreateJoin.js",
+      "line": 503
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCoreTwoClientPlayerStateSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "createRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "createPresencePlayerStateEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "sendSecondUserPlayerStateAndExpectOwnerReceive",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPlayerState.js",
+      "line": 664
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCoreTwoClientPresenceSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "createRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "authenticateRealtimeStream",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "createAndJoinRoomAsOwner",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "joinRoomAsSecondUserAndExpectPresence",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCoreTwoClientPresence.js",
+      "line": 572
+    },
+    {
+      "name": "runGrpcStreamingRealtimeCrossTransportSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "createPresencePlayerStateEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "sendGrpcPlayerStateAndExpectWebSocketReceive",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "joinRoomFromGrpcAndExpectWebSocketPresence",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeCrossTransport.js",
+      "line": 769
+    },
+    {
+      "name": "runGrpcStreamingRealtimeDisconnectSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeDisconnect.js",
+      "line": 249
+    },
+    {
+      "name": "createSmokeRealtimeCallbacks",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeDisconnect.js",
+      "line": 249
+    },
+    {
+      "name": "createDisconnectSmokeRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeDisconnect.js",
+      "line": 249
+    },
+    {
+      "name": "assertDisconnectCleanup",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeDisconnect.js",
+      "line": 249
+    },
+    {
+      "name": "runGrpcStreamingRealtimeHoldSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeHold.js",
+      "line": 346
+    },
+    {
+      "name": "createSmokeRealtimeCallbacks",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeHold.js",
+      "line": 346
+    },
+    {
+      "name": "createHoldSmokeRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeHold.js",
+      "line": 346
+    },
+    {
+      "name": "assertHoldCleanup",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeHold.js",
+      "line": 346
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMainServerCrossTransportSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "createPresencePlayerStateEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "sendGrpcPlayerStateAndExpectWebSocketReceive",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "joinRoomFromGrpcAndExpectWebSocketPresence",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerCrossTransport.js",
+      "line": 726
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMainServerPingSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerPing.js",
+      "line": 187
+    },
+    {
+      "name": "createMainServerPingRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerPing.js",
+      "line": 187
+    },
+    {
+      "name": "assertMainServerPongResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerPing.js",
+      "line": 187
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMainServerRegisterAuthSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterAuth.js",
+      "line": 333
+    },
+    {
+      "name": "createMainServerRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterAuth.js",
+      "line": 333
+    },
+    {
+      "name": "createRealtimeAuthRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterAuth.js",
+      "line": 333
+    },
+    {
+      "name": "assertMainServerRealtimeAuthOkResponse",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterAuth.js",
+      "line": 333
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMainServerRegisterCreateJoinSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "createMainServerRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "assertAuthOkFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "assertCreateRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "assertJoinRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerRegisterCreateJoin.js",
+      "line": 474
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMainServerTwoClientPlayerStateSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "createMainServerRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "createPresencePlayerStateEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "assertCreateRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "assertJoinRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "assertSecondUserPresenceFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "assertPlayerStateFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "assertPlayerStateAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPlayerState.js",
+      "line": 641
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMainServerTwoClientPresenceSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "createMainServerRegisterRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "createRealtimeAuthEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "createLobbyCreateRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "createGameJoinRoomEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "assertCreateRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "assertJoinRoomAckFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "assertSecondUserPresenceFrame",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMainServerTwoClientPresence.js",
+      "line": 529
+    },
+    {
+      "name": "runGrpcStreamingRealtimeMultiMessageSmoke",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMultiMessage.js",
+      "line": 239
+    },
+    {
+      "name": "createSmokeRealtimeCallbacks",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMultiMessage.js",
+      "line": 239
+    },
+    {
+      "name": "createSmokeRawJson",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMultiMessage.js",
+      "line": 239
+    },
+    {
+      "name": "createSmokeRawJsonMessages",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMultiMessage.js",
+      "line": 239
+    },
+    {
+      "name": "assertMessagesMatch",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/grpcStreaming/smokeGrpcStreamingRealtimeMultiMessage.js",
+      "line": 239
+    },
+    {
+      "name": "WebSocketRealtimeTransport",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 2
+    },
+    {
+      "name": "isSocketOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 2
+    },
+    {
+      "name": "createWebSocketConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 2
+    },
+    {
+      "name": "GrpcStreamingRealtimeTransport",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 4
+    },
+    {
+      "name": "RealtimeTransportState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 5
+    },
+    {
+      "name": "RealtimeTransportKind",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 5
+    },
+    {
+      "name": "RequiredTransportMethods",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 5
+    },
+    {
+      "name": "validateRealtimeTransportContract",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 5
+    },
+    {
+      "name": "noopTransportCallback",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/index.js",
+      "line": 5
+    },
+    {
+      "name": "RealtimeTransportState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/realtimeTransportContract.js",
+      "line": 50
+    },
+    {
+      "name": "RealtimeTransportKind",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/realtimeTransportContract.js",
+      "line": 50
+    },
+    {
+      "name": "RequiredTransportMethods",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/realtimeTransportContract.js",
+      "line": 50
+    },
+    {
+      "name": "validateRealtimeTransportContract",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/realtimeTransportContract.js",
+      "line": 50
+    },
+    {
+      "name": "noopTransportCallback",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/realtimeTransportContract.js",
+      "line": 50
+    },
+    {
+      "name": "WebSocketRealtimeTransport",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/websocket/websocketTransport.js",
+      "line": 138
+    },
+    {
+      "name": "isSocketOpen",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/websocket/websocketTransport.js",
+      "line": 138
+    },
+    {
+      "name": "createWebSocketConnection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/transport/websocket/websocketTransport.js",
+      "line": 138
+    },
+    {
+      "name": "wsAuth",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/realTime/wsAuth.js",
+      "line": 8
+    },
+    {
+      "name": "setGrpcStreamingTransport",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/transport/grpc/handlers/realtimeStream.handler.js",
+      "line": 26
+    },
+    {
+      "name": "openRealtimeStream",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/transport/grpc/handlers/realtimeStream.handler.js",
+      "line": 26
+    },
+    {
+      "name": "createRealtimeStreamHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/transport/grpc/handlers/realtimeStream.handler.js",
+      "line": 26
+    },
+    {
+      "name": "registerRealtimeStreamService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/transport/grpc/registrars/realtimeStream.registrar.js",
+      "line": 55
+    },
+    {
+      "name": "resolveRealtimeStreamServiceDefinition",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/transport/grpc/registrars/realtimeStream.registrar.js",
+      "line": 55
+    },
+    {
+      "name": "newCorrelationId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/utils/ids.js",
+      "line": 7
+    },
+    {
+      "name": "newMessageId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/utils/ids.js",
+      "line": 7
+    },
+    {
+      "name": "newSessionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/utils/ids.js",
+      "line": 7
+    },
+    {
+      "name": "logger",
+      "kind": "default_export",
+      "exported": true,
+      "file": "server/src/utils/logger.js",
+      "line": 23
+    },
+    {
+      "name": "inc",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/utils/metrics.js",
+      "line": 19
+    },
+    {
+      "name": "get",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/utils/metrics.js",
+      "line": 19
+    },
+    {
+      "name": "snapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/utils/metrics.js",
+      "line": 19
+    },
+    {
+      "name": "VoiceAccessTokenVerifierAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/index.js",
+      "line": 2
+    },
+    {
+      "name": "VoiceRealtimeMembershipAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/index.js",
+      "line": 6
+    },
+    {
+      "name": "VoiceDedicatedPlayerAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/index.js",
+      "line": 10
+    },
+    {
+      "name": "VoiceAccessTokenVerifierAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/voiceAccessTokenVerifierAdapter.js",
+      "line": 127
+    },
+    {
+      "name": "VoiceAuthoritativeConnectionRegistrationAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/voiceAuthoritativeConnectionRegistrationAdapter.js",
+      "line": 151
+    },
+    {
+      "name": "VoiceDedicatedPlayerAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/voiceDedicatedPlayerAdapter.js",
+      "line": 161
+    },
+    {
+      "name": "VoiceRealtimeMembershipAdapter",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/adapters/voiceRealtimeMembershipAdapter.js",
+      "line": 208
+    },
+    {
+      "name": "VoiceAuthPayloadLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceAuthRequestLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceAuthResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceAuthResultCodeNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceAuthResultLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceClientPlatform",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceClientPlatformNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "assertVoiceAuthResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "assertVoiceClientPlatform",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthConstants.js",
+      "line": 102
+    },
+    {
+      "name": "decodeVoiceAuthRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthPayload.js",
+      "line": 479
+    },
+    {
+      "name": "decodeVoiceAuthResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthPayload.js",
+      "line": 479
+    },
+    {
+      "name": "encodeVoiceAuthRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthPayload.js",
+      "line": 479
+    },
+    {
+      "name": "encodeVoiceAuthResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthPayload.js",
+      "line": 479
+    },
+    {
+      "name": "VoiceAuthVerificationPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthPolicy.js",
+      "line": 82
+    },
+    {
+      "name": "createVoiceAuthenticatedSubject",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/auth/voiceAuthPolicy.js",
+      "line": 82
+    },
+    {
+      "name": "createVoiceRuntimeServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/createVoiceRuntimeServices.js",
+      "line": 153
+    },
+    {
+      "name": "createVoiceV4RuntimeServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/createVoiceV4RuntimeServices.js",
+      "line": 158
+    },
+    {
+      "name": "createVoiceV5RuntimeServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/createVoiceV5RuntimeServices.js",
+      "line": 138
+    },
+    {
+      "name": "createVoiceV7RuntimeServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/createVoiceV7RuntimeServices.js",
+      "line": 61
+    },
+    {
+      "name": "createVoiceV8RuntimeServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/createVoiceV8RuntimeServices.js",
+      "line": 54
+    },
+    {
+      "name": "createVoiceRuntimeServices",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/index.js",
+      "line": 2
+    },
+    {
+      "name": "sharedVoiceAccessTokenVerifier",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/index.js",
+      "line": 6
+    },
+    {
+      "name": "sharedVoiceAccessTokenVerifier",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/sharedVoiceAccessTokenVerifier.js",
+      "line": 15
+    },
+    {
+      "name": "VOICE_WEBSOCKET_QUERY_KEY",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/voiceTransportRuntimeWrapper.js",
+      "line": 356
+    },
+    {
+      "name": "VOICE_WEBSOCKET_QUERY_VALUE",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/voiceTransportRuntimeWrapper.js",
+      "line": 356
+    },
+    {
+      "name": "createVoiceTransportRuntimeWrapper",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/voiceTransportRuntimeWrapper.js",
+      "line": 356
+    },
+    {
+      "name": "isVoiceWebSocketRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/bootstrap/voiceTransportRuntimeWrapper.js",
+      "line": 356
+    },
+    {
+      "name": "VoiceCapacityController",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/capacity/voiceCapacityController.js",
+      "line": 42
+    },
+    {
+      "name": "VoiceCapacityDefaultPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/capacity/voiceCapacityController.js",
+      "line": 42
+    },
+    {
+      "name": "VoiceArchitectureConstants",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/config/voiceArchitectureConstants.js",
+      "line": 119
+    },
+    {
+      "name": "deepFreeze",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/config/voiceArchitectureConstants.js",
+      "line": 119
+    },
+    {
+      "name": "VoiceConnectionCloseReason",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceConnectionCloseReasonNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceConnectionFieldLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceConnectionState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceConnectionStateNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceConnectionPreparationService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionPreparationService.js",
+      "line": 437
+    },
+    {
+      "name": "VoiceConnectionPreparationStage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionPreparationService.js",
+      "line": 437
+    },
+    {
+      "name": "VoiceConnectionRecord",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionRecord.js",
+      "line": 450
+    },
+    {
+      "name": "VoiceConnectionRegistrationService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionRegistrationService.js",
+      "line": 427
+    },
+    {
+      "name": "VoiceConnectionRegistrationStage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionRegistrationService.js",
+      "line": 427
+    },
+    {
+      "name": "VoiceConnectionRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/core/voiceConnectionRegistry.js",
+      "line": 472
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_DELTA_MAX_BODY_BYTES",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaHttpHandler.js",
+      "line": 607
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_DELTA_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaHttpHandler.js",
+      "line": 607
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_DELTA_REQUEST_TIMEOUT_MS",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaHttpHandler.js",
+      "line": 607
+    },
+    {
+      "name": "createVoiceDedicatedSessionDeltaHttpHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaHttpHandler.js",
+      "line": 607
+    },
+    {
+      "name": "readVoiceDedicatedJsonBody",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaHttpHandler.js",
+      "line": 607
+    },
+    {
+      "name": "readVoiceDedicatedRequestPath",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaHttpHandler.js",
+      "line": 607
+    },
+    {
+      "name": "createVoiceDedicatedSessionDeltaRuntime",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionDeltaRuntime.js",
+      "line": 294
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_ELIGIBILITY_MAX_BODY_BYTES",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionEligibilityHttpHandler.js",
+      "line": 171
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_ELIGIBILITY_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionEligibilityHttpHandler.js",
+      "line": 171
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_ELIGIBILITY_REQUEST_TIMEOUT_MS",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionEligibilityHttpHandler.js",
+      "line": 171
+    },
+    {
+      "name": "createVoiceDedicatedSessionEligibilityHttpHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/createVoiceDedicatedSessionEligibilityHttpHandler.js",
+      "line": 171
+    },
+    {
+      "name": "MAX_BATCH_EVENT_COUNT",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 2
+    },
+    {
+      "name": "VoiceDedicatedSessionDeltaEventType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 2
+    },
+    {
+      "name": "VoiceDedicatedSessionDeltaService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 2
+    },
+    {
+      "name": "normalizeVoiceDedicatedSessionDeltaBatch",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 2
+    },
+    {
+      "name": "normalizeVoiceDedicatedSessionDeltaEvent",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 2
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_DELTA_MAX_BODY_BYTES",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 10
+    },
+    {
+      "name": "VOICE_DEDICATED_SESSION_DELTA_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 10
+    },
+    {
+      "name": "createVoiceDedicatedSessionDeltaHttpHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 10
+    },
+    {
+      "name": "readVoiceDedicatedJsonBody",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 10
+    },
+    {
+      "name": "readVoiceDedicatedRequestPath",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 10
+    },
+    {
+      "name": "createVoiceDedicatedSessionDeltaRuntime",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/index.js",
+      "line": 18
+    },
+    {
+      "name": "MAX_BATCH_EVENT_COUNT",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionDeltaService.js",
+      "line": 1926
+    },
+    {
+      "name": "VoiceDedicatedSessionDeltaEventType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionDeltaService.js",
+      "line": 1926
+    },
+    {
+      "name": "VoiceDedicatedSessionDeltaService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionDeltaService.js",
+      "line": 1926
+    },
+    {
+      "name": "normalizeVoiceDedicatedSessionDeltaBatch",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionDeltaService.js",
+      "line": 1926
+    },
+    {
+      "name": "normalizeVoiceDedicatedSessionDeltaEvent",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionDeltaService.js",
+      "line": 1926
+    },
+    {
+      "name": "VoiceDedicatedSessionEligibilityService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionEligibilityService.js",
+      "line": 244
+    },
+    {
+      "name": "canonicalizeVoiceEligibilityConnectionId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/dedicated/voiceDedicatedSessionEligibilityService.js",
+      "line": 244
+    },
+    {
+      "name": "createReport",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/ms6DirectionalAuditReport.js",
+      "line": 182
+    },
+    {
+      "name": "VOICE_SENDER_TO_RECEIVER_KIND",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalControlPayload.js",
+      "line": 114
+    },
+    {
+      "name": "decodeVoiceDirectionalControlPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalControlPayload.js",
+      "line": 114
+    },
+    {
+      "name": "encodeVoiceDirectionalControlPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalControlPayload.js",
+      "line": 114
+    },
+    {
+      "name": "isVoiceDirectionalControlPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalControlPayload.js",
+      "line": 114
+    },
+    {
+      "name": "applyVoiceDirectionalDownloadExtension",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "buildDirectionalDownloadPlan",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "buildEffectiveBlockedIntervals",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "createDirectionalPersonalizedRecording",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "intersectIntervals",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "mergeIntervals",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "subtractIntervals",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalDownloadExtension.js",
+      "line": 910
+    },
+    {
+      "name": "VoiceDirectionalPolicyRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalPolicyRegistry.js",
+      "line": 119
+    },
+    {
+      "name": "DIRECTIONAL_TIMELINE_FILE_NAME",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalRecordingTimeline.js",
+      "line": 502
+    },
+    {
+      "name": "applyVoiceDirectionalRecordingTimelineExtension",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalRecordingTimeline.js",
+      "line": 502
+    },
+    {
+      "name": "flushVoiceDirectionalTimelineWrites",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalRecordingTimeline.js",
+      "line": 502
+    },
+    {
+      "name": "readVoiceDirectionalTimeline",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalRecordingTimeline.js",
+      "line": 502
+    },
+    {
+      "name": "recordVoiceDirectionalButtonState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalRecordingTimeline.js",
+      "line": 502
+    },
+    {
+      "name": "applyVoiceDirectionalRoutingExtension",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/directional/voiceDirectionalRoutingExtension.js",
+      "line": 678
+    },
+    {
+      "name": "VoiceArchitectureConstants",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 2
+    },
+    {
+      "name": "deepFreeze",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 2
+    },
+    {
+      "name": "VoiceBinaryProtocolConstants",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 7
+    },
+    {
+      "name": "decodeVoiceBinaryEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 11
+    },
+    {
+      "name": "encodeVoiceBinaryEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 11
+    },
+    {
+      "name": "voiceBytesToUuid",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 11
+    },
+    {
+      "name": "voiceUuidToBytes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 11
+    },
+    {
+      "name": "VoiceMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 18
+    },
+    {
+      "name": "VoiceMessageTypeNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 18
+    },
+    {
+      "name": "assertKnownVoiceMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 18
+    },
+    {
+      "name": "getVoiceMessageTypeName",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 18
+    },
+    {
+      "name": "isKnownVoiceMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 18
+    },
+    {
+      "name": "VOICE_MESSAGE_KNOWN_FLAG_MASK",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 26
+    },
+    {
+      "name": "VoiceMessageFlag",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 26
+    },
+    {
+      "name": "assertVoiceMessageFlagsValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 26
+    },
+    {
+      "name": "hasVoiceMessageFlag",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 26
+    },
+    {
+      "name": "VoiceMessageDirection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 33
+    },
+    {
+      "name": "VoiceMessageRules",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 33
+    },
+    {
+      "name": "VoicePayloadKind",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 33
+    },
+    {
+      "name": "getVoiceMessageRule",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 33
+    },
+    {
+      "name": "validateVoiceMessageContract",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 33
+    },
+    {
+      "name": "VoiceProtocolV1Manifest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 41
+    },
+    {
+      "name": "VoiceAuthPayloadLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "VoiceAuthRequestLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "VoiceAuthResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "VoiceAuthResultCodeNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "VoiceAuthResultLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "VoiceClientPlatform",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "VoiceClientPlatformNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "assertVoiceAuthResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "assertVoiceClientPlatform",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 45
+    },
+    {
+      "name": "decodeVoiceAuthRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 57
+    },
+    {
+      "name": "decodeVoiceAuthResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 57
+    },
+    {
+      "name": "encodeVoiceAuthRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 57
+    },
+    {
+      "name": "encodeVoiceAuthResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 57
+    },
+    {
+      "name": "VoiceAuthVerificationPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 64
+    },
+    {
+      "name": "createVoiceAuthenticatedSubject",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 64
+    },
+    {
+      "name": "VOICE_UNKNOWN_DISTANCE_MILLIMETERS",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceProximityDecision",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceProximityDecisionNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionDescriptorLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionPayloadLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionReason",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionReasonNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionSnapshotLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionStateNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "assertVoiceProximityDecision",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "assertVoiceSessionReason",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "assertVoiceSessionState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 69
+    },
+    {
+      "name": "VoiceSessionMembershipPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 85
+    },
+    {
+      "name": "assertVoiceDistanceMeters",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 85
+    },
+    {
+      "name": "createCanonicalVoiceParticipantPairKey",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 85
+    },
+    {
+      "name": "evaluateVoiceProximityCandidate",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 85
+    },
+    {
+      "name": "normalizeVoiceParticipantAvatarId",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 85
+    },
+    {
+      "name": "decodeVoiceDistanceMeters",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 93
+    },
+    {
+      "name": "decodeVoiceSessionDescriptor",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 93
+    },
+    {
+      "name": "decodeVoiceSessionSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 93
+    },
+    {
+      "name": "encodeVoiceDistanceMillimeters",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 93
+    },
+    {
+      "name": "encodeVoiceSessionDescriptor",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 93
+    },
+    {
+      "name": "encodeVoiceSessionSnapshot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 93
+    },
+    {
+      "name": "VoiceCleanupAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceCleanupActionNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectPayloadLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectRequestLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectResultCodeNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectResultLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectWindowState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectWindowStateNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "assertVoiceCleanupAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "assertVoiceReconnectResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "assertVoiceReconnectWindowState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 102
+    },
+    {
+      "name": "VoiceReconnectPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 117
+    },
+    {
+      "name": "createVoiceReconnectRevalidationPlan",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 117
+    },
+    {
+      "name": "evaluateVoiceReconnectWindow",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 117
+    },
+    {
+      "name": "normalizeVoiceReconnectTime",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 117
+    },
+    {
+      "name": "resolveVoiceCleanupAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 117
+    },
+    {
+      "name": "decodeVoiceReconnectRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 125
+    },
+    {
+      "name": "decodeVoiceReconnectResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 125
+    },
+    {
+      "name": "encodeVoiceReconnectRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 125
+    },
+    {
+      "name": "encodeVoiceReconnectResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 125
+    },
+    {
+      "name": "VoiceConnectionCloseReason",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 132
+    },
+    {
+      "name": "VoiceConnectionCloseReasonNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 132
+    },
+    {
+      "name": "VoiceConnectionFieldLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 132
+    },
+    {
+      "name": "VoiceConnectionState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 132
+    },
+    {
+      "name": "VoiceConnectionStateNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 132
+    },
+    {
+      "name": "VoiceConnectionRecord",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 140
+    },
+    {
+      "name": "VoiceConnectionRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/index.js",
+      "line": 144
+    },
+    {
+      "name": "VoiceMuteRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/mute/voiceMuteRegistry.js",
+      "line": 155
+    },
+    {
+      "name": "VOICE_NPC_SERVICE_TOKEN_PURPOSE",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/createGameServerNpcServiceTokenVerifier.js",
+      "line": 40
+    },
+    {
+      "name": "createGameServerNpcServiceTokenVerifier",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/createGameServerNpcServiceTokenVerifier.js",
+      "line": 40
+    },
+    {
+      "name": "VOICE_NPC_PROTO_PATH",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/registerVoiceNpcGrpcPublisher.js",
+      "line": 142
+    },
+    {
+      "name": "readNpcBearerToken",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/registerVoiceNpcGrpcPublisher.js",
+      "line": 142
+    },
+    {
+      "name": "registerVoiceNpcGrpcPublisher",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/registerVoiceNpcGrpcPublisher.js",
+      "line": 142
+    },
+    {
+      "name": "REQUIRED_ROLE",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisherAuthorizationService.js",
+      "line": 57
+    },
+    {
+      "name": "REQUIRED_SCOPE",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisherAuthorizationService.js",
+      "line": 57
+    },
+    {
+      "name": "VoiceNpcPublisherAuthorizationService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisherAuthorizationService.js",
+      "line": 57
+    },
+    {
+      "name": "VoiceNpcPublisherService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcPublisherService.js",
+      "line": 205
+    },
+    {
+      "name": "VoiceNpcSessionRegistry",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/npc/voiceNpcSessionRegistry.js",
+      "line": 108
+    },
+    {
+      "name": "createVoiceOperationalHttpHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/observability/createVoiceOperationalHttpHandler.js",
+      "line": 53
+    },
+    {
+      "name": "VoiceOperationalMetrics",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/observability/voiceOperationalMetrics.js",
+      "line": 61
+    },
+    {
+      "name": "decodeVoiceBinaryEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceBinaryEnvelope.js",
+      "line": 215
+    },
+    {
+      "name": "encodeVoiceBinaryEnvelope",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceBinaryEnvelope.js",
+      "line": 215
+    },
+    {
+      "name": "voiceBytesToUuid",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceBinaryEnvelope.js",
+      "line": 215
+    },
+    {
+      "name": "voiceUuidToBytes",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceBinaryEnvelope.js",
+      "line": 215
+    },
+    {
+      "name": "VoiceBinaryProtocolConstants",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceBinaryProtocolConstants.js",
+      "line": 39
+    },
+    {
+      "name": "VOICE_MESSAGE_KNOWN_FLAG_MASK",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageFlags.js",
+      "line": 36
+    },
+    {
+      "name": "VoiceMessageFlag",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageFlags.js",
+      "line": 36
+    },
+    {
+      "name": "assertVoiceMessageFlagsValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageFlags.js",
+      "line": 36
+    },
+    {
+      "name": "hasVoiceMessageFlag",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageFlags.js",
+      "line": 36
+    },
+    {
+      "name": "VoiceMessageDirection",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageRules.js",
+      "line": 172
+    },
+    {
+      "name": "VoiceMessageRules",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageRules.js",
+      "line": 172
+    },
+    {
+      "name": "VoicePayloadKind",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageRules.js",
+      "line": 172
+    },
+    {
+      "name": "getVoiceMessageRule",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageRules.js",
+      "line": 172
+    },
+    {
+      "name": "validateVoiceMessageContract",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageRules.js",
+      "line": 172
+    },
+    {
+      "name": "VoiceMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageTypes.js",
+      "line": 60
+    },
+    {
+      "name": "VoiceMessageTypeNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageTypes.js",
+      "line": 60
+    },
+    {
+      "name": "assertKnownVoiceMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageTypes.js",
+      "line": 60
+    },
+    {
+      "name": "getVoiceMessageTypeName",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageTypes.js",
+      "line": 60
+    },
+    {
+      "name": "isKnownVoiceMessageType",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceMessageTypes.js",
+      "line": 60
+    },
+    {
+      "name": "VoiceProtocolV1Manifest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/protocol/voiceProtocolV1Manifest.js",
+      "line": 110
+    },
+    {
+      "name": "VoiceCleanupAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceCleanupActionNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectPayloadLimits",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectRequestLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectResultCodeNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectResultLayout",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectWindowState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectWindowStateNameByValue",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "assertVoiceCleanupAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "assertVoiceReconnectResultCode",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "assertVoiceReconnectWindowState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectConstants.js",
+      "line": 157
+    },
+    {
+      "name": "VoiceReconnectCoordinator",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectCoordinator.js",
+      "line": 271
+    },
+    {
+      "name": "decodeVoiceReconnectRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPayload.js",
+      "line": 712
+    },
+    {
+      "name": "decodeVoiceReconnectResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPayload.js",
+      "line": 712
+    },
+    {
+      "name": "encodeVoiceReconnectRequest",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPayload.js",
+      "line": 712
+    },
+    {
+      "name": "encodeVoiceReconnectResult",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPayload.js",
+      "line": 712
+    },
+    {
+      "name": "VoiceReconnectPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPolicy.js",
+      "line": 181
+    },
+    {
+      "name": "createVoiceReconnectRevalidationPlan",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPolicy.js",
+      "line": 181
+    },
+    {
+      "name": "evaluateVoiceReconnectWindow",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPolicy.js",
+      "line": 181
+    },
+    {
+      "name": "normalizeVoiceReconnectTime",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPolicy.js",
+      "line": 181
+    },
+    {
+      "name": "resolveVoiceCleanupAction",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/reconnect/voiceReconnectPolicy.js",
+      "line": 181
+    },
+    {
+      "name": "LIST_PATH_PATTERN",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/createVoiceRecordingHttpHandler.js",
+      "line": 241
+    },
+    {
+      "name": "DOWNLOAD_PATH_PATTERN",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/createVoiceRecordingHttpHandler.js",
+      "line": 241
+    },
+    {
+      "name": "createVoiceRecordingHttpHandler",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/createVoiceRecordingHttpHandler.js",
+      "line": 241
+    },
+    {
+      "name": "VoiceOggOpusStreamState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceOggOpusMuxer.js",
+      "line": 155
+    },
+    {
+      "name": "calculateOggCrc",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceOggOpusMuxer.js",
+      "line": 155
+    },
+    {
+      "name": "createOggPage",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceOggOpusMuxer.js",
+      "line": 155
+    },
+    {
+      "name": "createOpusHead",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceOggOpusMuxer.js",
+      "line": 155
+    },
+    {
+      "name": "createOpusTags",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceOggOpusMuxer.js",
+      "line": 155
+    },
+    {
+      "name": "VoiceRecordingClipService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingClipService.js",
+      "line": 378
+    },
+    {
+      "name": "calculateClipFileChecksum",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingClipService.js",
+      "line": 378
+    },
+    {
+      "name": "normalizeClipIntervals",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingClipService.js",
+      "line": 378
+    },
+    {
+      "name": "VoiceRecordingDefaultPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceRecordingState",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceRecordingStopReason",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingConstants.js",
+      "line": 54
+    },
+    {
+      "name": "createVoiceRecordingPolicy",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingConstants.js",
+      "line": 54
+    },
+    {
+      "name": "VoiceRecordingDownloadService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingDownloadService.js",
+      "line": 548
+    },
+    {
+      "name": "calculateRecordingFileChecksum",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingDownloadService.js",
+      "line": 548
+    },
+    {
+      "name": "normalizeAuthorizedRecordingIntervals",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingDownloadService.js",
+      "line": 548
+    },
+    {
+      "name": "authorizedIntervalsCoverFullRecording",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingDownloadService.js",
+      "line": 548
+    },
+    {
+      "name": "VOICE_RECORDING_CONSENT_BYTES",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingPayload.js",
+      "line": 109
+    },
+    {
+      "name": "VOICE_RECORDING_STATE_BYTES",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingPayload.js",
+      "line": 109
+    },
+    {
+      "name": "decodeVoiceRecordingConsentPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingPayload.js",
+      "line": 109
+    },
+    {
+      "name": "decodeVoiceRecordingStatePayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingPayload.js",
+      "line": 109
+    },
+    {
+      "name": "encodeVoiceRecordingConsentPayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingPayload.js",
+      "line": 109
+    },
+    {
+      "name": "encodeVoiceRecordingStatePayload",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingPayload.js",
+      "line": 109
+    },
+    {
+      "name": "VoiceRecordingService",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingService.js",
+      "line": 1323
+    },
+    {
+      "name": "normalizeRecordingSession",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingService.js",
+      "line": 1323
+    },
+    {
+      "name": "normalizeVoiceRecordingRoot",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/recording/voiceRecordingService.js",
+      "line": 1323
+    },
+    {
+      "name": "VoicePacketFlowGuard",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/routing/voicePacketFlowGuard.js",
+      "line": 203
+    },
+    {
+      "name": "VoiceRoutingApplication",
+      "kind": "export",
+      "exported": true,
+      "file": "server/src/voice/routing/voiceRoutingApplication.js",
+      "line": 1765
+    }
+  ]
+}

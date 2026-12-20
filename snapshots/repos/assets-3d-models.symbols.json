@@ -1,0 +1,296 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T11:05:00Z",
+  "repo_id": "REPO-030",
+  "operational_alias_id": "REPO-030",
+  "repo_slug": "assets-3d-models",
+  "full_name": "WORLD-OF-METARANG/assets-3d-models",
+  "baseline_commit_sha": "d777125652905c296981bf145a59dcf4d2b540c7",
+  "taxonomy": {
+    "science_branch": "3d-spatial-unity",
+    "execution_plane": "Spatial-Unity-GIS",
+    "criticality_tier": "Tier-2-Core-Domain",
+    "audit_readiness_pct": 91
+  },
+  "metrics": {
+    "total_repository_files": 41,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 9,
+    "source_and_workflow_loc": 1432,
+    "test_files": 0,
+    "test_cases": 0,
+    "test_loc": 0,
+    "total_code_loc": 1432,
+    "total_exported_symbols": 35
+  },
+  "entrypoints": [
+    "scripts/analyze_3d_model.py",
+    "scripts/deploy_webhook.py",
+    "scripts/generate_catalog.py",
+    "scripts/validators/avatar.py",
+    "scripts/validators/building.py",
+    "scripts/validators/vehicle.py",
+    "scripts/validators/generic.py",
+    "tools/metarang_3d_tester_gui.py",
+    "schemas/category-registry.json",
+    "schemas/derivative-config.schema.json",
+    "catalog/catalog.json"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "pillow": ">=10.0.0"
+    },
+    "build_tools": {
+      "pyinstaller": "unpinned (scripts/build-windows-exe.ps1)",
+      "git-lfs": "tracks *.glb, *.gltf, *.bin, *.fbx, *.blend, *.ktx2, *.png, *.jpg, *.jpeg, *.webp, *.exr, *.hdr"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "load_category_registry",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 47
+    },
+    {
+      "name": "normalize_text",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 59
+    },
+    {
+      "name": "parse_numeric_spec",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 68
+    },
+    {
+      "name": "parse_single_int",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 84
+    },
+    {
+      "name": "parse_hex_list",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 93
+    },
+    {
+      "name": "parse_texture_specs",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 101
+    },
+    {
+      "name": "fetch_github_issue",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 120
+    },
+    {
+      "name": "detect_asset_type_from_labels",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 137
+    },
+    {
+      "name": "parse_issue_body",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 155
+    },
+    {
+      "name": "load_gltf_json",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 200
+    },
+    {
+      "name": "inspect_gltf",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 215
+    },
+    {
+      "name": "hex_to_rgb",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 289
+    },
+    {
+      "name": "rgb_to_lab",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 294
+    },
+    {
+      "name": "delta_e",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 311
+    },
+    {
+      "name": "extract_colors_from_renders",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 317
+    },
+    {
+      "name": "inspect_textures",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 340
+    },
+    {
+      "name": "resolve_citizen_identity",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 359
+    },
+    {
+      "name": "check_with_tolerance",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 376
+    },
+    {
+      "name": "analyze_model_directory",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 380
+    },
+    {
+      "name": "render_markdown_report",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 605
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/analyze_3d_model.py",
+      "line": 634
+    },
+    {
+      "name": "send_webhook",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/deploy_webhook.py",
+      "line": 23
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/deploy_webhook.py",
+      "line": 61
+    },
+    {
+      "name": "load_json_safe",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/generate_catalog.py",
+      "line": 28
+    },
+    {
+      "name": "scan_repository",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/generate_catalog.py",
+      "line": 37
+    },
+    {
+      "name": "build_catalog_markdown",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/generate_catalog.py",
+      "line": 102
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/generate_catalog.py",
+      "line": 150
+    },
+    {
+      "name": "_normalize_bone",
+      "kind": "function",
+      "exported": false,
+      "file": "scripts/validators/avatar.py",
+      "line": 6
+    },
+    {
+      "name": "validate",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/validators/avatar.py",
+      "line": 12
+    },
+    {
+      "name": "validate",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/validators/building.py",
+      "line": 5
+    },
+    {
+      "name": "validate",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/validators/generic.py",
+      "line": 5
+    },
+    {
+      "name": "_extract_subtype",
+      "kind": "function",
+      "exported": false,
+      "file": "scripts/validators/vehicle.py",
+      "line": 6
+    },
+    {
+      "name": "validate",
+      "kind": "function",
+      "exported": true,
+      "file": "scripts/validators/vehicle.py",
+      "line": 20
+    },
+    {
+      "name": "MetaRangTesterApp",
+      "kind": "class",
+      "exported": true,
+      "file": "tools/metarang_3d_tester_gui.py",
+      "line": 26
+    }
+  ]
+}
