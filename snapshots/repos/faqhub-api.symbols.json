@@ -1,0 +1,2675 @@
+{
+  "schema_version": "2.3.0",
+  "audit_version": "AUDIT-v2026.12.19-R3",
+  "generated_at": "2026-12-20T10:18:00Z",
+  "repo_id": "REPO-023",
+  "operational_alias_id": "REPO-023",
+  "repo_slug": "faqhub-api",
+  "full_name": "WORLD-OF-METARANG/faqhub-api",
+  "baseline_commit_sha": "d897e832ee15686ece2f82cecc74155de9f4f557",
+  "taxonomy": {
+    "science_branch": "backend-distributed",
+    "execution_plane": "Backend-Go-Laravel",
+    "criticality_tier": "Tier-3-Experience-Edge",
+    "audit_readiness_pct": 89
+  },
+  "metrics": {
+    "total_repository_files": 365,
+    "committed_pyc_binaries": 0,
+    "non_test_modules": 141,
+    "source_and_workflow_loc": 13475,
+    "test_files": 97,
+    "test_cases": 897,
+    "test_loc": 16608,
+    "total_code_loc": 30083,
+    "total_exported_symbols": 373
+  },
+  "entrypoints": [
+    "artisan",
+    "bootstrap/app.php",
+    "routes/api.php",
+    "routes/web.php",
+    "routes/channels.php",
+    "app/Http/Controllers/AuthController.php",
+    "app/Http/Middleware/OptionalAuthSanctum.php",
+    "app/Services/HtmlSanitizer.php",
+    "app/Services/QuestionFilterService.php",
+    "app/Policies/CommentPolicy.php",
+    "Dockerfile",
+    "docker-compose.yml"
+  ],
+  "external_dependencies": {
+    "runtime": {
+      "php": "^8.4",
+      "laravel/framework": "^13.0",
+      "laravel/sanctum": "^4.3",
+      "laravel/reverb": "^1.10",
+      "spatie/laravel-activitylog": "^5.0",
+      "spatie/laravel-sitemap": "^8.2",
+      "sentry/sentry-laravel": "^4.0",
+      "league/flysystem-ftp": "^3.0",
+      "morilog/jalali": "^3.4",
+      "sadegh19b/laravel-persian-validation": "^2.1",
+      "ybazli/faker": "^1.0 (dev dep misplaced in prod require)"
+    },
+    "dev": {
+      "phpunit/phpunit": "^12.0",
+      "brianium/paratest": "^7.20",
+      "laravel/pint": "^1.30",
+      "mockery/mockery": "^1.6"
+    }
+  },
+  "symbols": [
+    {
+      "name": "MetaRang Unified Governance & CI",
+      "kind": "workflow",
+      "exported": true,
+      "file": ".github/workflows/metarang-core.yml",
+      "line": 5
+    },
+    {
+      "name": "AnswerController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 15
+    },
+    {
+      "name": "AnswerController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 31
+    },
+    {
+      "name": "AnswerController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 77
+    },
+    {
+      "name": "AnswerController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 100
+    },
+    {
+      "name": "AnswerController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 114
+    },
+    {
+      "name": "AnswerController::publish",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 124
+    },
+    {
+      "name": "AnswerController::vote",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 159
+    },
+    {
+      "name": "AnswerController::toggleCorrectness",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AnswerController.php",
+      "line": 213
+    },
+    {
+      "name": "AuthorController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AuthorController.php",
+      "line": 12
+    },
+    {
+      "name": "AuthorController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AuthorController.php",
+      "line": 22
+    },
+    {
+      "name": "AuthorController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AuthorController.php",
+      "line": 126
+    },
+    {
+      "name": "AuthorController::questions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/AuthorController.php",
+      "line": 175
+    },
+    {
+      "name": "CategoryController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 13
+    },
+    {
+      "name": "CategoryController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 24
+    },
+    {
+      "name": "CategoryController::popular",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 42
+    },
+    {
+      "name": "CategoryController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 66
+    },
+    {
+      "name": "CategoryController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 85
+    },
+    {
+      "name": "CategoryController::questions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 95
+    },
+    {
+      "name": "CategoryController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 109
+    },
+    {
+      "name": "CategoryController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CategoryController.php",
+      "line": 128
+    },
+    {
+      "name": "CommentController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 16
+    },
+    {
+      "name": "CommentController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 29
+    },
+    {
+      "name": "CommentController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 56
+    },
+    {
+      "name": "CommentController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 137
+    },
+    {
+      "name": "CommentController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 148
+    },
+    {
+      "name": "CommentController::publish",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 158
+    },
+    {
+      "name": "CommentController::vote",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/CommentController.php",
+      "line": 190
+    },
+    {
+      "name": "DashboardController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 13
+    },
+    {
+      "name": "DashboardController::stats",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 19
+    },
+    {
+      "name": "DashboardController::recommendedQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 56
+    },
+    {
+      "name": "DashboardController::popularQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 119
+    },
+    {
+      "name": "DashboardController::activeUsers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 198
+    },
+    {
+      "name": "DashboardController::activity",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/DashboardController.php",
+      "line": 267
+    },
+    {
+      "name": "QuestionController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 15
+    },
+    {
+      "name": "QuestionController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 32
+    },
+    {
+      "name": "QuestionController::search",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 42
+    },
+    {
+      "name": "QuestionController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 83
+    },
+    {
+      "name": "QuestionController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 119
+    },
+    {
+      "name": "QuestionController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 191
+    },
+    {
+      "name": "QuestionController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 217
+    },
+    {
+      "name": "QuestionController::publish",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 227
+    },
+    {
+      "name": "QuestionController::vote",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 257
+    },
+    {
+      "name": "QuestionController::pin",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 309
+    },
+    {
+      "name": "QuestionController::unpin",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 338
+    },
+    {
+      "name": "QuestionController::feature",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 355
+    },
+    {
+      "name": "QuestionController::unfeature",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/QuestionController.php",
+      "line": 384
+    },
+    {
+      "name": "TagController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 11
+    },
+    {
+      "name": "TagController::index",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 22
+    },
+    {
+      "name": "TagController::store",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 41
+    },
+    {
+      "name": "TagController::show",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 56
+    },
+    {
+      "name": "TagController::questions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 64
+    },
+    {
+      "name": "TagController::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 88
+    },
+    {
+      "name": "TagController::destroy",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/TagController.php",
+      "line": 103
+    },
+    {
+      "name": "UserController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserController.php",
+      "line": 11
+    },
+    {
+      "name": "UserController::stats",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserController.php",
+      "line": 21
+    },
+    {
+      "name": "UserController::activity",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserController.php",
+      "line": 37
+    },
+    {
+      "name": "UserController::updateImage",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserController.php",
+      "line": 122
+    },
+    {
+      "name": "UserController::profile",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserController.php",
+      "line": 172
+    },
+    {
+      "name": "UserController::updateSettings",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/Api/UserController.php",
+      "line": 192
+    },
+    {
+      "name": "AuthController",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/AuthController.php",
+      "line": 16
+    },
+    {
+      "name": "AuthController::redirect",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/AuthController.php",
+      "line": 23
+    },
+    {
+      "name": "AuthController::callback",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/AuthController.php",
+      "line": 66
+    },
+    {
+      "name": "AuthController::me",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/AuthController.php",
+      "line": 174
+    },
+    {
+      "name": "AuthController::logout",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Controllers/AuthController.php",
+      "line": 196
+    },
+    {
+      "name": "Controller",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Controllers/Controller.php",
+      "line": 9
+    },
+    {
+      "name": "ApiRequestLogger",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/ApiRequestLogger.php",
+      "line": 10
+    },
+    {
+      "name": "ApiRequestLogger::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Middleware/ApiRequestLogger.php",
+      "line": 17
+    },
+    {
+      "name": "OptionalAuthSanctum",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/OptionalAuthSanctum.php",
+      "line": 12
+    },
+    {
+      "name": "OptionalAuthSanctum::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Middleware/OptionalAuthSanctum.php",
+      "line": 19
+    },
+    {
+      "name": "SecurityHeaders",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Middleware/SecurityHeaders.php",
+      "line": 9
+    },
+    {
+      "name": "SecurityHeaders::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Middleware/SecurityHeaders.php",
+      "line": 14
+    },
+    {
+      "name": "StoreAnswerRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/StoreAnswerRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreAnswerRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreAnswerRequest.php",
+      "line": 14
+    },
+    {
+      "name": "StoreAnswerRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreAnswerRequest.php",
+      "line": 24
+    },
+    {
+      "name": "StoreAnswerRequest::validated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreAnswerRequest.php",
+      "line": 34
+    },
+    {
+      "name": "StoreCommentRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/StoreCommentRequest.php",
+      "line": 9
+    },
+    {
+      "name": "StoreCommentRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreCommentRequest.php",
+      "line": 14
+    },
+    {
+      "name": "StoreCommentRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreCommentRequest.php",
+      "line": 24
+    },
+    {
+      "name": "StoreCommentRequest::validated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreCommentRequest.php",
+      "line": 48
+    },
+    {
+      "name": "StoreQuestionRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/StoreQuestionRequest.php",
+      "line": 10
+    },
+    {
+      "name": "StoreQuestionRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreQuestionRequest.php",
+      "line": 15
+    },
+    {
+      "name": "StoreQuestionRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreQuestionRequest.php",
+      "line": 25
+    },
+    {
+      "name": "StoreQuestionRequest::validated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/StoreQuestionRequest.php",
+      "line": 68
+    },
+    {
+      "name": "UpdateAnswerRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateAnswerRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateAnswerRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateAnswerRequest.php",
+      "line": 14
+    },
+    {
+      "name": "UpdateAnswerRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateAnswerRequest.php",
+      "line": 24
+    },
+    {
+      "name": "UpdateAnswerRequest::validated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateAnswerRequest.php",
+      "line": 34
+    },
+    {
+      "name": "UpdateCommentRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateCommentRequest.php",
+      "line": 8
+    },
+    {
+      "name": "UpdateCommentRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateCommentRequest.php",
+      "line": 15
+    },
+    {
+      "name": "UpdateCommentRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateCommentRequest.php",
+      "line": 25
+    },
+    {
+      "name": "UpdateCommentRequest::validated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateCommentRequest.php",
+      "line": 49
+    },
+    {
+      "name": "UpdateQuestionRequest",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateQuestionRequest.php",
+      "line": 9
+    },
+    {
+      "name": "UpdateQuestionRequest::authorize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateQuestionRequest.php",
+      "line": 14
+    },
+    {
+      "name": "UpdateQuestionRequest::rules",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateQuestionRequest.php",
+      "line": 24
+    },
+    {
+      "name": "UpdateQuestionRequest::validated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Requests/UpdateQuestionRequest.php",
+      "line": 67
+    },
+    {
+      "name": "AnswerResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/AnswerResource.php",
+      "line": 8
+    },
+    {
+      "name": "AnswerResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/AnswerResource.php",
+      "line": 15
+    },
+    {
+      "name": "CategoryResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/CategoryResource.php",
+      "line": 8
+    },
+    {
+      "name": "CategoryResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/CategoryResource.php",
+      "line": 15
+    },
+    {
+      "name": "CommentResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/CommentResource.php",
+      "line": 9
+    },
+    {
+      "name": "CommentResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/CommentResource.php",
+      "line": 17
+    },
+    {
+      "name": "QuestionResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/QuestionResource.php",
+      "line": 8
+    },
+    {
+      "name": "QuestionResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/QuestionResource.php",
+      "line": 15
+    },
+    {
+      "name": "TagResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/TagResource.php",
+      "line": 8
+    },
+    {
+      "name": "TagResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/TagResource.php",
+      "line": 15
+    },
+    {
+      "name": "UserResource",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Http/Resources/UserResource.php",
+      "line": 8
+    },
+    {
+      "name": "UserResource::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Http/Resources/UserResource.php",
+      "line": 15
+    },
+    {
+      "name": "FetchUserLevel",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/FetchUserLevel.php",
+      "line": 11
+    },
+    {
+      "name": "FetchUserLevel::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Jobs/FetchUserLevel.php",
+      "line": 25
+    },
+    {
+      "name": "GenerateSitemaps",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Jobs/GenerateSitemaps.php",
+      "line": 19
+    },
+    {
+      "name": "GenerateSitemaps::handle",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Jobs/GenerateSitemaps.php",
+      "line": 43
+    },
+    {
+      "name": "Answer",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 12
+    },
+    {
+      "name": "Answer::question",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 50
+    },
+    {
+      "name": "Answer::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 60
+    },
+    {
+      "name": "Answer::publisher",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 70
+    },
+    {
+      "name": "Answer::comments",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 80
+    },
+    {
+      "name": "Answer::votes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 90
+    },
+    {
+      "name": "Answer::upVotes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 100
+    },
+    {
+      "name": "Answer::downVotes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 110
+    },
+    {
+      "name": "Answer::verifications",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 120
+    },
+    {
+      "name": "Answer::correctnessMarks",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 130
+    },
+    {
+      "name": "Answer::scopePublished",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 141
+    },
+    {
+      "name": "Answer::scopeVisible",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Answer.php",
+      "line": 153
+    },
+    {
+      "name": "AnswerCorrectnessMark",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/AnswerCorrectnessMark.php",
+      "line": 9
+    },
+    {
+      "name": "AnswerCorrectnessMark::answer",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/AnswerCorrectnessMark.php",
+      "line": 41
+    },
+    {
+      "name": "AnswerCorrectnessMark::marker",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/AnswerCorrectnessMark.php",
+      "line": 51
+    },
+    {
+      "name": "Category",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 8
+    },
+    {
+      "name": "Category::parent",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 31
+    },
+    {
+      "name": "Category::children",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 36
+    },
+    {
+      "name": "Category::questions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Category.php",
+      "line": 41
+    },
+    {
+      "name": "Comment",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 12
+    },
+    {
+      "name": "Comment::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 49
+    },
+    {
+      "name": "Comment::publisher",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 59
+    },
+    {
+      "name": "Comment::commentable",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 69
+    },
+    {
+      "name": "Comment::votes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 77
+    },
+    {
+      "name": "Comment::upVotes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 87
+    },
+    {
+      "name": "Comment::downVotes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 97
+    },
+    {
+      "name": "Comment::scopePublished",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 108
+    },
+    {
+      "name": "Comment::scopeVisible",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Comment.php",
+      "line": 120
+    },
+    {
+      "name": "Question",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 14
+    },
+    {
+      "name": "Question::category",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 70
+    },
+    {
+      "name": "Question::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 80
+    },
+    {
+      "name": "Question::publisher",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 90
+    },
+    {
+      "name": "Question::tags",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 100
+    },
+    {
+      "name": "Question::answers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 110
+    },
+    {
+      "name": "Question::comments",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 120
+    },
+    {
+      "name": "Question::votes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 130
+    },
+    {
+      "name": "Question::upVotes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 140
+    },
+    {
+      "name": "Question::downVotes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 150
+    },
+    {
+      "name": "Question::pinnedByUsers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 160
+    },
+    {
+      "name": "Question::featuredByUsers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 172
+    },
+    {
+      "name": "Question::verifications",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 184
+    },
+    {
+      "name": "Question::isSolved",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 194
+    },
+    {
+      "name": "Question::scopePublished",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 207
+    },
+    {
+      "name": "Question::scopeVisible",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 219
+    },
+    {
+      "name": "Question::scopeWithUserPinStatus",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 249
+    },
+    {
+      "name": "Question::scopeOrderByPinStatus",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 278
+    },
+    {
+      "name": "Question::scopeWithUserFeatureStatus",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 296
+    },
+    {
+      "name": "Question::generateSlug",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Question.php",
+      "line": 322
+    },
+    {
+      "name": "Tag",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 10
+    },
+    {
+      "name": "Tag::questions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Tag.php",
+      "line": 46
+    },
+    {
+      "name": "User",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 14
+    },
+    {
+      "name": "User::getImageUrlAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 91
+    },
+    {
+      "name": "User::getLevelNameAttribute",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 115
+    },
+    {
+      "name": "User::isAdmin",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 139
+    },
+    {
+      "name": "User::questions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 149
+    },
+    {
+      "name": "User::publishedQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 159
+    },
+    {
+      "name": "User::answers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 169
+    },
+    {
+      "name": "User::publishedAnswers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 179
+    },
+    {
+      "name": "User::comments",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 189
+    },
+    {
+      "name": "User::publishedComments",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 199
+    },
+    {
+      "name": "User::votes",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 209
+    },
+    {
+      "name": "User::verifications",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 219
+    },
+    {
+      "name": "User::correctnessMarks",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 229
+    },
+    {
+      "name": "User::pinnedQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 239
+    },
+    {
+      "name": "User::featuredQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 252
+    },
+    {
+      "name": "User::unfeaturedQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 262
+    },
+    {
+      "name": "User::markedAsCorrectAnswers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 272
+    },
+    {
+      "name": "User::markedAsNormalAnswers",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/User.php",
+      "line": 282
+    },
+    {
+      "name": "UserFeaturedQuestion",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/UserFeaturedQuestion.php",
+      "line": 9
+    },
+    {
+      "name": "UserFeaturedQuestion::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/UserFeaturedQuestion.php",
+      "line": 42
+    },
+    {
+      "name": "UserFeaturedQuestion::question",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/UserFeaturedQuestion.php",
+      "line": 52
+    },
+    {
+      "name": "Verification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Verification.php",
+      "line": 10
+    },
+    {
+      "name": "Verification::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Verification.php",
+      "line": 26
+    },
+    {
+      "name": "Verification::verifiable",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Verification.php",
+      "line": 36
+    },
+    {
+      "name": "Vote",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Models/Vote.php",
+      "line": 10
+    },
+    {
+      "name": "Vote::user",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Vote.php",
+      "line": 39
+    },
+    {
+      "name": "Vote::votable",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Models/Vote.php",
+      "line": 49
+    },
+    {
+      "name": "LoginNotification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/LoginNotification.php",
+      "line": 11
+    },
+    {
+      "name": "LoginNotification::via",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/LoginNotification.php",
+      "line": 33
+    },
+    {
+      "name": "LoginNotification::toMail",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/LoginNotification.php",
+      "line": 41
+    },
+    {
+      "name": "LoginNotification::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/LoginNotification.php",
+      "line": 62
+    },
+    {
+      "name": "QuestionInteractionNotification",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Notifications/QuestionInteractionNotification.php",
+      "line": 12
+    },
+    {
+      "name": "QuestionInteractionNotification::via",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/QuestionInteractionNotification.php",
+      "line": 37
+    },
+    {
+      "name": "QuestionInteractionNotification::toMail",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/QuestionInteractionNotification.php",
+      "line": 45
+    },
+    {
+      "name": "QuestionInteractionNotification::toArray",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Notifications/QuestionInteractionNotification.php",
+      "line": 64
+    },
+    {
+      "name": "AnswerPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/AnswerPolicy.php",
+      "line": 10
+    },
+    {
+      "name": "AnswerPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AnswerPolicy.php",
+      "line": 19
+    },
+    {
+      "name": "AnswerPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AnswerPolicy.php",
+      "line": 29
+    },
+    {
+      "name": "AnswerPolicy::publish",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AnswerPolicy.php",
+      "line": 39
+    },
+    {
+      "name": "AnswerPolicy::toggleCorrectness",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/AnswerPolicy.php",
+      "line": 60
+    },
+    {
+      "name": "CategoryPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 8
+    },
+    {
+      "name": "CategoryPolicy::viewAny",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 13
+    },
+    {
+      "name": "CategoryPolicy::view",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 21
+    },
+    {
+      "name": "CategoryPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 29
+    },
+    {
+      "name": "CategoryPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 37
+    },
+    {
+      "name": "CategoryPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CategoryPolicy.php",
+      "line": 45
+    },
+    {
+      "name": "CommentPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 10
+    },
+    {
+      "name": "CommentPolicy::viewAny",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 19
+    },
+    {
+      "name": "CommentPolicy::view",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 29
+    },
+    {
+      "name": "CommentPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 39
+    },
+    {
+      "name": "CommentPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 49
+    },
+    {
+      "name": "CommentPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 59
+    },
+    {
+      "name": "CommentPolicy::publish",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/CommentPolicy.php",
+      "line": 69
+    },
+    {
+      "name": "QuestionPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 8
+    },
+    {
+      "name": "QuestionPolicy::viewAny",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 13
+    },
+    {
+      "name": "QuestionPolicy::view",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 21
+    },
+    {
+      "name": "QuestionPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 35
+    },
+    {
+      "name": "QuestionPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 43
+    },
+    {
+      "name": "QuestionPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 55
+    },
+    {
+      "name": "QuestionPolicy::publish",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 67
+    },
+    {
+      "name": "QuestionPolicy::feature",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 97
+    },
+    {
+      "name": "QuestionPolicy::unfeature",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/QuestionPolicy.php",
+      "line": 134
+    },
+    {
+      "name": "TagPolicy",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 8
+    },
+    {
+      "name": "TagPolicy::viewAny",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 13
+    },
+    {
+      "name": "TagPolicy::view",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 21
+    },
+    {
+      "name": "TagPolicy::create",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 29
+    },
+    {
+      "name": "TagPolicy::update",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 37
+    },
+    {
+      "name": "TagPolicy::delete",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Policies/TagPolicy.php",
+      "line": 45
+    },
+    {
+      "name": "AppServiceProvider",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 7
+    },
+    {
+      "name": "AppServiceProvider::register",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 12
+    },
+    {
+      "name": "AppServiceProvider::boot",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Providers/AppServiceProvider.php",
+      "line": 20
+    },
+    {
+      "name": "SecureImage",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Rules/SecureImage.php",
+      "line": 11
+    },
+    {
+      "name": "SecureImage::validate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Rules/SecureImage.php",
+      "line": 104
+    },
+    {
+      "name": "ActivityLogger",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 10
+    },
+    {
+      "name": "ActivityLogger::logQuestionCreated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 15
+    },
+    {
+      "name": "ActivityLogger::logAnswerCreated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 39
+    },
+    {
+      "name": "ActivityLogger::logCommentCreated",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 63
+    },
+    {
+      "name": "ActivityLogger::logVote",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 94
+    },
+    {
+      "name": "ActivityLogger::logPublishing",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 117
+    },
+    {
+      "name": "ActivityLogger::logFeaturing",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 142
+    },
+    {
+      "name": "ActivityLogger::logUnfeaturing",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 158
+    },
+    {
+      "name": "ActivityLogger::logAnswerCorrectness",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityLogger.php",
+      "line": 174
+    },
+    {
+      "name": "ActivityService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/ActivityService.php",
+      "line": 12
+    },
+    {
+      "name": "ActivityService::getActivities",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityService.php",
+      "line": 27
+    },
+    {
+      "name": "ActivityService::hasMoreActivities",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityService.php",
+      "line": 278
+    },
+    {
+      "name": "ActivityService::getActivityStats",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/ActivityService.php",
+      "line": 288
+    },
+    {
+      "name": "HtmlSanitizer",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/HtmlSanitizer.php",
+      "line": 11
+    },
+    {
+      "name": "HtmlSanitizer::sanitize",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/HtmlSanitizer.php",
+      "line": 112
+    },
+    {
+      "name": "HtmlSanitizer::escape",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/HtmlSanitizer.php",
+      "line": 385
+    },
+    {
+      "name": "QuestionFilterService",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/QuestionFilterService.php",
+      "line": 11
+    },
+    {
+      "name": "QuestionFilterService::filter",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/QuestionFilterService.php",
+      "line": 16
+    },
+    {
+      "name": "QuestionFilterService::getPaginatedQuestions",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/QuestionFilterService.php",
+      "line": 175
+    },
+    {
+      "name": "UsernameGenerator",
+      "kind": "class",
+      "exported": true,
+      "file": "app/Services/UsernameGenerator.php",
+      "line": 8
+    },
+    {
+      "name": "UsernameGenerator::generate",
+      "kind": "method",
+      "exported": true,
+      "file": "app/Services/UsernameGenerator.php",
+      "line": 13
+    },
+    {
+      "name": "AnswerCorrectnessMarkFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/AnswerCorrectnessMarkFactory.php",
+      "line": 13
+    },
+    {
+      "name": "AnswerCorrectnessMarkFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerCorrectnessMarkFactory.php",
+      "line": 20
+    },
+    {
+      "name": "AnswerCorrectnessMarkFactory::correct",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerCorrectnessMarkFactory.php",
+      "line": 32
+    },
+    {
+      "name": "AnswerCorrectnessMarkFactory::incorrect",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerCorrectnessMarkFactory.php",
+      "line": 42
+    },
+    {
+      "name": "AnswerFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/AnswerFactory.php",
+      "line": 13
+    },
+    {
+      "name": "AnswerFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerFactory.php",
+      "line": 20
+    },
+    {
+      "name": "AnswerFactory::published",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerFactory.php",
+      "line": 36
+    },
+    {
+      "name": "AnswerFactory::unpublished",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerFactory.php",
+      "line": 48
+    },
+    {
+      "name": "AnswerFactory::correct",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerFactory.php",
+      "line": 60
+    },
+    {
+      "name": "AnswerFactory::incorrect",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/AnswerFactory.php",
+      "line": 70
+    },
+    {
+      "name": "CategoryFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 12
+    },
+    {
+      "name": "CategoryFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 19
+    },
+    {
+      "name": "CategoryFactory::child",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 36
+    },
+    {
+      "name": "CategoryFactory::withSlug",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CategoryFactory.php",
+      "line": 48
+    },
+    {
+      "name": "CommentFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/CommentFactory.php",
+      "line": 14
+    },
+    {
+      "name": "CommentFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CommentFactory.php",
+      "line": 21
+    },
+    {
+      "name": "CommentFactory::published",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CommentFactory.php",
+      "line": 37
+    },
+    {
+      "name": "CommentFactory::unpublished",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CommentFactory.php",
+      "line": 49
+    },
+    {
+      "name": "CommentFactory::forQuestion",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CommentFactory.php",
+      "line": 61
+    },
+    {
+      "name": "CommentFactory::forAnswer",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/CommentFactory.php",
+      "line": 72
+    },
+    {
+      "name": "QuestionFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/QuestionFactory.php",
+      "line": 13
+    },
+    {
+      "name": "QuestionFactory::configure",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/QuestionFactory.php",
+      "line": 18
+    },
+    {
+      "name": "QuestionFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/QuestionFactory.php",
+      "line": 32
+    },
+    {
+      "name": "QuestionFactory::published",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/QuestionFactory.php",
+      "line": 52
+    },
+    {
+      "name": "QuestionFactory::featured",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/QuestionFactory.php",
+      "line": 64
+    },
+    {
+      "name": "QuestionFactory::unpublished",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/QuestionFactory.php",
+      "line": 74
+    },
+    {
+      "name": "TagFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/TagFactory.php",
+      "line": 12
+    },
+    {
+      "name": "TagFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/TagFactory.php",
+      "line": 19
+    },
+    {
+      "name": "TagFactory::withSlug",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/TagFactory.php",
+      "line": 32
+    },
+    {
+      "name": "UserFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 12
+    },
+    {
+      "name": "UserFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 24
+    },
+    {
+      "name": "UserFactory::unverified",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 51
+    },
+    {
+      "name": "UserFactory::withLoginNotification",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 61
+    },
+    {
+      "name": "UserFactory::withoutUsername",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 71
+    },
+    {
+      "name": "UserFactory::withImage",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 81
+    },
+    {
+      "name": "UserFactory::admin",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFactory.php",
+      "line": 91
+    },
+    {
+      "name": "UserFeaturedQuestionFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/UserFeaturedQuestionFactory.php",
+      "line": 13
+    },
+    {
+      "name": "UserFeaturedQuestionFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFeaturedQuestionFactory.php",
+      "line": 20
+    },
+    {
+      "name": "UserFeaturedQuestionFactory::featured",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFeaturedQuestionFactory.php",
+      "line": 30
+    },
+    {
+      "name": "UserFeaturedQuestionFactory::unfeatured",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/UserFeaturedQuestionFactory.php",
+      "line": 37
+    },
+    {
+      "name": "VerificationFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/VerificationFactory.php",
+      "line": 12
+    },
+    {
+      "name": "VerificationFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/VerificationFactory.php",
+      "line": 19
+    },
+    {
+      "name": "VoteFactory",
+      "kind": "class",
+      "exported": true,
+      "file": "database/factories/VoteFactory.php",
+      "line": 12
+    },
+    {
+      "name": "VoteFactory::definition",
+      "kind": "method",
+      "exported": true,
+      "file": "database/factories/VoteFactory.php",
+      "line": 19
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0001_01_01_000000_create_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0001_01_01_000000_create_users_table.php",
+      "line": 51
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0001_01_01_000001_create_cache_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0001_01_01_000001_create_cache_table.php",
+      "line": 30
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+      "line": 51
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000002_create_tags_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000002_create_tags_table.php",
+      "line": 19
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000003_create_categories_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000003_create_categories_table.php",
+      "line": 23
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000004_create_questions_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000004_create_questions_table.php",
+      "line": 31
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000005_create_answers_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000005_create_answers_table.php",
+      "line": 28
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000006_create_votes_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000006_create_votes_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000007_create_question_tag_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000007_create_question_tag_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000012_create_comments_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000012_create_comments_table.php",
+      "line": 26
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000013_create_verifications_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_18_000013_create_verifications_table.php",
+      "line": 21
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_22_071539_create_personal_access_tokens_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_07_22_071539_create_personal_access_tokens_table.php",
+      "line": 29
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_01_235802_create_user_pinned_questions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_01_235802_create_user_pinned_questions_table.php",
+      "line": 35
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_02_012119_create_user_featured_questions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_02_012119_create_user_featured_questions_table.php",
+      "line": 35
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_02_080952_create_answer_correctness_marks_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_02_080952_create_answer_correctness_marks_table.php",
+      "line": 35
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_04_105658_add_slug_to_questions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_04_105658_add_slug_to_questions_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_095810_add_type_to_user_featured_questions_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_095810_add_type_to_user_featured_questions_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_103200_fix_user_featured_questions_unique_constraint.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_103200_fix_user_featured_questions_unique_constraint.php",
+      "line": 26
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_154522_add_last_voted_at_to_votes_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_154522_add_last_voted_at_to_votes_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_154842_populate_last_voted_at_for_existing_votes.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_06_154842_populate_last_voted_at_for_existing_votes.php",
+      "line": 24
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_120000_create_wp_migration_maps_tables.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_120000_create_wp_migration_maps_tables.php",
+      "line": 41
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_120001_create_wp_comment_map_table.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_120001_create_wp_comment_map_table.php",
+      "line": 20
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_120002_make_questions_user_id_nullable.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_120002_make_questions_user_id_nullable.php",
+      "line": 16
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_130000_add_unique_vote_per_user_per_votable.php",
+      "line": 9
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_12_130000_add_unique_vote_per_user_per_votable.php",
+      "line": 17
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_18_145634_add_login_notification_setting_to_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_08_18_145634_add_login_notification_setting_to_users_table.php",
+      "line": 22
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_11_19_000000_add_username_to_users_table.php",
+      "line": 12
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_11_19_000000_add_username_to_users_table.php",
+      "line": 24
+    },
+    {
+      "name": "CreateActivityLogTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111321_create_activity_log_table.php",
+      "line": 7
+    },
+    {
+      "name": "CreateActivityLogTable::up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111321_create_activity_log_table.php",
+      "line": 9
+    },
+    {
+      "name": "CreateActivityLogTable::down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111321_create_activity_log_table.php",
+      "line": 23
+    },
+    {
+      "name": "AddEventColumnToActivityLogTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111322_add_event_column_to_activity_log_table.php",
+      "line": 7
+    },
+    {
+      "name": "AddEventColumnToActivityLogTable::up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111322_add_event_column_to_activity_log_table.php",
+      "line": 9
+    },
+    {
+      "name": "AddEventColumnToActivityLogTable::down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111322_add_event_column_to_activity_log_table.php",
+      "line": 16
+    },
+    {
+      "name": "AddBatchUuidColumnToActivityLogTable",
+      "kind": "class",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111323_add_batch_uuid_column_to_activity_log_table.php",
+      "line": 7
+    },
+    {
+      "name": "AddBatchUuidColumnToActivityLogTable::up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111323_add_batch_uuid_column_to_activity_log_table.php",
+      "line": 9
+    },
+    {
+      "name": "AddBatchUuidColumnToActivityLogTable::down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2025_12_16_111323_add_batch_uuid_column_to_activity_log_table.php",
+      "line": 16
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2026_01_05_000001_add_performance_indexes.php",
+      "line": 22
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2026_01_05_000001_add_performance_indexes.php",
+      "line": 100
+    },
+    {
+      "name": "up",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2026_06_29_000001_upgrade_activity_log_table_for_v5.php",
+      "line": 10
+    },
+    {
+      "name": "down",
+      "kind": "method",
+      "exported": true,
+      "file": "database/migrations/2026_06_29_000001_upgrade_activity_log_table_for_v5.php",
+      "line": 45
+    },
+    {
+      "name": "DatabaseSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/DatabaseSeeder.php",
+      "line": 8
+    },
+    {
+      "name": "DatabaseSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/DatabaseSeeder.php",
+      "line": 13
+    },
+    {
+      "name": "MigrateDatabaseSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/MigrateDatabaseSeeder.php",
+      "line": 14
+    },
+    {
+      "name": "MigrateDatabaseSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/MigrateDatabaseSeeder.php",
+      "line": 24
+    },
+    {
+      "name": "PersianDataSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/PersianDataSeeder.php",
+      "line": 15
+    },
+    {
+      "name": "PersianDataSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/PersianDataSeeder.php",
+      "line": 20
+    },
+    {
+      "name": "UserUsernameSeeder",
+      "kind": "class",
+      "exported": true,
+      "file": "database/seeders/UserUsernameSeeder.php",
+      "line": 9
+    },
+    {
+      "name": "UserUsernameSeeder::run",
+      "kind": "method",
+      "exported": true,
+      "file": "database/seeders/UserUsernameSeeder.php",
+      "line": 14
+    }
+  ]
+}
