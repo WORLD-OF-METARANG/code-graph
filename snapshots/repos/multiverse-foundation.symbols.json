@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "repo_id": "REPO-041",
+  "repo_slug": "multiverse-foundation",
+  "full_name": "WORLD-OF-METARANG/multiverse-foundation",
+  "baseline_commit_sha": "56ce372b908901515ae7c49c05bdf6ac7689f85f",
+  "generated_at": "2026-12-21T07:45:00Z",
+  "total_symbols": 27,
+  "symbols": [
+    {
+      "name": "discover_org_repos",
+      "kind": "function",
+      "file": "scripts/sync_mfl_branches.py",
+      "line": 22,
+      "language": "python"
+    },
+    {
+      "name": "stage_all_mfl_bundles",
+      "kind": "function",
+      "file": "scripts/sync_mfl_branches.py",
+      "line": 41,
+      "language": "python"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "scripts/sync_mfl_branches.py",
+      "line": 68,
+      "language": "python"
+    },
+    {
+      "name": "build_parser",
+      "kind": "function",
+      "file": "src/mflc/cli.py",
+      "line": 15,
+      "language": "python"
+    },
+    {
+      "name": "main",
+      "kind": "function",
+      "file": "src/mflc/cli.py",
+      "line": 38,
+      "language": "python"
+    },
+    {
+      "name": "_load_json",
+      "kind": "function",
+      "file": "src/mflc/commonality_analyzer.py",
+      "line": 16,
+      "language": "python"
+    },
+    {
+      "name": "_find_audit_analysis",
+      "kind": "function",
+      "file": "src/mflc/commonality_analyzer.py",
+      "line": 25,
+      "language": "python"
+    },
+    {
+      "name": "compute_bottleneck_score",
+      "kind": "function",
+      "file": "src/mflc/commonality_analyzer.py",
+      "line": 34,
+      "language": "python"
+    },
+    {
+      "name": "extract_repo_commonality",
+      "kind": "function",
+      "file": "src/mflc/commonality_analyzer.py",
+      "line": 64,
+      "language": "python"
+    },
+    {
+      "name": "write_mfl_bundle",
+      "kind": "function",
+      "file": "src/mflc/commonality_analyzer.py",
+      "line": 122,
+      "language": "python"
+    },
+    {
+      "name": "crc16_ccitt",
+      "kind": "function",
+      "file": "src/mflc/engine.py",
+      "line": 17,
+      "language": "python"
+    },
+    {
+      "name": "encode_binary_frame",
+      "kind": "function",
+      "file": "src/mflc/engine.py",
+      "line": 27,
+      "language": "python"
+    },
+    {
+      "name": "decode_binary_frame",
+      "kind": "function",
+      "file": "src/mflc/engine.py",
+      "line": 51,
+      "language": "python"
+    },
+    {
+      "name": "PresenceEngine",
+      "kind": "class",
+      "file": "src/mflc/engine.py",
+      "line": 75,
+      "language": "python"
+    },
+    {
+      "name": "MflSyntaxError",
+      "kind": "class",
+      "file": "src/mflc/parser.py",
+      "line": 23,
+      "language": "python"
+    },
+    {
+      "name": "_parse_scalar",
+      "kind": "function",
+      "file": "src/mflc/parser.py",
+      "line": 27,
+      "language": "python"
+    },
+    {
+      "name": "_parse_arg_list",
+      "kind": "function",
+      "file": "src/mflc/parser.py",
+      "line": 42,
+      "language": "python"
+    },
+    {
+      "name": "_parse_vec3",
+      "kind": "function",
+      "file": "src/mflc/parser.py",
+      "line": 56,
+      "language": "python"
+    },
+    {
+      "name": "_parse_signal",
+      "kind": "function",
+      "file": "src/mflc/parser.py",
+      "line": 62,
+      "language": "python"
+    },
+    {
+      "name": "parse_mfl",
+      "kind": "function",
+      "file": "src/mflc/parser.py",
+      "line": 89,
+      "language": "python"
+    },
+    {
+      "name": "validate_ir",
+      "kind": "function",
+      "file": "src/mflc/parser.py",
+      "line": 167,
+      "language": "python"
+    },
+    {
+      "name": "_safe_ident",
+      "kind": "function",
+      "file": "src/mflc/synthesizer.py",
+      "line": 60,
+      "language": "python"
+    },
+    {
+      "name": "_emit_tier1_c99",
+      "kind": "function",
+      "file": "src/mflc/synthesizer.py",
+      "line": 64,
+      "language": "python"
+    },
+    {
+      "name": "_emit_tier2_gateway",
+      "kind": "function",
+      "file": "src/mflc/synthesizer.py",
+      "line": 119,
+      "language": "python"
+    },
+    {
+      "name": "_emit_tier3_web_ts",
+      "kind": "function",
+      "file": "src/mflc/synthesizer.py",
+      "line": 180,
+      "language": "python"
+    },
+    {
+      "name": "_emit_tier4_unity_mcp",
+      "kind": "function",
+      "file": "src/mflc/synthesizer.py",
+      "line": 215,
+      "language": "python"
+    },
+    {
+      "name": "synthesize_device_tool",
+      "kind": "function",
+      "file": "src/mflc/synthesizer.py",
+      "line": 264,
+      "language": "python"
+    }
+  ]
+}
