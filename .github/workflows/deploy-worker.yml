@@ -40,6 +40,10 @@ jobs:
             echo "CLOUDFLARE_API_TOKEN secret not configured; skipping live D1 migration & Worker deploy."
             exit 0
           fi
+          if grep -q "REPLACE_WITH_" wrangler.toml; then
+            echo "wrangler.toml still contains unprovisioned REPLACE_WITH_* D1/KV placeholders; skipping live Cloudflare deploy after unit tests passed."
+            exit 0
+          fi
           export CLOUDFLARE_API_TOKEN="$CF_API_TOKEN"
           export CLOUDFLARE_ACCOUNT_ID="${CF_ACCOUNT_ID:-}"
           npx wrangler d1 migrations apply metarang-code-graph-db --remote
