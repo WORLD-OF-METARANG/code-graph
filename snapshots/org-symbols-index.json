@@ -1,0 +1,1032 @@
+{
+  "schema_version": "2.1.0",
+  "total_repositories": 41,
+  "repositories": {
+    "task-hub": {
+      "repo_id": "REPO-001",
+      "entrypoints": [
+        "worker/wrangler.toml",
+        "worker/src/index.js"
+      ],
+      "contracts_and_schemas": [
+        ".github/workflows/validate-task-schema.yml",
+        "schema/template-schema.json",
+        "schema/templates-archive/v2.1.0-baseline/template-schema.json",
+        "scripts/sync_templates_from_schema.py"
+      ],
+      "sdk_and_runtime_bindings": [
+        "wrangler@^3.109.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        ".metarang/",
+        "apps-script/",
+        "config/",
+        "context/",
+        "contributors/",
+        "docs/",
+        "ledger/",
+        "schema/",
+        "sciences/",
+        "scripts/",
+        "standards/",
+        "templates/",
+        "tests/",
+        "worker/"
+      ]
+    },
+    ".github": {
+      "repo_id": "REPO-002",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "governance/",
+        "profile/",
+        "scripts/",
+        "templates/"
+      ]
+    },
+    "ci-actions": {
+      "repo_id": "REPO-003",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        ".metarang/",
+        "actions/",
+        "agents/",
+        "configs/",
+        "docs/",
+        "templates/",
+        "tests/"
+      ]
+    },
+    "repo-topology": {
+      "repo_id": "REPO-004",
+      "entrypoints": [],
+      "contracts_and_schemas": [
+        "schemas/edges.schema.json"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        ".metarang/",
+        "docs/",
+        "schemas/",
+        "scripts/",
+        "tests/",
+        "topology/"
+      ]
+    },
+    "core-algorithms": {
+      "repo_id": "REPO-005",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "01-tokenomics-economy/",
+        "02-real-estate-vod/",
+        "03-governance-had-e-tasar/",
+        "04-citizen-levels-reputation/",
+        "05-family-dynasty-minors/",
+        "06-ai-npc-automation/",
+        "07-security-compliance/",
+        "08-spatial-3d-ecosystem/"
+      ]
+    },
+    "shared-contracts": {
+      "repo_id": "REPO-006",
+      "entrypoints": [],
+      "contracts_and_schemas": [
+        "openapi/registry-openapi-3.1.json",
+        "openapi/admin-panel/content-webhooks.openapi.json",
+        "openapi/core-microservices/openapi.yaml",
+        "openapi/shop-3d-api/openapi.yaml",
+        "openapi/sso-core/openapi_operations.json",
+        "proto/canonical/v1/auth_bridge.proto",
+        "proto/canonical/v1/common.proto",
+        "proto/core/auth.proto",
+        "proto/core/calendar.proto",
+        "proto/core/commercial.proto",
+        "proto/core/commercial_rates.proto",
+        "proto/core/common.proto",
+        "proto/core/dynasty.proto",
+        "proto/core/features.proto",
+        "proto/core/financial.proto",
+        "proto/core/levels.proto",
+        "proto/core/notifications.proto",
+        "proto/core/social.proto"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "abis/",
+        "docs/",
+        "i18n/",
+        "openapi/",
+        "proto/",
+        "schemas/",
+        "scripts/",
+        "tests/"
+      ]
+    },
+    "shared-sdk": {
+      "repo_id": "REPO-007",
+      "entrypoints": [
+        "src/index.ts",
+        "src/contracts/index.ts",
+        "src/i18n/index.ts",
+        "src/sso/index.ts",
+        "src/web3/index.ts"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "@wagmi/core@^2.16.0",
+        "viem@^2.22.0",
+        "wagmi@^2.14.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "scripts/",
+        "src/",
+        "tests/"
+      ]
+    },
+    "executive-specs": {
+      "repo_id": "REPO-008",
+      "entrypoints": [],
+      "contracts_and_schemas": [
+        "playbooks/refactor-protocol.schema.json"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "adr/",
+        "playbooks/",
+        "specs/"
+      ]
+    },
+    "code-graph": {
+      "repo_id": "REPO-009",
+      "entrypoints": [
+        "gateway/wrangler.toml",
+        "gateway/src/index.ts",
+        "indexer/cmd/codegraph-indexer/main.go"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "@modelcontextprotocol/sdk@^1.12.0",
+        "wrangler@^4.10.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        ".metarang/",
+        "docs/",
+        "gateway/",
+        "indexer/"
+      ]
+    },
+    "github-bale-router": {
+      "repo_id": "REPO-010",
+      "entrypoints": [
+        "worker.js",
+        "wrangler.toml"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        ".metarang/",
+        ".wrangler/",
+        "docs/",
+        "tests/"
+      ]
+    },
+    "metarang-media": {
+      "repo_id": "REPO-011",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "archives/",
+        "config/",
+        "docs/",
+        "scripts/",
+        "tests/"
+      ]
+    },
+    "web-nextjs": {
+      "repo_id": "REPO-012",
+      "entrypoints": [
+        "Dockerfile",
+        "src/types/api/index.ts",
+        "src/types/api-routes/index.ts"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "@emotion/react@^11.13.3",
+        "@fortawesome/react-fontawesome@^0.2.0",
+        "@next/bundle-analyzer@^14.1.0",
+        "@next/font@^13.4.19",
+        "@playwright/test@1.56.1",
+        "@testing-library/react@^16.3.3",
+        "@types/react@^19.2.18",
+        "@types/react-dom@^19.2.4",
+        "@types/react-google-recaptcha@^2.1.5",
+        "@types/react-modal@^3.16.0",
+        "@types/three@^0.185.0",
+        "@vitejs/plugin-react@4.7.0",
+        "embla-carousel-react@^8.6.0",
+        "eslint-config-next@^16.3.8",
+        "lottie-react@^2.4.0",
+        "maplibre-gl@6.4.1"
+      ],
+      "top_level_directories": [
+        ".github/",
+        ".vscode/",
+        "docs/",
+        "public/",
+        "scripts/",
+        "src/",
+        "test-results/",
+        "tests/"
+      ]
+    },
+    "app-reactjs": {
+      "repo_id": "REPO-013",
+      "entrypoints": [
+        "src/components/GenericList/configs/index.js",
+        "src/pages/Feature/Tabs/index.js"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "@react-three/drei@^10.0.0",
+        "@react-three/fiber@^9.7.0",
+        "@sentry/react@^8.55.2",
+        "@types/react@^19.0.0",
+        "@types/react-dom@^19.0.0",
+        "@vitejs/plugin-react@^4.0.0",
+        "eslint-plugin-react@^7.37.5",
+        "i18next@^27.2.10",
+        "lottie-react@^2.4.0",
+        "maplibre-gl@^6.9.0",
+        "react@^19.0.0",
+        "react-confetti-explosion@^3.0.3",
+        "react-date-object@^2.1.9",
+        "react-dom@^19.0.0",
+        "react-easy-crop@^6.2.3",
+        "react-hot-toast@^2.4.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        ".vs/",
+        "public/",
+        "src/"
+      ]
+    },
+    "sso-web": {
+      "repo_id": "REPO-014",
+      "entrypoints": [
+        "Dockerfile"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "@playwright/test@1.63.0",
+        "@types/react@^19.0.0",
+        "@types/react-dom@^19.0.0",
+        "next@16.4.6",
+        "react@19.3.0",
+        "react-dom@19.3.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "public/",
+        "src/",
+        "tests/"
+      ]
+    },
+    "shop-3d-web": {
+      "repo_id": "REPO-015",
+      "entrypoints": [
+        "Dockerfile"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "@playwright/test@^1.62.0",
+        "@sentry/nextjs@^10.72.0",
+        "@types/react@^19",
+        "@types/react-dom@^19",
+        "@types/three@^0.185.1",
+        "eslint-config-next@16.3.8",
+        "next@16.3.8",
+        "react@19.2.4",
+        "react-dom@19.2.4",
+        "three@^0.185.1"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "app/",
+        "components/",
+        "e2e/",
+        "lib/",
+        "public/"
+      ]
+    },
+    "faqhub-web": {
+      "repo_id": "REPO-016",
+      "entrypoints": [
+        "Dockerfile",
+        "src/components/layout/index.ts"
+      ],
+      "contracts_and_schemas": [
+        "src/lib/schema.ts"
+      ],
+      "sdk_and_runtime_bindings": [
+        "@ckeditor/ckeditor5-react@^12.0.0",
+        "@sentry/nextjs@^10.71.0",
+        "@types/react@^19",
+        "@types/react-dom@^19",
+        "eslint-config-next@15.5.27",
+        "lucide-react@^0.468.0",
+        "next@15.5.27",
+        "react@19.1.0",
+        "react-dom@19.1.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "logs/",
+        "public/",
+        "src/"
+      ]
+    },
+    "map-web": {
+      "repo_id": "REPO-017",
+      "entrypoints": [
+        "Dockerfile"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "maplibre-gl@^6.16.0",
+        "three@^0.186.1"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "public/",
+        "src/"
+      ]
+    },
+    "ui-ux": {
+      "repo_id": "REPO-018",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "00-design-system/",
+        "01-external-index/",
+        "02-internal-index/",
+        "03-3d-environments/",
+        "04-community-concepts/",
+        "05-contributors/"
+      ]
+    },
+    "core-microservices": {
+      "repo_id": "REPO-019",
+      "entrypoints": [
+        "go.work",
+        "scripts/docker/migrate/Dockerfile",
+        "scripts/docker/openapi/Dockerfile",
+        "scripts/gen-openapi/main.go",
+        "services/auth-service/Dockerfile",
+        "services/auth-service/cmd/server/main.go",
+        "services/buildings-service/Dockerfile",
+        "services/buildings-service/cmd/server/main.go",
+        "services/calendar-service/Dockerfile",
+        "services/calendar-service/cmd/server/main.go",
+        "services/commercial-service/Dockerfile",
+        "services/commercial-service/cmd/server/main.go",
+        "services/dynasty-service/Dockerfile",
+        "services/dynasty-service/cmd/server/main.go",
+        "services/features-service/Dockerfile",
+        "services/features-service/cmd/calculate-profits/main.go"
+      ],
+      "contracts_and_schemas": [
+        "openapi/openapi.yaml",
+        "scripts/schema.sql",
+        "shared/pkg/db/schema_guard.go",
+        "shared/proto/auth.proto",
+        "shared/proto/calendar.proto",
+        "shared/proto/commercial.proto",
+        "shared/proto/commercial_rates.proto",
+        "shared/proto/common.proto",
+        "shared/proto/dynasty.proto",
+        "shared/proto/features.proto",
+        "shared/proto/financial.proto",
+        "shared/proto/levels.proto",
+        "shared/proto/notifications.proto",
+        "shared/proto/social.proto",
+        "shared/proto/storage.proto",
+        "shared/proto/support.proto",
+        "shared/proto/training.proto",
+        "tests/database/schema_guard_test.go"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        ".gopls/",
+        "docs/",
+        "k8s/",
+        "kong/",
+        "monitoring/",
+        "openapi/",
+        "scripts/",
+        "services/",
+        "shared/",
+        "tests/",
+        "tools/"
+      ]
+    },
+    "sso-core": {
+      "repo_id": "REPO-020",
+      "entrypoints": [
+        "Dockerfile",
+        "cmd/api/main.go",
+        "cmd/import/main.go",
+        "cmd/manage/main.go",
+        "cmd/migrate/main.go",
+        "cmd/seed-local/main.go",
+        "cmd/testdb/main.go",
+        "cmd/worker/main.go"
+      ],
+      "contracts_and_schemas": [
+        "internal/infrastructure/mysql/schema.sql",
+        "internal/infrastructure/mysql/migrations/001_schema.sql",
+        "internal/infrastructure/sqlite/schema.sql",
+        "internal/transport/httpapi/openapi_operations.json"
+      ],
+      "sdk_and_runtime_bindings": [
+        "go-module:github.com/iranpsc/SSO-Paradise-Supply-Chain-Go"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "cmd/",
+        "deploy/",
+        "docs/",
+        "internal/",
+        "scripts/"
+      ]
+    },
+    "admin-panel": {
+      "repo_id": "REPO-021",
+      "entrypoints": [
+        "artisan",
+        "composer.json",
+        "docker/php/Dockerfile",
+        "resources/js/components/ui/index.js",
+        "resources/js/router/index.js"
+      ],
+      "contracts_and_schemas": [
+        "docs/content-webhooks.openapi.json",
+        "tests/Concerns/CreatesAccessManagementApiSchema.php",
+        "tests/Concerns/CreatesAuthApiSchema.php",
+        "tests/Concerns/CreatesBankAccountApiSchema.php",
+        "tests/Concerns/CreatesBulkMessageSchema.php",
+        "tests/Concerns/CreatesCalendarApiSchema.php",
+        "tests/Concerns/CreatesChallengeQuestionsApiSchema.php",
+        "tests/Concerns/CreatesCitizensApiSchema.php",
+        "tests/Concerns/CreatesDashboardSchema.php",
+        "tests/Concerns/CreatesDepositApiSchema.php",
+        "tests/Concerns/CreatesDynastyApiSchema.php",
+        "tests/Concerns/CreatesFeatureLimitsApiSchema.php",
+        "tests/Concerns/CreatesFeaturePricingLimitsApiSchema.php",
+        "tests/Concerns/CreatesIsicCodeApiSchema.php",
+        "tests/Concerns/CreatesKycApiSchema.php",
+        "tests/Concerns/CreatesKycVideoTextApiSchema.php",
+        "tests/Concerns/CreatesLandsApiSchema.php",
+        "tests/Concerns/CreatesLandsMarketApiSchema.php"
+      ],
+      "sdk_and_runtime_bindings": [
+        "php:^8.4",
+        "kavenegar/laravel:^1.3",
+        "laravel/framework:^13.0",
+        "laravel/sanctum:^4.3",
+        "laravel/tinker:^3.0",
+        "laravel/ui:^4.6.3",
+        "pion/laravel-chunk-upload:^1.6",
+        "predis/predis:^2.2",
+        "sadegh19b/laravel-persian-validation:^2.0",
+        "sentry/sentry-laravel:^4.27",
+        "spatie/laravel-activitylog:^4.12",
+        "spatie/laravel-permission:^6.25"
+      ],
+      "top_level_directories": [
+        ".codex/",
+        ".github/",
+        "app/",
+        "bootstrap/",
+        "config/",
+        "database/",
+        "docker/",
+        "docs/",
+        "lang/",
+        "postman/",
+        "public/",
+        "resources/",
+        "routes/",
+        "scripts/",
+        "storage/",
+        "tests/"
+      ]
+    },
+    "shop-3d-api": {
+      "repo_id": "REPO-022",
+      "entrypoints": [
+        "artisan",
+        "composer.json",
+        "Dockerfile"
+      ],
+      "contracts_and_schemas": [
+        "openapi.yaml"
+      ],
+      "sdk_and_runtime_bindings": [
+        "php:^8.3",
+        "laravel/framework:^13.0",
+        "laravel/sanctum:^4.0",
+        "laravel/tinker:^3.0",
+        "pion/laravel-chunk-upload:^1.6",
+        "predis/predis:^3.7.1",
+        "sadegh19b/laravel-persian-validation:^2.0",
+        "sentry/sentry-laravel:^4.27",
+        "spatie/laravel-permission:^6.25",
+        "spatie/laravel-sitemap:^8.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "app/",
+        "bootstrap/",
+        "config/",
+        "database/",
+        "docker/",
+        "lang/",
+        "public/",
+        "resources/",
+        "routes/",
+        "storage/",
+        "tests/"
+      ]
+    },
+    "faqhub-api": {
+      "repo_id": "REPO-023",
+      "entrypoints": [
+        "artisan",
+        "composer.json",
+        "Dockerfile"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "php:^8.4",
+        "laravel/framework:^13.0",
+        "laravel/reverb:^1.10",
+        "laravel/sanctum:^4.3",
+        "laravel/tinker:^3.0",
+        "sadegh19b/laravel-persian-validation:^2.1",
+        "sentry/sentry-laravel:^4.0",
+        "spatie/laravel-activitylog:^5.0",
+        "spatie/laravel-sitemap:^8.2"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "app/",
+        "bootstrap/",
+        "config/",
+        "database/",
+        "docker/",
+        "lang/",
+        "public/",
+        "resources/",
+        "routes/",
+        "storage/",
+        "tests/"
+      ]
+    },
+    "i18n-engine": {
+      "repo_id": "REPO-024",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "flags/",
+        "lang/",
+        "registry/",
+        "scripts/",
+        "tests/"
+      ]
+    },
+    "security-http3-api": {
+      "repo_id": "REPO-025",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        ".metarang/",
+        "configs/",
+        "docs/",
+        "policies/",
+        "scripts/",
+        "tests/"
+      ]
+    },
+    "map-api": {
+      "repo_id": "REPO-026",
+      "entrypoints": [
+        "Dockerfile",
+        "index.js"
+      ],
+      "contracts_and_schemas": [
+        "schema.sql"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/"
+      ]
+    },
+    "geo-maps": {
+      "repo_id": "REPO-027",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "airport/",
+        "aryana-tower/",
+        "Earh/",
+        "middle-tower/",
+        "park/",
+        "tejari/",
+        "zero-tower/"
+      ]
+    },
+    "world-3d-client": {
+      "repo_id": "REPO-028",
+      "entrypoints": [
+        "Assets/Mirror/Hosting/Edgegap/Editor/Dockerfile"
+      ],
+      "contracts_and_schemas": [
+        "Assets/AddressableAssetsData/AssetGroups/Schemas.meta",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/ardebugmenu_BundledAssetGroupSchema.asset",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/ardebugmenu_BundledAssetGroupSchema.asset.meta",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/ardebugmenu_ContentUpdateGroupSchema.asset",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/ardebugmenu_ContentUpdateGroupSchema.asset.meta",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Default Local Group_BundledAssetGroupSchema.asset",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Default Local Group_BundledAssetGroupSchema.asset.meta",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Default Local Group_ContentUpdateGroupSchema.asset",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Default Local Group_ContentUpdateGroupSchema.asset.meta",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Remote Content_BundledAssetGroupSchema.asset",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Remote Content_BundledAssetGroupSchema.asset.meta",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Remote Content_ContentUpdateGroupSchema.asset",
+        "Assets/AddressableAssetsData/AssetGroups/Schemas/Remote Content_ContentUpdateGroupSchema.asset.meta"
+      ],
+      "sdk_and_runtime_bindings": [
+        "unity:com.nosuchstudio.rtltmpro",
+        "unity:com.unity.2d.sprite",
+        "unity:com.unity.addressables",
+        "unity:com.unity.cinemachine",
+        "unity:com.unity.collab-proxy",
+        "unity:com.unity.device-simulator.devices",
+        "unity:com.unity.feature.development",
+        "unity:com.unity.ide.rider",
+        "unity:com.unity.inputsystem",
+        "unity:com.unity.learn.iet-framework"
+      ],
+      "top_level_directories": [
+        ".github/",
+        ".utmp/",
+        "Assets/",
+        "Packages/",
+        "ProjectSettings/"
+      ]
+    },
+    "world-3d-server": {
+      "repo_id": "REPO-029",
+      "entrypoints": [
+        "server/src/index.js",
+        "server/src/gameServerControl/index.js",
+        "server/src/realTime/index.js",
+        "server/src/realTime/core/index.js",
+        "server/src/realTime/modules/game/index.js",
+        "server/src/realTime/router/index.js",
+        "server/src/realTime/transport/index.js",
+        "server/src/transport/grpc/server.js",
+        "server/src/voice/index.js",
+        "server/src/voice/adapters/index.js",
+        "server/src/voice/bootstrap/index.js",
+        "server/src/voice/dedicated/index.js",
+        "server/src/voice/session/index.js",
+        "server/src/voice/transport/index.js"
+      ],
+      "contracts_and_schemas": [
+        "server/protos/health.proto",
+        "server/protos/auth/auth.proto",
+        "server/protos/common/common.proto",
+        "server/protos/common/user.proto",
+        "server/protos/realtime/realtime.proto",
+        "server/protos/realtime/realtime_stream.proto",
+        "server/src/voice/npc/voiceNpcPublisher.proto"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "deploy/",
+        "docs/",
+        "infrastructure/",
+        "server/",
+        "tests/"
+      ]
+    },
+    "assets-3d-models": {
+      "repo_id": "REPO-030",
+      "entrypoints": [],
+      "contracts_and_schemas": [
+        "schemas/derivative-config.schema.json"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "01-investors-assets/",
+        "02-companies-holdings/",
+        "03-citizen-creations/",
+        "04-metarang-core-assets/",
+        "05-forked-developments/",
+        "catalog/",
+        "schemas/",
+        "scripts/",
+        "tools/"
+      ]
+    },
+    "token-psc": {
+      "repo_id": "REPO-031",
+      "entrypoints": [
+        "foundry.toml"
+      ],
+      "contracts_and_schemas": [
+        "src/MerkleAirdrop.sol",
+        "src/ParadiseSupplyChain.sol",
+        "src/PSCTreasury.sol",
+        "src/SupplyChainModule.sol",
+        "src/testPSC.t.sol"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "lib/",
+        "src/"
+      ]
+    },
+    "token-psd": {
+      "repo_id": "REPO-032",
+      "entrypoints": [],
+      "contracts_and_schemas": [
+        "PSD.sol"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "tests/"
+      ]
+    },
+    "contracts-citizen-levels": {
+      "repo_id": "REPO-033",
+      "entrypoints": [
+        "hardhat/hardhat.config.js"
+      ],
+      "contracts_and_schemas": [
+        "BatchUserStorage.sol",
+        "HadETasarEngine.sol",
+        "LevelAssets1155.sol",
+        "LevelKeyNFT.sol",
+        "LevelRewardNFT.sol",
+        "MerkleWhitelist.sol",
+        "mocksMockCitizenshipLevelProvider.sol",
+        "ProductionLevelSystem.sol",
+        "testPSCSystem.t.sol",
+        "ThirteenLevelAccess.sol",
+        "ThirteenLevelAccessKey_Deployable.sol",
+        "UserStorage.sol",
+        "WhitelistWithLevelsAdvanced.sol",
+        "WhitelistWithLevelsP.sol",
+        "interfaces/IHadETasarPlugins.sol",
+        "mocks/ILevelRewardNFT.sol",
+        "mocks/MockERC20.sol",
+        "mocks/MockHadETasarPlugins.sol"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "hardhat/",
+        "interfaces/",
+        "mocks/",
+        "scripts/",
+        "test/",
+        "tests/",
+        "tokens/"
+      ]
+    },
+    "contracts-sovereign-assets": {
+      "repo_id": "REPO-034",
+      "entrypoints": [
+        "The Aryana Island/foundry.toml",
+        "The Aryana Island/lib/forge-std/foundry.toml",
+        "The Aryana Island/lib/openzeppelin-contracts/foundry.toml",
+        "The Aryana Island/lib/openzeppelin-contracts/hardhat.config.js",
+        "The Aryana Island/lib/openzeppelin-contracts/lib/forge-std/foundry.toml",
+        "The Aryana Island/lib/openzeppelin-contracts/scripts/solhint-custom/index.js",
+        "The Earth NFT/foundry.toml",
+        "The Middle Tower/foundry.toml",
+        "The Middle Tower/lib/forge-std/foundry.toml",
+        "The Middle Tower/lib/openzeppelin-contracts/foundry.toml",
+        "The Middle Tower/lib/openzeppelin-contracts/hardhat.config.js",
+        "The Middle Tower/lib/openzeppelin-contracts/lib/forge-std/foundry.toml",
+        "The Middle Tower/lib/openzeppelin-contracts/scripts/solhint-custom/index.js"
+      ],
+      "contracts_and_schemas": [
+        "Ariyana F1/AriyanaF1.sol",
+        "Ariyana F1-U1/Ariyana-floor1-u1.sol",
+        "Ariyana tower/AriyanaTower.sol",
+        "greate tunb/great Tunb.sol",
+        "The Aryana Island/lib/forge-std/src/Base.sol",
+        "The Aryana Island/lib/forge-std/src/Config.sol",
+        "The Aryana Island/lib/forge-std/src/console.sol",
+        "The Aryana Island/lib/forge-std/src/console2.sol",
+        "The Aryana Island/lib/forge-std/src/LibVariable.sol",
+        "The Aryana Island/lib/forge-std/src/safeconsole.sol",
+        "The Aryana Island/lib/forge-std/src/Script.sol",
+        "The Aryana Island/lib/forge-std/src/StdAssertions.sol",
+        "The Aryana Island/lib/forge-std/src/StdChains.sol",
+        "The Aryana Island/lib/forge-std/src/StdCheats.sol",
+        "The Aryana Island/lib/forge-std/src/StdConfig.sol",
+        "The Aryana Island/lib/forge-std/src/StdConstants.sol",
+        "The Aryana Island/lib/forge-std/src/StdError.sol",
+        "The Aryana Island/lib/forge-std/src/StdInvariant.sol"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "Ariyana F1/",
+        "Ariyana F1-U1/",
+        "Ariyana tower/",
+        "docs/",
+        "greate tunb/",
+        "tests/",
+        "The Aryana Island/",
+        "the Earth/",
+        "The Earth NFT/",
+        "The Middle Tower/"
+      ]
+    },
+    "defi-uniswap-liquidity": {
+      "repo_id": "REPO-035",
+      "entrypoints": [],
+      "contracts_and_schemas": [
+        "mocks/MockPSC.sol"
+      ],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "mocks/",
+        "scripts/",
+        "test/",
+        "tests/"
+      ]
+    },
+    "blockchain-abi": {
+      "repo_id": "REPO-036",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "scripts/",
+        "tests/"
+      ]
+    },
+    "dao-governance": {
+      "repo_id": "REPO-037",
+      "entrypoints": [
+        "wrangler.toml",
+        "workers/index.ts"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [
+        "wrangler@^3.109.0"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "workers/"
+      ]
+    },
+    "ai-mcp-server": {
+      "repo_id": "REPO-038",
+      "entrypoints": [
+        "wrangler.toml",
+        "src/index.ts",
+        "src/prompts/index.ts",
+        "src/resources/index.ts",
+        "src/tools/index.ts"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "scripts/",
+        "src/",
+        "tests/"
+      ]
+    },
+    "ai-npc-engine": {
+      "repo_id": "REPO-039",
+      "entrypoints": [
+        "Dockerfile"
+      ],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "AgentAPI/",
+        "deploy/",
+        "docker/",
+        "docs/",
+        "LLM/",
+        "MetaRangNPC/",
+        "pipeline_core/",
+        "realtime_agent/",
+        "requirements/",
+        "scripts/",
+        "services/",
+        "staticfiles/",
+        "STT/",
+        "tests/",
+        "TTS/",
+        "VC/"
+      ]
+    },
+    "audit-engine": {
+      "repo_id": "REPO-040",
+      "entrypoints": [],
+      "contracts_and_schemas": [],
+      "sdk_and_runtime_bindings": [],
+      "top_level_directories": [
+        ".github/",
+        "audits/",
+        "badges/",
+        "docs/",
+        "engine/",
+        "perf_k6/",
+        "registry/",
+        "tests/"
+      ]
+    },
+    "multiverse-foundation": {
+      "repo_id": "REPO-041",
+      "entrypoints": [
+        "src/mflc/cli.py",
+        "scripts/sync_mfl_branches.py"
+      ],
+      "contracts_and_schemas": [
+        "schema/mfl-manifest.schema.json",
+        "schema/mfl-device-capability.schema.json"
+      ],
+      "sdk_and_runtime_bindings": [
+        "tier1-mcu-c99",
+        "tier2-gateway-edge",
+        "tier3-web-wasm-ts",
+        "tier4-spatial-unity-mcp"
+      ],
+      "top_level_directories": [
+        ".github/",
+        "docs/",
+        "examples/",
+        "schema/",
+        "scripts/",
+        "src/",
+        "tests/"
+      ]
+    }
+  }
+}
