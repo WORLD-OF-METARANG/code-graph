@@ -26,5 +26,6 @@ describe("SEC-CG-02: Workflow Security & Syntax Invariants", () => {
     expect(content).toMatch(/^permissions:\s*\n\s+contents:\s*read/m);
     expect(content).not.toMatch(/^\s*if:.*secrets\./m);
     expect(content).toContain('if [ -z "${CF_API_TOKEN:-}" ]');
+    expect(content).toContain('grep -q "REPLACE_WITH_" wrangler.toml');
   });
 });
