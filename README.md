@@ -9,16 +9,16 @@
   <meta itemprop="inLanguage" content="en-US" />
 </div>
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **Architectural Role (`ai-mcp-graph` · `REPO-009`):** Polyrepo AST symbol indexer, cross-repository blast-radius engine, `task-hub` 3D architecture graph exporter (`ArchitectureGraphV2`), and private Cloudflare D1/FTS5 edge RPC gateway (`CodeGraphRPC`) for the 40-repository **WORLD-OF-METARANG** ecosystem.
+> **Architectural Role (`ai-mcp-graph` · `REPO-009`):** Polyrepo AST symbol indexer, cross-repository blast-radius engine, `task-hub` 3D architecture graph exporter (`ArchitectureGraphV2`), and private Cloudflare D1/FTS5 edge RPC gateway (`CodeGraphRPC`) for the active **WORLD-OF-METARANG** (currently 41, governed dynamically via `task-hub/schema/repo-registry.json`) ecosystem.
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-Official serverless **Polyrepo Codebase Knowledge Graph, Ephemeral PR Blast-Radius Engine & Edge RPC Service** (`metarang-code-graph`) for the 40-repository **WORLD-OF-METARANG** open-source metaverse (`GNU AGPL-3.0-only`), architected for autonomous AI agents, pre-merge refactor safety, and `100M+` concurrent ecosystem scale on Cloudflare Workers Free Tier + GitHub Actions.
+Official serverless **Polyrepo Codebase Knowledge Graph, Ephemeral PR Blast-Radius Engine & Edge RPC Service** (`metarang-code-graph`) for the active **WORLD-OF-METARANG** (currently 41, governed dynamically via `task-hub/schema/repo-registry.json`) open-source metaverse (`GNU AGPL-3.0-only`), architected for autonomous AI agents, pre-merge refactor safety, and `100M+` concurrent ecosystem scale on Cloudflare Workers Free Tier + GitHub Actions.
 
 ---
 
@@ -54,7 +54,7 @@ Official serverless **Polyrepo Codebase Knowledge Graph, Ephemeral PR Blast-Radi
 ```mermaid
 flowchart LR
   subgraph SRC["Polyrepo Sources"]
-    REPOS["40 Public Repos\n(Go · TS · Proto · Sol)"]
+    REPOS["41 Active Public Repos\n(Go · TS · Proto · Sol)"]
     TOPO["repo-topology\n(repos.json · edges.json)"]
     DNA["metarang.dna.json\n(atomic_lock_peers)"]
   end
@@ -290,7 +290,7 @@ npx wrangler d1 migrations apply metarang-code-graph-db --local && npm run dev
 | `SEC-CG-06` | **HIGH** | `indexer/` (12 files) & `incremental-index.yml:38-41,52` | 12 inline Go `gosec` `G304` suppression annotations violate `ci-actions` Zero-Override policy; `TARGET_REPO` interpolated unvalidated into `gh api`; references missing `indexer/go.sum`. |
 | `PERF-CG-01` | **HIGH** | `gateway/migrations/0001_initial_graph.sql:64-87` | `symbols_fts` marks `symbol_id UNINDEXED`, causing full FTS5 table scans on `trg_symbols_ad`/`au`; missing indexes on `symbols(qualified_name)`, `symbols(file_id)`, `files(path)`. |
 | `PERF-CG-02` | **MEDIUM** | `pr_blast_radius.go:74-96` & `main.go:111-113` | `pr-overlay` scans only local repo (`0` cross-repo edges), linearly scans `baseEdges` per hop without upper `maxHops` cap; CI sync workflows do not persist to D1. |
-| `DEBT-CG-01` | **MEDIUM** | `gateway/package.json:13-14` & `gateway/tests/` | Unused `@modelcontextprotocol/sdk` and `zod`; `0%` test coverage on `index.ts`, `rateLimiter.ts`, `telemetry.ts`, `sliceSymbolRow`, 4/6 `d1Queries.ts` functions, and `main.go`; 39-repo cap drops `REPO-040`. |
+| `DEBT-CG-01` | **MEDIUM** | `gateway/package.json:13-14` & `gateway/tests/` | Unused `@modelcontextprotocol/sdk` and `zod`; `0%` test coverage on `index.ts`, `rateLimiter.ts`, `telemetry.ts`, `sliceSymbolRow`, 4/6 `d1Queries.ts` functions, and `main.go`; Resolved: dynamic cap covers all active repositories (currently 41). |
 
 ---
 
@@ -305,7 +305,7 @@ Direct commits to `main` are forbidden. Every change follows the **`WORLD-OF-MET
 | `MR-CG-01` | **P0** | Align `CodeGraphRPC` & Lock `/internal/alert-test` | Unify Worker name (`metarang-code-graph`), RPC signatures, `{ subject, tier }` `zod` validation; lock down `/internal/alert-test` & `invalidateRepoCache`; use `Number.isFinite`. |
 | `MR-CG-02` | **P0** | Replace KV Limiter & Harden FTS5/CTEs | Move to `[[ratelimits]]` / Durable Object; quote FTS5 tokens; escape `LIKE`; add CTE cycle guards; cap & sanitize `SlicedSymbol`. |
 | `MR-CG-03` | **P1** | Fix 5 CI Workflows & Remove 12 `G304` Annotations | Fix `${{ secrets.GEMINI_API_KEY }}`, `ai-spec-gate.needs`, `deploy-worker.yml:27`, `TARGET_REPO` validation, `$GH_BASE_REF` quoting, and root-containment checks. |
-| `MR-CG-04` | **P1** | Harden Go Scanner, External-Content FTS5 & D1 Sync | Reject symlinks, pre-read `os.Stat` caps, $O(N)$ line indexing, rune-safe UTF-8 slicing, migration `0003`, 40+ repo cap, real D1 batch SQL ingestion. |
+| `MR-CG-04` | **P1** | Harden Go Scanner, External-Content FTS5 & D1 Sync | Reject symlinks, pre-read `os.Stat` caps, $O(N)$ line indexing, rune-safe UTF-8 slicing, migration `0003`, dynamic active-repo cap (41+), real D1 batch SQL ingestion. |
 | `MR-CG-05` | **P2** | Real SQLite/Miniflare Gateway & Indexer Tests | Cover all `CodeGraphRPC` methods, FTS5 edge queries, cyclic CTEs, `sliceSymbolRow`, rate-limiter faults, and CLI/scanner negative cases. |
 
 ### Synchronized 5 Governance Vaults (`AUDIT-v2026.12.19-R3`)

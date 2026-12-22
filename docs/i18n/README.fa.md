@@ -8,16 +8,16 @@
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="fa-IR" />
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **زبان‌های رسمی (۷/۷):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **نقش معماری (`ai-mcp-graph` · `REPO-009`):** نمایه‌ساز چندمخزنی نمادهای AST، موتور محاسبه شعاع انفجار بین‌مخزنی، خروجی‌گیر گراف سه‌بعدی معماری `task-hub` (`ArchitectureGraphV2`) و دروازه خصوصی RPC لبه بر پایه Cloudflare D1/FTS5 (`CodeGraphRPC`) برای زیست‌بوم ۴۰ مخزنی **متاورس رنگ (متارنگ)** (`WORLD-OF-METARANG`).
+> **نقش معماری (`ai-mcp-graph` · `REPO-009`):** نمایه‌ساز چندمخزنی نمادهای AST، موتور محاسبه شعاع انفجار بین‌مخزنی، خروجی‌گیر گراف سه‌بعدی معماری `task-hub` (`ArchitectureGraphV2`) و دروازه خصوصی RPC لبه بر پایه Cloudflare D1/FTS5 (`CodeGraphRPC`) برای زیست‌بوم مخازن فعال (۴۱ مخزن با مدیریت پویا)ی **متاورس رنگ (متارنگ)** (`WORLD-OF-METARANG`).
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-سرویس رسمی و بدون سرور **گراف دانش کدبیس چندمخزنی، موتور محاسبه شعاع انفجار موقت PR و دروازه RPC لبه** (`metarang-code-graph`) برای اکوسیستم متن‌باز **متاورس رنگ (متارنگ)** با ۴۰ مخزن (`GNU AGPL-3.0-only`)، مهندسی‌شده برای عامل‌های خودمختار هوش مصنوعی، ایمنی بازآرایی پیش از ادغام و مقیاس **بیش از ۱۰۰ میلیون** کاربر هم‌زمان روی Cloudflare Workers Free Tier و GitHub Actions.
+سرویس رسمی و بدون سرور **گراف دانش کدبیس چندمخزنی، موتور محاسبه شعاع انفجار موقت PR و دروازه RPC لبه** (`metarang-code-graph`) برای اکوسیستم متن‌باز **متاورس رنگ (متارنگ)** با مخازن فعال (۴۱ مخزن با مدیریت پویا) (`GNU AGPL-3.0-only`)، مهندسی‌شده برای عامل‌های خودمختار هوش مصنوعی، ایمنی بازآرایی پیش از ادغام و مقیاس **بیش از ۱۰۰ میلیون** کاربر هم‌زمان روی Cloudflare Workers Free Tier و GitHub Actions.
 
 ---
 
@@ -53,7 +53,7 @@
 ```mermaid
 flowchart LR
   subgraph SRC["منابع چندمخزنی"]
-    REPOS["40 مخزن عمومی\n(Go · TS · Proto · Sol)"]
+    REPOS["مخازن فعال (۴۱ مخزن با مدیریت پویا) عمومی\n(Go · TS · Proto · Sol)"]
     TOPO["repo-topology\n(repos.json · edges.json)"]
     DNA["metarang.dna.json\n(atomic_lock_peers)"]
   end
@@ -289,7 +289,7 @@ npx wrangler d1 migrations apply metarang-code-graph-db --local && npm run dev
 | `SEC-CG-06` | **HIGH** | `indexer/` (۱۲ فایل) و `incremental-index.yml:38-41,52` | ۱۲ حاشیه‌نویسی سرکوب ایستا برای قاعده `G304` ابزار `gosec` در `main.go`، `scanner.go`، `taskhub_graph.go` و تست‌ها ناقض سیاست عدم استثنای `ci-actions` است؛ متغیر `TARGET_REPO` بدون اعتبارسنجی در `gh api` تزریق می‌شود و به فایل ناموجود `indexer/go.sum` ارجاع داده شده است. |
 | `PERF-CG-01` | **HIGH** | `gateway/migrations/0001_initial_graph.sql:64-87` | ستون `symbol_id` در `symbols_fts` به‌صورت `UNINDEXED` تعریف شده و باعث اسکن کامل جدول FTS5 در تریگرهای `trg_symbols_ad`/`au` می‌شود؛ ایندکس‌های `symbols(qualified_name)`، `symbols(file_id)` و `files(path)` وجود ندارند. |
 | `PERF-CG-02` | **MEDIUM** | `pr_blast_radius.go:74-96` و `main.go:111-113` | حالت `pr-overlay` فقط مخزن محلی را اسکن می‌کند (`0` یال بین‌مخزنی)، در هر گام پیمایش خطی روی `baseEdges` بدون سقف بالایی `maxHops` انجام می‌دهد و ورک‌فلوهای همگام‌سازی خروجی را در D1 ذخیره نمی‌کنند. |
-| `DEBT-CG-01` | **MEDIUM** | `gateway/package.json:13-14` و `gateway/tests/` | وابستگی‌های استفاده‌نشده `@modelcontextprotocol/sdk` و `zod`؛ پوشش تست `0%` روی `index.ts`، `rateLimiter.ts`، `telemetry.ts`، `sliceSymbolRow`، ۴ مورد از ۶ تابع `d1Queries.ts` و `main.go`؛ سقف ۳۹ مخزن باعث حذف `REPO-040` می‌شود. |
+| `DEBT-CG-01` | **MEDIUM** | `gateway/package.json:13-14` و `gateway/tests/` | وابستگی‌های استفاده‌نشده `@modelcontextprotocol/sdk` و `zod`؛ پوشش تست `0%` روی `index.ts`، `rateLimiter.ts`، `telemetry.ts`، `sliceSymbolRow`، ۴ مورد از ۶ تابع `d1Queries.ts` و `main.go`؛ سقف پویای مخازن فعال (۴۱ مخزن) باعث حذف `REPO-040` می‌شود. |
 
 ---
 
@@ -304,7 +304,7 @@ npx wrangler d1 migrations apply metarang-code-graph-db --local && npm run dev
 | `MR-CG-01` | **P0** | هم‌ترازی قرارداد `CodeGraphRPC` و ایمن‌سازی `/internal/alert-test` | یکپارچه‌سازی نام ورکر (`metarang-code-graph`)، امضاهای RPC و اعتبارسنجی `zod` برای `{ subject, tier }`؛ محدودسازی یا حذف `/internal/alert-test` و `invalidateRepoCache`؛ استفاده از `Number.isFinite`. |
 | `MR-CG-02` | **P0** | جایگزینی محدودکننده KV و مقاوم‌سازی FTS5 و CTEها | مهاجرت به `[[ratelimits]]` یا Durable Object؛ نقل‌قول توکن‌های FTS5؛ اسکپ کردن `LIKE`؛ افزودن محافظ حلقه به هر ۳ CTE بازگشتی؛ محدودسازی و پاک‌سازی `SlicedSymbol`. |
 | `MR-CG-03` | **P1** | اصلاح ۵ ورک‌فلو CI و حذف ۱۲ حاشیه‌نویسی `G304` | اصلاح `${{ secrets.GEMINI_API_KEY }}`، افزودن `security-gate` به `ai-spec-gate.needs`، اصلاح خط ۲۷ `deploy-worker.yml`، اعتبارسنجی `TARGET_REPO`، نقل‌قول `$GH_BASE_REF` و بررسی مهار مسیر ریشه. |
-| `MR-CG-04` | **P1** | مقاوم‌سازی اسکنر Go، FTS5 با محتوای خارجی و اتصال واقعی D1 | رد پیوندهای نمادین، بررسی حجم پیش از خواندن با `os.Stat`، نمایه‌سازی خط $O(N)$، برش امن UTF-8 بر پایه rune، مایگریشن `0003`، افزایش سقف ۳۹ به ۴۰+ و نوشتن SQL دسته‌ای در D1. |
+| `MR-CG-04` | **P1** | مقاوم‌سازی اسکنر Go، FTS5 با محتوای خارجی و اتصال واقعی D1 | رد پیوندهای نمادین، بررسی حجم پیش از خواندن با `os.Stat`، نمایه‌سازی خط $O(N)$، برش امن UTF-8 بر پایه rune، مایگریشن `0003`، افزایش سقف پویای ۴۱+ مخزن و نوشتن SQL دسته‌ای در D1. |
 | `MR-CG-05` | **P2** | آزمون‌های واقعی SQLite/Miniflare برای دروازه و نمایه‌ساز | پوشش تمام متدهای `CodeGraphRPC`، کوئری‌های حساس FTS5، CTEهای حلقوی، `sliceSymbolRow`، خطاهای محدودیت نرخ و آزمون‌های منفی CLI/اسکنر. |
 
 ### ۵ خزانه حاکمیتی همگام‌سازی‌شده (`AUDIT-v2026.12.19-R3`)

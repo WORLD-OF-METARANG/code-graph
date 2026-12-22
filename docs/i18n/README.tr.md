@@ -8,16 +8,16 @@
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="tr-TR" />
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Resmi Diller (7/7):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **Mimari Rol (`ai-mcp-graph` · `REPO-009`):** 40 depoluk **Metarang Açık Kaynak Metaverse** (`WORLD-OF-METARANG`) ekosistemi için çoklu depo AST sembol indeksleyici, depolar arası etki yarıçapı (Blast Radius) motoru, `task-hub` 3B mimari graf dışa aktarıcısı (`ArchitectureGraphV2`) ve özel Cloudflare D1/FTS5 uç RPC ağ geçidi (`CodeGraphRPC`).
+> **Mimari Rol (`ai-mcp-graph` · `REPO-009`):** aktif (41 depoluk) **Metarang Açık Kaynak Metaverse** (`WORLD-OF-METARANG`) ekosistemi için çoklu depo AST sembol indeksleyici, depolar arası etki yarıçapı (Blast Radius) motoru, `task-hub` 3B mimari graf dışa aktarıcısı (`ArchitectureGraphV2`) ve özel Cloudflare D1/FTS5 uç RPC ağ geçidi (`CodeGraphRPC`).
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-40 depoluk **Metarang Açık Kaynak Metaverse** (`GNU AGPL-3.0-only`) ekosistemi için resmi sunucusuz **Çoklu Depo Kod Tabanı Bilgi Grafı, Geçici PR Etki Yarıçapı Motoru ve Uç RPC Servisi** (`metarang-code-graph`); otonom yapay zekâ ajanları, birleştirme öncesi yeniden düzenleme güvenliği ve Cloudflare Workers Free Tier + GitHub Actions üzerinde **`100M+`** eşzamanlı kullanıcı ölçeği için tasarlanmıştır.
+aktif (41 depoluk) **Metarang Açık Kaynak Metaverse** (`GNU AGPL-3.0-only`) ekosistemi için resmi sunucusuz **Çoklu Depo Kod Tabanı Bilgi Grafı, Geçici PR Etki Yarıçapı Motoru ve Uç RPC Servisi** (`metarang-code-graph`); otonom yapay zekâ ajanları, birleştirme öncesi yeniden düzenleme güvenliği ve Cloudflare Workers Free Tier + GitHub Actions üzerinde **`100M+`** eşzamanlı kullanıcı ölçeği için tasarlanmıştır.
 
 ---
 
@@ -53,7 +53,7 @@
 ```mermaid
 flowchart LR
   subgraph SRC["Çoklu Depo Kaynakları"]
-    REPOS["40 Açık Depo\n(Go · TS · Proto · Sol)"]
+    REPOS["41 Aktif Açık Depo\n(Go · TS · Proto · Sol)"]
     TOPO["repo-topology\n(repos.json · edges.json)"]
     DNA["metarang.dna.json\n(atomic_lock_peers)"]
   end
@@ -200,7 +200,7 @@ Dizin yapısı: `indexer/` (Go 1.23 AST tarayıcısı, 4 katmanlı bağlayıcı,
 | `traceCallChain` | `(symbol, depth?, caller?)` | Evet / Hayır | İleri `UNION ALL` CTE; döngü koruması yok (`SEC-CG-03`) |
 | `findSymbolReferences` | `(symbol, caller?)` | Evet / Hayır | Gelen referans birleştirme (`LIMIT 40`) |
 | `searchSymbols` | `(query, repo?, caller?)` | Evet / Hayır | FTS5 BM25 (`LIMIT 25`); tırnaksız `-`/`.`/operatörler (`SEC-CG-03`) |
-| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | Evet / Hayır | `d1Queries.ts:180` sabit `maxNodes=39` nedeniyle 40. depo `audit-engine` (`REPO-040`) kesilir |
+| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | Evet / Hayır | `d1Queries.ts:180` sabit `maxNodes=39` nedeniyle depo `audit-engine` (`REPO-040`) kesilir |
 | `exportArchitectureGraph` | `(format: "json" = "json")` | **Hayır / Hayır** | `ArchitectureGraphV2` (`2.0.0`) döner; hız sınırsız (`SEC-CG-04`) |
 | `exportTaskHubArchitectureGraph` | `()` | **Hayır / Hayır** | `exportArchitectureGraph("json")` yönlendirmesi |
 | `invalidateRepoCache` | `(repoName: string)` | **Hayır / Değiştirici** | `cg:blast:<repoName>:*` siler; kimlik doğrulamasız (`SEC-CG-04`) |

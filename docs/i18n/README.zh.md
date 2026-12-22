@@ -8,16 +8,16 @@
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="zh-CN" />
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **官方语言 (7/7):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **架构角色 (`ai-mcp-graph` · `REPO-009`)：** 面向 40 仓库 **Metarang 国际开源元宇宙** (`WORLD-OF-METARANG`) 的多仓库 AST 符号索引器、跨仓库影响半径（Blast Radius）引擎、`task-hub` 3D 架构图导出器（`ArchitectureGraphV2`）以及基于 Cloudflare D1/FTS5 的私有边缘 RPC 网关（`CodeGraphRPC`）。
+> **架构角色 (`ai-mcp-graph` · `REPO-009`)：** 面向 活跃仓库（41 个） **Metarang 国际开源元宇宙** (`WORLD-OF-METARANG`) 的多仓库 AST 符号索引器、跨仓库影响半径（Blast Radius）引擎、`task-hub` 3D 架构图导出器（`ArchitectureGraphV2`）以及基于 Cloudflare D1/FTS5 的私有边缘 RPC 网关（`CodeGraphRPC`）。
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-面向 40 仓库 **Metarang 国际开源元宇宙**（`GNU AGPL-3.0-only`）的官方无服务器**多仓库代码库知识图谱、临时 PR 影响半径引擎与边缘 RPC 服务**（`metarang-code-graph`），基于 Cloudflare Workers Free Tier 与 GitHub Actions 构建，服务于自主 AI 工程代理、合并前重构安全护栏及 **`100M+`** 并发用户生态规模。
+面向 活跃仓库（41 个） **Metarang 国际开源元宇宙**（`GNU AGPL-3.0-only`）的官方无服务器**多仓库代码库知识图谱、临时 PR 影响半径引擎与边缘 RPC 服务**（`metarang-code-graph`），基于 Cloudflare Workers Free Tier 与 GitHub Actions 构建，服务于自主 AI 工程代理、合并前重构安全护栏及 **`100M+`** 并发用户生态规模。
 
 ---
 
@@ -53,7 +53,7 @@
 ```mermaid
 flowchart LR
   subgraph SRC["多仓库数据源"]
-    REPOS["40 个开源仓库\n(Go · TS · Proto · Sol)"]
+    REPOS["41 个活跃开源仓库\n(Go · TS · Proto · Sol)"]
     TOPO["repo-topology\n(repos.json · edges.json)"]
     DNA["metarang.dna.json\n(atomic_lock_peers)"]
   end
@@ -200,7 +200,7 @@ sequenceDiagram
 | `traceCallChain` | `(symbol, depth?, caller?)` | 是 / 否 | 正向 `UNION ALL` CTE，缺少环路保护（`SEC-CG-03`） |
 | `findSymbolReferences` | `(symbol, caller?)` | 是 / 否 | 入站引用关联查询（`LIMIT 40`） |
 | `searchSymbols` | `(query, repo?, caller?)` | 是 / 否 | FTS5 BM25（`LIMIT 25`）；`-`/`.`/运算符未加引号（`SEC-CG-03`） |
-| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | 是 / 否 | `d1Queries.ts:180` 硬编码 `maxNodes=39`，截断第 40 个仓库 `audit-engine`（`REPO-040`） |
+| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | 是 / 否 | `d1Queries.ts:180` 硬编码 `maxNodes=39`，截断仓库 `audit-engine`（`REPO-040`） |
 | `exportArchitectureGraph` | `(format: "json" = "json")` | **否 / 否** | 返回 `ArchitectureGraphV2`（`2.0.0`）；无限流（`SEC-CG-04`） |
 | `exportTaskHubArchitectureGraph` | `()` | **否 / 否** | 委托调用 `exportArchitectureGraph("json")` |
 | `invalidateRepoCache` | `(repoName: string)` | **否 / 写操作** | 删除 `cg:blast:<repoName>:*`；无鉴权（`SEC-CG-04`） |
