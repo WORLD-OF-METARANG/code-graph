@@ -8,16 +8,16 @@
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="ru-RU" />
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Официальные языки (7/7):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **Архитектурная роль (`ai-mcp-graph` · `REPO-009`):** Многорепозиторный индексатор AST-символов, движок расчёта радиуса поражения (Blast Radius) между репозиториями, экспортёр 3D-графа архитектуры `task-hub` (`ArchitectureGraphV2`) и приватный пограничный RPC-шлюз на базе Cloudflare D1/FTS5 (`CodeGraphRPC`) для экосистемы из 40 репозиториев **Метавселенная Метаранг** (`WORLD-OF-METARANG`).
+> **Архитектурная роль (`ai-mcp-graph` · `REPO-009`):** Многорепозиторный индексатор AST-символов, движок расчёта радиуса поражения (Blast Radius) между репозиториями, экспортёр 3D-графа архитектуры `task-hub` (`ArchitectureGraphV2`) и приватный пограничный RPC-шлюз на базе Cloudflare D1/FTS5 (`CodeGraphRPC`) для экосистемы из активных репозиториев (41 через `repo-registry.json`) **Метавселенная Метаранг** (`WORLD-OF-METARANG`).
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-Официальный бессерверный **многорепозиторный граф знаний кодовой базы, движок эфемерного анализа радиуса поражения PR и пограничный RPC-сервис** (`metarang-code-graph`) для открытой экосистемы из 40 репозиториев **Метавселенная Метаранг** (`GNU AGPL-3.0-only`), спроектированный для автономных ИИ-агентов, безопасного рефакторинга до слияния и масштаба **`100M+`** одновременных пользователей на базе Cloudflare Workers Free Tier и GitHub Actions.
+Официальный бессерверный **многорепозиторный граф знаний кодовой базы, движок эфемерного анализа радиуса поражения PR и пограничный RPC-сервис** (`metarang-code-graph`) для открытой экосистемы из активных репозиториев (41 через `repo-registry.json`) **Метавселенная Метаранг** (`GNU AGPL-3.0-only`), спроектированный для автономных ИИ-агентов, безопасного рефакторинга до слияния и масштаба **`100M+`** одновременных пользователей на базе Cloudflare Workers Free Tier и GitHub Actions.
 
 ---
 
@@ -43,7 +43,7 @@
 
 ## 2. Кросс-репозиторная архитектура и топология выполнения
 
-`code-graph` разделяет тяжёлый разбор 40 репозиториев и пограничное обслуживание запросов на две независимые плоскости без сохранения состояния:
+`code-graph` разделяет тяжёлый разбор активных репозиториев (41 через `repo-registry.json`) и пограничное обслуживание запросов на две независимые плоскости без сохранения состояния:
 
 1. **Эфемерная плоскость индексации Go 1.23 (`indexer/`):** Ноль внешних зависимостей Go. Параллельно сканирует `.go` (`go/parser` + `go/ast`), `.ts`/`.tsx`, `.proto` и `.sol`, вычисляет детерминированные SHA-256 идентификаторы символов (`sym_<16-hex>`), связывает межрепозиторные контракты по 4 уровням приоритета (gRPC/Proto, Solidity/ABI, REST/OpenAPI, экспорты SDK), строит эфемерные PR-наложения в памяти (`ComputeEphemeralOverlayWithPeers`) и экспортирует `ArchitectureGraphV2` (`2.0.0`) из `repo-topology`.
 2. **Приватная пограничная RPC-плоскость (`gateway/`):** Воркер `metarang-code-graph` задаёт `workers_dev = false` (прямой HTTP-доступ возвращает `403`), предоставляя `CodeGraphRPC` (`WorkerEntrypoint`) через Cloudflare Service Bindings для `ai-mcp-server`. Ограниченные рекурсивные CTE в D1 (по умолчанию `2` шага, жёсткий максимум `4`, максимум `40` узлов) и поиск FTS5 BM25 выполняются поверх `CODE_GRAPH_DB` под управлением `contextGovernor.ts`, `CODE_GRAPH_KV` и `BaleRouterRPC`.
@@ -53,7 +53,7 @@
 ```mermaid
 flowchart LR
   subgraph SRC["Источники репозиториев"]
-    REPOS["40 публичных репозиториев\n(Go · TS · Proto · Sol)"]
+    REPOS["41 активный публичный репозиторий\n(Go · TS · Proto · Sol)"]
     TOPO["repo-topology\n(repos.json · edges.json)"]
     DNA["metarang.dna.json\n(atomic_lock_peers)"]
   end
@@ -200,7 +200,7 @@ sequenceDiagram
 | `traceCallChain` | `(symbol, depth?, caller?)` | Да / Нет | Прямой `UNION ALL` CTE без защиты от циклов (`SEC-CG-03`) |
 | `findSymbolReferences` | `(symbol, caller?)` | Да / Нет | Поиск входящих ссылок (`LIMIT 40`) |
 | `searchSymbols` | `(query, repo?, caller?)` | Да / Нет | FTS5 BM25 (`LIMIT 25`); неэкранированные `-`/`.`/операторы (`SEC-CG-03`) |
-| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | Да / Нет | Жёсткий лимит `maxNodes=39` (`d1Queries.ts:180`), усекает 40-й репозиторий `audit-engine` (`REPO-040`) |
+| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | Да / Нет | Жёсткий лимит `maxNodes=39` (`d1Queries.ts:180`), усекает репозиторий `audit-engine` (`REPO-040`) |
 | `exportArchitectureGraph` | `(format: "json" = "json")` | **Нет / Нет** | Возвращает `ArchitectureGraphV2` (`2.0.0`); без ограничения частоты (`SEC-CG-04`) |
 | `exportTaskHubArchitectureGraph` | `()` | **Нет / Нет** | Псевдоним `exportArchitectureGraph("json")` |
 | `invalidateRepoCache` | `(repoName: string)` | **Нет / Изменение** | Удаляет `cg:blast:<repoName>:*`; без аутентификации (`SEC-CG-04`) |

@@ -8,16 +8,16 @@
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="ar-SA" />
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **اللغات الرسمية (7/7):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **الدور المعماري (`ai-mcp-graph` · `REPO-009`):** مفهرس رموز AST متعدد المستودعات، محرك حساب نطاق التأثير (Blast Radius) عبر المستودعات، مصدّر مخطط البنية ثلاثي الأبعاد لـ `task-hub` (`ArchitectureGraphV2`)، وبوابة RPC حافية خاصة على Cloudflare D1/FTS5 (`CodeGraphRPC`) لمنظومة **عالم متارنغ (ميتافيرس الألوان)** المكوّنة من 40 مستودعًا.
+> **الدور المعماري (`ai-mcp-graph` · `REPO-009`):** مفهرس رموز AST متعدد المستودعات، محرك حساب نطاق التأثير (Blast Radius) عبر المستودعات، مصدّر مخطط البنية ثلاثي الأبعاد لـ `task-hub` (`ArchitectureGraphV2`)، وبوابة RPC حافية خاصة على Cloudflare D1/FTS5 (`CodeGraphRPC`) لمنظومة **عالم متارنغ (ميتافيرس الألوان)** المكوّنة من 41 مستودعًا نشطًا.
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-الخدمة الرسمية الخالية من الخوادم لـ **الرسم البياني المعرفي متعدد المستودعات، محرك نطاق تأثير طلبات الدمج المؤقت، وبوابة RPC الحافية** (`metarang-code-graph`) لمنظومة **عالم متارنغ (ميتافيرس الألوان)** مفتوحة المصدر المكوّنة من 40 مستودعًا (`GNU AGPL-3.0-only`)، مصممة لدعم وكلاء الذكاء الاصطناعي المستقلين، وأمان إعادة الهيكلة قبل الدمج، ومقياس **أكثر من 100 مليون** مستخدم متزامن على Cloudflare Workers Free Tier وGitHub Actions.
+الخدمة الرسمية الخالية من الخوادم لـ **الرسم البياني المعرفي متعدد المستودعات، محرك نطاق تأثير طلبات الدمج المؤقت، وبوابة RPC الحافية** (`metarang-code-graph`) لمنظومة **عالم متارنغ (ميتافيرس الألوان)** مفتوحة المصدر المكوّنة من 41 مستودعًا نشطًا (`GNU AGPL-3.0-only`)، مصممة لدعم وكلاء الذكاء الاصطناعي المستقلين، وأمان إعادة الهيكلة قبل الدمج، ومقياس **أكثر من 100 مليون** مستخدم متزامن على Cloudflare Workers Free Tier وGitHub Actions.
 
 ---
 
@@ -53,7 +53,7 @@
 ```mermaid
 flowchart LR
   subgraph SRC["مصادر المستودعات المتعددة"]
-    REPOS["40 مستودعًا عامًا\n(Go · TS · Proto · Sol)"]
+    REPOS["41 مستودعًا نشطًا عامًا\n(Go · TS · Proto · Sol)"]
     TOPO["repo-topology\n(repos.json · edges.json)"]
     DNA["metarang.dna.json\n(atomic_lock_peers)"]
   end

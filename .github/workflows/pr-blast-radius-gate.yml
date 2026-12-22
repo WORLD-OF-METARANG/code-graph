@@ -4,6 +4,10 @@ on:
   pull_request:
     branches: [main, staging]
 
+concurrency:
+  group: pr-blast-radius-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 # Zero D1 or Cloudflare write credentials exposed on Pull Requests
 permissions:
   contents: read

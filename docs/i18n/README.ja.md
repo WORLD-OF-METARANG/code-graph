@@ -8,16 +8,16 @@
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="ja-JP" />
 
-![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
+![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![Org Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **公式言語 (7/7):** [English](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/code-graph/blob/main/docs/i18n/README.ja.md)
 
-> **アーキテクチャ役割 (`ai-mcp-graph` · `REPO-009`):** 40 リポジトリ構成の **Metarang オープンソースメタバース** (`WORLD-OF-METARANG`) を支えるポリレポ AST シンボルインデクサ、リポジトリ横断ブラスト半径（影響範囲）エンジン、`task-hub` 3D アーキテクチャグラフ出力器（`ArchitectureGraphV2`）、およびプライベート Cloudflare D1/FTS5 エッジ RPC ゲートウェイ（`CodeGraphRPC`）。
+> **アーキテクチャ役割 (`ai-mcp-graph` · `REPO-009`):** 全アクティブ・リポジトリ（41）構成の **Metarang オープンソースメタバース** (`WORLD-OF-METARANG`) を支えるポリレポ AST シンボルインデクサ、リポジトリ横断ブラスト半径（影響範囲）エンジン、`task-hub` 3D アーキテクチャグラフ出力器（`ArchitectureGraphV2`）、およびプライベート Cloudflare D1/FTS5 エッジ RPC ゲートウェイ（`CodeGraphRPC`）。
 <!-- METARANG-7LANG-HEADER-END -->
 
 # WORLD-OF-METARANG / `code-graph` (`REPO-009`)
 
-40 リポジトリ構成の **Metarang オープンソースメタバース**（`GNU AGPL-3.0-only`）向け公式サーバーレス**ポリレポコードベース知識グラフ・一時 PR 影響範囲エンジン・エッジ RPC サービス**（`metarang-code-graph`）。Cloudflare Workers Free Tier と GitHub Actions 上で、自律 AI エージェント、マージ前リファクタリング安全ガード、および **`100M+`** 同時利用規模のエコシステム運用を支援します。
+全アクティブ・リポジトリ（41）構成の **Metarang オープンソースメタバース**（`GNU AGPL-3.0-only`）向け公式サーバーレス**ポリレポコードベース知識グラフ・一時 PR 影響範囲エンジン・エッジ RPC サービス**（`metarang-code-graph`）。Cloudflare Workers Free Tier と GitHub Actions 上で、自律 AI エージェント、マージ前リファクタリング安全ガード、および **`100M+`** 同時利用規模のエコシステム運用を支援します。
 
 ---
 
@@ -200,7 +200,7 @@ sequenceDiagram
 | `traceCallChain` | `(symbol, depth?, caller?)` | あり / なし | 順方向 `UNION ALL` CTE；循環ガード欠如（`SEC-CG-03`） |
 | `findSymbolReferences` | `(symbol, caller?)` | あり / なし | 被参照結合検索（`LIMIT 40`） |
 | `searchSymbols` | `(query, repo?, caller?)` | あり / なし | FTS5 BM25（`LIMIT 25`）；`-`/`.`/演算子が未クォート（`SEC-CG-03`） |
-| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | あり / なし | `d1Queries.ts:180` が `maxNodes=39` を固定し 40 番目 `audit-engine`（`REPO-040`）を切り捨て |
+| `getRepoTopologyImpact` | `(repo, maxHops?, caller?)` | あり / なし | `d1Queries.ts:180` が `maxNodes=39` を固定し 41 構成の `audit-engine`（`REPO-040`）を切り捨て |
 | `exportArchitectureGraph` | `(format: "json" = "json")` | **なし / なし** | `ArchitectureGraphV2`（`2.0.0`）を返却；無制限（`SEC-CG-04`） |
 | `exportTaskHubArchitectureGraph` | `()` | **なし / なし** | `exportArchitectureGraph("json")` へ委譲 |
 | `invalidateRepoCache` | `(repoName: string)` | **なし / 更新系** | `cg:blast:<repoName>:*` を削除；未認証（`SEC-CG-04`） |
@@ -304,7 +304,7 @@ npx wrangler d1 migrations apply metarang-code-graph-db --local && npm run dev
 | `MR-CG-01` | **P0** | `CodeGraphRPC` 契約整合と `/internal/alert-test` 保護 | Worker 名（`metarang-code-graph`）、RPC シグネチャ、`{ subject, tier }` の `zod` 検証を統一；`/internal/alert-test` と `invalidateRepoCache` を認証化または削除；`Number.isFinite` 採用。 |
 | `MR-CG-02` | **P0** | KV リミッタ置換と FTS5/CTE 堅牢化 | `[[ratelimits]]` / Durable Object へ移行；FTS5 トークン引用、`LIKE` エスケープ、全 3 CTE への循環ガード追加、`SlicedSymbol` サニタイズと上限設定。 |
 | `MR-CG-03` | **P1** | 全 5 CI ワークフロー修正と 12 件の `G304` 抑制除去 | `${{ secrets.GEMINI_API_KEY }}`、`ai-spec-gate.needs`、`deploy-worker.yml:27`、`TARGET_REPO` 検証、`$GH_BASE_REF` 引用、およびルート包含検証へ置換。 |
-| `MR-CG-04` | **P1** | Go スキャナ堅牢化・外部コンテンツ FTS5・実 D1 同期 | シンボリックリンク拒否、読込前 `os.Stat` 上限、$O(N)$ 行索引、rune 単位 UTF-8 切り詰め、マイグレーション `0003`、40+ リポジトリ上限、D1 バッチ SQL 出力。 |
+| `MR-CG-04` | **P1** | Go スキャナ堅牢化・外部コンテンツ FTS5・実 D1 同期 | シンボリックリンク拒否、読込前 `os.Stat` 上限、$O(N)$ 行索引、rune 単位 UTF-8 切り詰め、マイグレーション `0003`、41+ リポジトリ上限、D1 バッチ SQL 出力。 |
 | `MR-CG-05` | **P2** | 実 SQLite/Miniflare ゲートウェイ＆インデクサテスト整備 | 全 `CodeGraphRPC` メソッド、FTS5 境界クエリ、循環 CTE、`sliceSymbolRow`、レート制限障害、CLI/スキャナ異常系を網羅。 |
 
 ### 同期済み 5 ガバナンス金庫（`AUDIT-v2026.12.19-R3`）
