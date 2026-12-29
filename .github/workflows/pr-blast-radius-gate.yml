@@ -9,9 +9,6 @@ concurrency:
   cancel-in-progress: true
 
 # Zero D1 or Cloudflare write credentials exposed on Pull Requests
-permissions:
-  contents: read
-
 env:
   GH_BASE_REF: ${{ github.base_ref }}
   GH_HEAD_REF: ${{ github.head_ref }}
@@ -19,8 +16,12 @@ env:
   GH_REPO_FULL: ${{ github.repository }}
   GH_COMMIT_SHA: ${{ github.sha }}
 
+permissions: {}
+
 jobs:
   indexer-and-pr-overlay:
+    permissions:
+      contents: read
     name: Go AST Indexer Tests & In-Memory PR Diff-Overlay
     runs-on: ubuntu-latest
     steps:
@@ -46,6 +47,8 @@ jobs:
           ./codegraph-indexer --mode=export --out=architecture-graph.v2.preview.json
 
   gateway-worker-ci:
+    permissions:
+      contents: read
     name: Cloudflare D1 FTS5 CodeGraphRPC Worker Verification
     runs-on: ubuntu-latest
     defaults:

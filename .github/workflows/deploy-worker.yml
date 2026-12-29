@@ -12,11 +12,13 @@ concurrency:
   group: deploy-worker-${{ github.ref }}
   cancel-in-progress: false
 
-permissions:
-  contents: read
+
+permissions: {}
 
 jobs:
   test-and-deploy:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     defaults:
       run:

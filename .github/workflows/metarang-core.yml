@@ -19,6 +19,8 @@ concurrency:
 
 # Least-privilege permissions are scoped explicitly per job below.
 
+permissions: {}
+
 jobs:
   governance:
     if: github.event_name == 'pull_request'

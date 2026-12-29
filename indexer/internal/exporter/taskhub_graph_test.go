@@ -1,6 +1,7 @@
 package exporter
 
 import (
+	"github.com/WORLD-OF-METARANG/code-graph/indexer/internal/safefs"
 	"encoding/json"
 	"os"
 	"path/filepath"
@@ -27,10 +28,10 @@ func TestBuildGraphFromTopologyDirAndExport(t *testing.T) {
   ]
 }`
 
-	if err := os.WriteFile(filepath.Join(tmp, "repos.json"), []byte(reposJSON), 0600); err != nil { // #nosec G304 -- trusted local repository path within CLI indexer root
+	if err := os.WriteFile(filepath.Join(tmp, "repos.json"), []byte(reposJSON), 0600); err != nil {
 		t.Fatalf("write repos.json: %v", err)
 	}
-	if err := os.WriteFile(filepath.Join(tmp, "edges.json"), []byte(edgesJSON), 0600); err != nil { // #nosec G304 -- trusted local repository path within CLI indexer root
+	if err := os.WriteFile(filepath.Join(tmp, "edges.json"), []byte(edgesJSON), 0600); err != nil {
 		t.Fatalf("write edges.json: %v", err)
 	}
 
@@ -57,7 +58,7 @@ func TestBuildGraphFromTopologyDirAndExport(t *testing.T) {
 	if err := WriteArchitectureGraphV2(outFile, nodes, edges); err != nil {
 		t.Fatalf("WriteArchitectureGraphV2 failed: %v", err)
 	}
-	raw, err := os.ReadFile(outFile) // #nosec G304 -- trusted local repository path within CLI indexer root
+	raw, err := safefs.ReadRegularFile(outFile)
 	if err != nil {
 		t.Fatalf("read exported file: %v", err)
 	}

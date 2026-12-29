@@ -1,6 +1,7 @@
 package exporter
 
 import (
+	"github.com/WORLD-OF-METARANG/code-graph/indexer/internal/safefs"
 	"encoding/json"
 	"fmt"
 	"os"
@@ -87,7 +88,7 @@ func formatLabel(slug string) string {
 
 // BuildGraphFromTopologyDir loads repos.json and edges.json from a repo-topology directory.
 func BuildGraphFromTopologyDir(topologyDir string) ([]model.RepoNode, []model.RepoEdge, error) {
-	reposBytes, err := os.ReadFile(filepath.Join(topologyDir, "repos.json")) // #nosec G304 -- trusted local repository path within CLI indexer root
+	reposBytes, err := safefs.ReadRegularFile(filepath.Join(topologyDir, "repos.json"))
 	if err != nil {
 		return nil, nil, fmt.Errorf("read repos.json: %w", err)
 	}
@@ -126,7 +127,7 @@ func BuildGraphFromTopologyDir(topologyDir string) ([]model.RepoNode, []model.Re
 	}
 	sort.Slice(nodes, func(i, j int) bool { return nodes[i].ID < nodes[j].ID })
 
-	edgesBytes, err := os.ReadFile(filepath.Join(topologyDir, "edges.json")) // #nosec G304 -- trusted local repository path within CLI indexer root
+	edgesBytes, err := safefs.ReadRegularFile(filepath.Join(topologyDir, "edges.json"))
 	if err != nil {
 		return nil, nil, fmt.Errorf("read edges.json: %w", err)
 	}
@@ -180,5 +181,5 @@ func WriteArchitectureGraphV2(outPath string, nodes []model.RepoNode, edges []mo
 	if err != nil {
 		return err
 	}
-	return os.WriteFile(outPath, raw, 0o600) // #nosec G304 -- trusted local repository path within CLI indexer root
+	return os.WriteFile(outPath, raw, 0o600)
 }

@@ -133,22 +133,34 @@ export async function findSymbolReferences(
   return { symbol, count: refs.length, references: refs };
 }
 
+const FTS5_RESERVED_OPS = new Set(["AND", "OR", "NOT", "NEAR"]);
+
+export function sanitizeFts5Query(rawQuery: string): string {
+  const tokens = String(rawQuery ?? "")
+    .split(/[^a-zA-Z0-9_]+/)
+    .map((t) => t.trim())
+    .filter((t) => t.length > 0 && t.length <= 64 && !FTS5_RESERVED_OPS.has(t.toUpperCase()))
+    .slice(0, 12);
+  return tokens.map((t) => `"${t}"`).join(" ");
+}
+
 export async function searchSymbolsFTS5(
   db: D1Database,
   query: string,
   repo?: string
 ): Promise<{ query: string; results: SlicedSymbol[] }> {
-  const sanitized = query.replace(/[^a-zA-Z0-9_.\- ]/g, " ").trim();
+  const sanitized = sanitizeFts5Query(query);
   if (!sanitized) return { query, results: [] };
+  const cleanRepo = typeof repo === "string" && /^[a-zA-Z0-9._-]{1,64}$/.test(repo.trim()) ? repo.trim() : "";
 
-  const sql = repo
+  const sql = cleanRepo
     ? `
       SELECT s.id, s.repo_id, f.path AS file_path, s.name, s.qualified_name,
              s.kind, s.signature, s.docstring, s.start_line, s.end_line
       FROM symbols_fts fts
       JOIN symbols s ON s.id = fts.symbol_id
       JOIN files f ON f.id = s.file_id
-      WHERE symbols_fts MATCH ?1 AND s.repo_id = ?2
+      WHERE symbols_fts MATCH ?1 AND (s.repo_id = ?2)
       ORDER BY bm25(symbols_fts)
       LIMIT 25
     `
@@ -163,7 +175,7 @@ export async function searchSymbolsFTS5(
       LIMIT 25
     `;
 
-  const stmt = repo ? db.prepare(sql).bind(sanitized, repo) : db.prepare(sql).bind(sanitized);
+  const stmt = cleanRepo ? db.prepare(sql).bind(sanitized, cleanRepo) : db.prepare(sql).bind(sanitized);
   const result = await stmt.all<Record<string, unknown>>();
   return { query, results: (result.results ?? []).map(sliceSymbolRow) };
 }
@@ -177,7 +189,7 @@ export async function getRepoTopologyImpact(
   hops: number;
   impacted_repos: Array<{ repo: string; min_depth: number; relation_type: string; cycle: string }>;
 }> {
-  const { hops, maxNodes } = enforceContextLimits(requestedHops, 2, 4, 39);
+  const { hops, maxNodes } = enforceContextLimits(requestedHops, 2, 4, 64);
 
   const sql = `
     WITH RECURSIVE impact(repo_id, depth, relation_type, cycle) AS (

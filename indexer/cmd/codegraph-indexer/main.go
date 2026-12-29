@@ -1,6 +1,7 @@
 package main
 
 import (
+	"github.com/WORLD-OF-METARANG/code-graph/indexer/internal/safefs"
 	"encoding/json"
 	"flag"
 	"fmt"
@@ -87,7 +88,7 @@ func main() {
 		}
 		raw, _ := json.MarshalIndent(payload, "", "  ")
 		if *out != "" && *out != "-" {
-			if err := os.WriteFile(*out, raw, 0600); err != nil { // #nosec G304 -- trusted local repository path within CLI indexer root
+			if err := os.WriteFile(*out, raw, 0600); err != nil {
 				fmt.Fprintf(os.Stderr, "write failed: %v\n", err)
 				os.Exit(1)
 			}
@@ -102,7 +103,7 @@ func main() {
 			}
 		}
 		var peers []string
-		if rawDNA, err := os.ReadFile(*dnaPath); err == nil { // #nosec G304 -- trusted local repository path within CLI indexer root
+		if rawDNA, err := safefs.ReadRegularFile(*dnaPath); err == nil {
 			var doc dnaGuardDoc
 			if json.Unmarshal(rawDNA, &doc) == nil {
 				peers = doc.PreMergeGuards.AtomicLockPeers
@@ -113,7 +114,7 @@ func main() {
 		report := overlay.ComputeEphemeralOverlayWithPeers(*repo, files, edges, peers, 3)
 		raw, _ := json.MarshalIndent(report, "", "  ")
 		if *out != "" && *out != "-" && *out != "architecture-graph.json" {
-			_ = os.WriteFile(*out, raw, 0600) // #nosec G304 -- trusted local repository path within CLI indexer root
+			_ = os.WriteFile(*out, raw, 0600)
 		}
 		fmt.Println(string(raw))
 
