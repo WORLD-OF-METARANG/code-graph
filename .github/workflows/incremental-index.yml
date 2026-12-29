@@ -15,11 +15,13 @@ concurrency:
   group: code-graph-d1-writer
   cancel-in-progress: false
 
-permissions:
-  contents: read
+
+permissions: {}
 
 jobs:
   incremental-index:
+    permissions:
+      contents: read
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code-graph

@@ -13,6 +13,7 @@ export interface Env {
   BALE_ROUTER: Fetcher & BaleRouterRPC;
   ORGANIZATION: string;
   SCHEMA_VERSION: string;
+  INTERNAL_API_TOKEN?: string;
   DEFAULT_MAX_HOPS: string;
   HARD_MAX_HOPS: string;
   MAX_NODES_PER_QUERY: string;

@@ -1,5 +1,5 @@
 {
-  "dna_schema_version": "1.0.0",
+  "dna_schema_version": "2.1.0",
   "generated_at": "2026-12-14T13:58:02Z",
   "identity": {
     "repo": "code-graph",
@@ -55,5 +55,20 @@
     "ci_caller_workflow": ".github/workflows/metarang-core.yml",
     "dao_public_decision_scope": "architectural-or-tokenomic-breaking-change",
     "mcp_exposure": "/mcp/dev"
-  }
+  },
+  "organization": "WORLD-OF-METARANG",
+  "repo_slug": "code-graph",
+  "science_branch": "ai-mcp-graph",
+  "deployment_plane": "cloudflare-edge-worker",
+  "criticality_tier": "Tier-1-Core-Runtime",
+  "atomic_lock_peers": [
+    "ai-mcp-server",
+    "task-hub",
+    "repo-topology",
+    "ci-actions"
+  ],
+  "mandatory_verification_commands": [
+    "cd indexer && go test -race ./...",
+    "cd gateway && npm ci && npm test"
+  ]
 }

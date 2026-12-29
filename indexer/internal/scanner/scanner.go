@@ -1,6 +1,7 @@
 package scanner
 
 import (
+	"github.com/WORLD-OF-METARANG/code-graph/indexer/internal/safefs"
 	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
@@ -37,6 +38,22 @@ func ScanRepositoryConcurrent(repoID, rootDir string, workers int) ([]model.Symb
 	}
 	var candidateFiles []string
 	err := filepath.WalkDir(rootDir, func(path string, d os.DirEntry, err error) error {
+		if err != nil {
+			return err
+		}
+		canonRoot, canonErr := safefs.CanonicalRoot(rootDir)
+		if canonErr != nil {
+			return canonErr
+		}
+		if d.Type()&0o120000 != 0 && !d.IsDir() && !d.Type().IsRegular() {
+			return nil
+		}
+		if _, vErr := safefs.ValidateWithinRoot(canonRoot, path); vErr != nil {
+			if d.IsDir() {
+				return filepath.SkipDir
+			}
+			return nil
+		}
 		if err != nil {
 			return nil
 		}
@@ -107,7 +124,7 @@ func extractFileSymbols(repoID, fullPath, relPath string) []model.Symbol {
 	if ext == ".go" {
 		return parseGoAST(repoID, fullPath, relPath)
 	}
-	raw, err := os.ReadFile(fullPath) // #nosec G304 -- trusted local repository path within CLI indexer root
+	raw, err := safefs.ReadRegularFile(fullPath)
 	if err != nil || len(raw) > 2*1024*1024 {
 		return nil
 	}
